@@ -6,6 +6,7 @@ and engaging native pinned comments.
 """
 
 import json
+import os
 import re
 import time
 import hashlib
@@ -271,6 +272,7 @@ class ScriptGenerator:
         ]
         self._rr_lock = threading.Lock()
         self._rr_index = 0
+        self.groq_api_key = os.getenv("GROQ_API_KEY", "").strip()
         self.cf_account = CLOUDFLARE_ACCOUNT_ID
         self.cf_token = CLOUDFLARE_API_TOKEN
 
@@ -323,15 +325,78 @@ class ScriptGenerator:
                         print(f"[WARN] Gemini model {model} failed ({e}). Switching to next model...")
 
                 if pass_num == 0:
-                    print("[+] Gemini pass 1 busy — trying Cloudflare Workers AI 70B backup...")
+                    if self.groq_api_key:
+                        print("[+] Gemini pass 1 busy — trying Groq 120B/27B backup...")
+                        try:
+                            return self._call_groq_llm(prompt, max_tokens=max_tokens)
+                        except Exception as gq_err:
+                            print(f"[WARN] Groq backup unavailable ({gq_err}). Trying Cloudflare...")
+                    print("[+] Trying Cloudflare Workers AI 70B backup...")
                     try:
                         return self._call_cloudflare_llm(prompt, max_tokens=max_tokens)
                     except Exception as cf_err:
                         print(f"[WARN] Cloudflare backup unavailable ({cf_err}). Cooling down 6s for Gemini pass 2...")
                         time.sleep(6)
 
+        if self.groq_api_key:
+            try:
+                print("[+] Engaging final Groq backup...")
+                return self._call_groq_llm(prompt, max_tokens=max_tokens)
+            except Exception as gq_err2:
+                print(f"[WARN] Final Groq backup unavailable ({gq_err2}).")
+
         print("[+] Engaging final Cloudflare Workers AI 70B fallback...")
         return self._call_cloudflare_llm(prompt, max_tokens=max_tokens)
+
+    def _call_groq_llm(self, prompt: str, max_tokens: int = 4096) -> Dict[str, Any]:
+        """Groq high-speed JSON backup using live-verified open-weights models."""
+        if not self.groq_api_key:
+            raise RuntimeError("GROQ_API_KEY missing")
+        groq_models = [
+            "openai/gpt-oss-120b",
+            "qwen/qwen3.8-27b",
+            "openai/gpt-oss-20b",
+        ]
+        last_err = None
+        for gm in groq_models:
+            try:
+                body = json.dumps({
+                    "model": gm,
+                    "messages": [
+                        {
+                            "role": "system",
+                            "content": "You are a master documentary producer for Horizon Archive. Output ONLY valid JSON matching the exact schema requested with no markdown or commentary.",
+                        },
+                        {"role": "user", "content": prompt},
+                    ],
+                    "response_format": {"type": "json_object"},
+                    "max_tokens": max_tokens,
+                    "temperature": 0.68,
+                }).encode("utf-8")
+                req = urllib.request.Request(
+                    "https://api.groq.com/openai/v1/chat/completions",
+                    data=body,
+                    headers={
+                        "Authorization": f"Bearer {self.groq_api_key}",
+                        "Content-Type": "application/json",
+                        "User-Agent": "HorizonArchive/1.0",
+                    },
+                )
+                with urllib.request.urlopen(req, timeout=60) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+                    text = data["choices"][0]["message"]["content"]
+                    parsed = clean_and_parse_json(text)
+                    if isinstance(parsed, dict) and parsed:
+                        return parsed
+            except urllib.error.HTTPError as he:
+                last_err = he
+                print(f"[WARN] Groq model {gm} HTTP {he.code} -> switching...")
+                if he.code == 429:
+                    time.sleep(2)
+            except Exception as e:
+                last_err = e
+                print(f"[WARN] Groq model {gm} failed: {e}")
+        raise RuntimeError(f"Groq fallback failed: {last_err}")
 
     def _call_cloudflare_llm(self, prompt: str, max_tokens: int = 4096) -> Dict[str, Any]:
         """Cloudflare Workers AI 70B high-quality fallback."""
