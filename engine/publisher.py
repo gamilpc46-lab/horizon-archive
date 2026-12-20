@@ -336,7 +336,9 @@ class SocialPublisher:
 
             if is_shorts:
                 # Place title + 4-5 localized viral hashtags right at the top of Facebook Reels caption (zero URLs)
-                hook_lines = [ln.strip() for ln in clean_desc.splitlines() if ln.strip()]
+                label_pat = re.compile(r"^(?:line|linha|ligne|zeile|l[ií]nea|hook)\s*\d*\s*[:\-–—]\s*", flags=re.IGNORECASE)
+                hook_lines = [label_pat.sub("", ln.strip()).strip() for ln in clean_desc.splitlines() if ln.strip()]
+                hook_lines = [ln for ln in hook_lines if ln]
                 hook_body = "\n".join(hook_lines[:2]) if len(hook_lines) >= 2 else (hook_lines[0] if hook_lines else "")
                 clean_title = re.sub(r"(?:https?://|www\.)\S+", "", title or "", flags=re.IGNORECASE).strip()
                 clean_tags = []
@@ -892,10 +894,11 @@ class SocialPublisher:
         base_schedule_time_utc: Optional[datetime] = None,
         stagger_interval_min: int = 0,
         linked_long_by_lang: Optional[Dict[str, Dict[str, Any]]] = None,
+        schedule_times_by_lang: Optional[Dict[str, datetime]] = None,
     ) -> Dict[str, Dict[str, Any]]:
         """
-        Publishes localized packages (+0 min base offset when staggered=0 for single-country slots)
-        with randomized 3-12 minute API jitter when pre-scheduled ahead of time.
+        Publishes localized packages using each language's exact IANA-DST fixed target UTC time
+        (from schedule_times_by_lang) or base_schedule_time_utc, with randomized 3-12m API jitter.
         """
         all_results = {}
         print("\n" + "=" * 60)
@@ -904,10 +907,14 @@ class SocialPublisher:
         print("=" * 60)
 
         for idx, (lang, pkg) in enumerate(packages_by_lang.items()):
-            lang_sched = None
-            if base_schedule_time_utc:
+            lang_sched = (schedule_times_by_lang or {}).get(lang)
+            if lang_sched is None and base_schedule_time_utc:
                 lang_sched = base_schedule_time_utc + timedelta(minutes=idx * stagger_interval_min)
-                print(f"[*] ⏰ Channel '{lang.upper()}' target release: UTC {lang_sched.strftime('%H:%M:%S')}")
+            if lang_sched and (lang_sched.timestamp() - time.time()) < 780:
+                print(f"[*] Target schedule for '{lang.upper()}' already near/passed; switching to immediate publish...")
+                lang_sched = None
+            if lang_sched:
+                print(f"[*] ⏰ Channel '{lang.upper()}' target release: UTC {lang_sched.strftime('%Y-%m-%d %H:%M:%S')}")
 
             linked = (linked_long_by_lang or {}).get(lang) or pkg.get("linked_long_video") or {}
             yt_meta = pkg.get("youtube_metadata") or {}
@@ -927,11 +934,12 @@ class SocialPublisher:
                 linked_long_fb_url=linked.get("fb_link"),
                 core_subject=pkg.get("core_subject"),
             )
+            res["scheduled_utc"] = lang_sched.strftime("%Y-%m-%dT%H:%M:%SZ") if lang_sched else None
             all_results[lang] = res
 
             if idx < len(packages_by_lang) - 1:
-                if base_schedule_time_utc:
-                    _apply_api_jitter(base_schedule_time_utc, context=f"before next language")
+                if lang_sched or base_schedule_time_utc:
+                    _apply_api_jitter(lang_sched or base_schedule_time_utc, context=f"before next language")
                 else:
                     delay_sec = int(os.getenv("STAGGER_DELAY_SECONDS", "8"))
                     time.sleep(delay_sec)

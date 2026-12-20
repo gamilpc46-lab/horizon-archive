@@ -28,6 +28,26 @@ from engine.config import (
 
 PLAYLISTS_CACHE_PATH = PROJECT_ROOT / "data" / "playlists_cache.json"
 PENDING_COMMENTS_PATH = PROJECT_ROOT / "data" / "pending_comments.json"
+LOCAL_DB_PATH = PROJECT_ROOT / "data" / "local_db.json"
+
+
+def _load_posted_comment_ids() -> set:
+    data = _read_json(LOCAL_DB_PATH, {})
+    return set(str(x) for x in (data.get("posted_comment_ids") or []) if x)
+
+
+def _record_posted_comment_id(item_id: str) -> None:
+    if not item_id:
+        return
+    try:
+        data = _read_json(LOCAL_DB_PATH, {})
+        ids = [str(x) for x in (data.get("posted_comment_ids") or []) if x]
+        if item_id not in ids:
+            ids.append(item_id)
+            data["posted_comment_ids"] = ids[-2000:]
+            _write_json(LOCAL_DB_PATH, data)
+    except Exception:
+        pass
 
 MASTER_PLAYLIST_TITLES = {
     "en": "Full Documentaries — Horizon Archive",
@@ -52,60 +72,89 @@ MASTER_PLAYLIST_DESCRIPTIONS = {
 }
 
 YT_FIRST_COMMENT_TEMPLATES = {
-    "en": (
-        "What fascinates you most about {subject}? Share your theory below!\n\n"
-        "Explore the full documentary series here: {playlist_url}"
-    ),
-    "es": (
-        "¿Qué es lo que más te intriga sobre {subject}? ¡Cuéntanos tu teoría abajo!\n\n"
-        "Mira la serie completa de documentales aquí: {playlist_url}"
-    ),
-    "de": (
-        "Was fasziniert dich an {subject} am meisten? Teile deine Theorie unten!\n\n"
-        "Alle vollständigen Dokumentationen in dieser Reihe: {playlist_url}"
-    ),
-    "fr": (
-        "Qu'est-ce qui vous intrigue le plus à propos de {subject} ? Partagez votre hypothèse !\n\n"
-        "Découvrez toute la série documentaire ici : {playlist_url}"
-    ),
-    "pt": (
-        "O que mais intriga você sobre {subject}? Compartilhe sua teoria nos comentários!\n\n"
-        "Assista à coleção completa de documentários aqui: {playlist_url}"
-    ),
-    "ja": (
-        "{subject}について最も不思議に思う点は何ですか？ぜひコメントで教えてください！\n\n"
-        "完全版ドキュメンタリーの全編リストはこちら: {playlist_url}"
-    ),
-    "ko": (
-        "{subject}에서 가장 미스터리하게 느껴지는 부분은 무엇인가요? 여러분의 생각을 남겨주세요!\n\n"
-        "전체 다큐멘터리 시리즈 모아보기: {playlist_url}"
-    ),
-    "hi": (
-        "{subject} के बारे में आपको सबसे अधिक क्या हैरान करता है? अपनी राय नीचे लिखें!\n\n"
-        "पूरी डॉक्यूमेंट्री श्रृंखला यहाँ देखें: {playlist_url}"
-    ),
+    "en": [
+        "Honest question: what part of {subject} makes the least sense to you right now?\n\nFull deep-dive archive: {playlist_url}",
+        "If you could ask scientists one question about {subject}, what would it be?\n\nWatch the complete series: {playlist_url}",
+        "Do you think we're close to solving {subject}, or are we missing something fundamental?\n\nMore full documentaries: {playlist_url}",
+    ],
+    "es": [
+        "Pregunta seria: ¿qué parte de {subject} te parece más difícil de creer?\n\nMira la serie completa aquí: {playlist_url}",
+        "Si pudieras resolver un solo enigma sobre {subject}, ¿cuál elegirías?\n\nTodos los documentales completos: {playlist_url}",
+        "¿Crees que algún día entenderemos del todo {subject} o nos falta una pieza clave?\n\nExplora el archivo completo: {playlist_url}",
+    ],
+    "de": [
+        "Mal ehrlich: Welcher Teil von {subject} wirft für dich die größten Fragen auf?\n\nAlle Dokus in voller Länge: {playlist_url}",
+        "Was glaubst du – steckt hinter {subject} bekannte Physik oder etwas völlig Neues?\n\nKomplette Reihe ansehen: {playlist_url}",
+        "Welches Detail zu {subject} hat dich hier am meisten überrascht?\n\nMehr vollständige Dokumentationen: {playlist_url}",
+    ],
+    "fr": [
+        "Question franche : qu'est-ce qui vous semble le plus inexplicable dans {subject} ?\n\nVoir toute la série documentaire : {playlist_url}",
+        "À votre avis, quelle pièce du puzzle nous manque encore pour comprendre {subject} ?\n\nArchive complète ici : {playlist_url}",
+        "Si vous deviez parier sur l'origine de {subject}, quelle serait votre hypothèse ?\n\nTous nos documentaires longs : {playlist_url}",
+    ],
+    "pt": [
+        "Pergunta sincera: o que em {subject} ainda parece impossível de explicar para você?\n\nSérie completa de documentários: {playlist_url}",
+        "Na sua opinião, qual é o detalhe mais estranho sobre {subject}?\n\nAssista ao arquivo completo: {playlist_url}",
+        "Você acha que a ciência já está perto de decifrar {subject} ou falta algo enorme?\n\nTodos os documentários aqui: {playlist_url}",
+    ],
+    "ja": [
+        "率直に聞きたいのですが、{subject}の中で一番「ありえない」と感じたのはどの点ですか？\n\n完全版ドキュメンタリー一覧: {playlist_url}",
+        "{subject}の謎を解くカギは、今の物理学の延長線上にあると思いますか？ぜひ意見を聞かせてください。\n\n全編リストはこちら: {playlist_url}",
+        "もし{subject}の正体が一つだけ判明するとしたら、何を知りたいですか？\n\n他の完全版作品はこちら: {playlist_url}",
+    ],
+    "ko": [
+        "솔직히 {subject} 이야기 중 가장 이해하기 어렵거나 소름 돋았던 부분은 무엇인가요?\n\n전체 다큐멘터리 몰아보기: {playlist_url}",
+        "{subject}의 진짜 원인은 우리가 아직 모르는 새로운 법칙일까요? 여러분의 생각을 들려주세요.\n\n다큐멘터리 전체 목록: {playlist_url}",
+        "과학이 {subject}의 수수께끼를 완전히 푸는 날이 올까요?\n\n전체 시리즈 바로가기: {playlist_url}",
+    ],
 }
 
 YT_FIRST_COMMENT_NO_PLAYLIST = {
-    "en": "What is your take on {subject}? Share your thoughts as we uncover the next cosmic anomaly!",
-    "es": "¿Qué opinas sobre {subject}? Comparte tu teoría mientras exploramos el próximo misterio cósmico.",
-    "de": "Was denkst du über {subject}? Teile deine Gedanken zur nächsten kosmischen Entdeckung!",
-    "fr": "Que pensez-vous de {subject} ? Partagez votre point de vue pour la suite de l'enquête !",
-    "pt": "O que você acha sobre {subject}? Compartilhe sua opinião para os próximos mistérios!",
-    "ja": "{subject}についてどう考えますか？次の宇宙ミステリーもぜひお楽しみに！",
-    "ko": "{subject}에 대해 어떻게 생각하시나요? 다음 우주 미스터리도 기대해 주세요!",
-    "hi": "{subject} के बारे में आपका क्या विचार है? अगले रहस्य के लिए जुड़े रहें!",
+    "en": ["What is your honest theory on {subject}? Curious to read what everyone thinks."],
+    "es": ["¿Cuál es tu teoría sobre {subject}? Me encantaría leer lo que piensas."],
+    "de": ["Was ist deine Theorie zu {subject}? Bin gespannt auf eure Gedanken dazu."],
+    "fr": ["Quelle est votre hypothèse sur {subject} ? Curieux de lire vos avis."],
+    "pt": ["Qual é a sua teoria sobre {subject}? Quero muito saber o que vocês acham."],
+    "ja": ["{subject}について、あなたはどう推測しますか？ぜひ考えを教えてください。"],
+    "ko": ["{subject}에 대한 여러분만의 가설은 무엇인가요? 자유롭게 의견을 남겨주세요."],
 }
 
 FB_FIRST_COMMENT_TEMPLATES = {
-    "en": "Do you think science will ever fully explain {subject}? Follow our page so you don't miss the next investigation!",
-    "es": "¿Crees que la ciencia logrará explicar por completo {subject}? ¡Sigue nuestra página para no perderte el próximo episodio!",
-    "de": "Wird die Wissenschaft {subject} jemals vollständig erklären können? Folge unserer Seite für die nächsten Entdeckungen!",
-    "fr": "Pensez-vous que la science expliquera un jour {subject} ? Abonnez-vous à la page pour ne rien manquer des prochaines enquêtes !",
-    "pt": "Você acha que a ciência vai explicar completamente {subject}? Siga nossa página para acompanhar os próximos mistérios!",
-    "ja": "科学はいつの日か{subject}の謎を完全に解明できると思いますか？次回の調査も見逃さないようページをフォローしてください！",
-    "ko": "과학이 언젠가 {subject}의 비밀을 완전히 밝혀낼 수 있을까요? 다음 미스터리도 놓치지 않도록 페이지를 팔로우해 주세요!",
-    "hi": "क्या विज्ञान कभी {subject} के रहस्य को पूरी तरह सुलझा पाएगा? अगली जांच के लिए पेज को फ़ॉलो करें!",
+    "en": [
+        "Quick question — what surprised you most about {subject}? Follow Horizon Archive so you catch tomorrow's mystery!",
+        "Do you think {subject} can be explained with today's physics, or are we missing something huge? Follow for part two!",
+        "Wait till you see what scientists still can't explain about {subject} — what's your best guess?",
+    ],
+    "es": [
+        "Pregunta rápida: ¿qué fue lo que más te sorprendió de {subject}? ¡Sigue la página para el próximo misterio!",
+        "¿Crees que la física actual basta para explicar {subject}, o falta algo enorme? ¡Cuéntanos tu teoría!",
+        "Lo más loco de {subject} es lo que aún nadie puede explicar — ¿tú qué opinas?",
+    ],
+    "de": [
+        "Kurze Frage: Was hat dich an {subject} am meisten überrascht? Folge der Seite für den nächsten Teil!",
+        "Reicht unsere heutige Physik für {subject} aus oder übersehen wir etwas Großes? Was denkst du?",
+        "Das Verrückteste an {subject} ist noch völlig ungelöst — was ist deine Vermutung?",
+    ],
+    "fr": [
+        "Petite question : qu'est-ce qui vous a le plus étonné dans {subject} ? Abonnez-vous pour la suite de l'enquête !",
+        "Pensez-vous que la physique actuelle suffit à expliquer {subject} ? Donnez votre avis !",
+        "Le plus fou avec {subject}, c'est ce qu'on ignore encore — quelle est votre théorie ?",
+    ],
+    "pt": [
+        "Pergunta rápida: o que mais te surpreendeu em {subject}? Siga a página para não perder a continuação!",
+        "Você acha que a física atual explica {subject} ou ainda falta algo gigante? Qual é o seu palpite?",
+        "O mais impressionante sobre {subject} ainda está sem resposta — o que você acha que realmente aconteceu?",
+    ],
+    "ja": [
+        "ちょっとした質問ですが、{subject}で一番驚いたのはどこですか？次回の謎も見逃さないようフォローしてください！",
+        "{subject}は今の物理学で説明できると思いますか？それとも未知の現象でしょうか？",
+        "{subject}にはまだ誰も説明できない謎が残っています。あなたの予想はどれですか？",
+    ],
+    "ko": [
+        "짧은 질문 하나! {subject}에서 가장 놀라웠던 점은 무엇인가요? 다음 편도 놓치지 않게 팔로우해 주세요!",
+        "현대 물리학으로 {subject}을 설명할 수 있을까요, 아니면 전혀 새로운 비밀이 숨어 있을까요?",
+        "{subject}에는 아직도 풀리지 않은 부분이 남아 있습니다. 여러분의 생각은 어떤가요?",
+    ],
 }
 
 PERMISSION_ERROR_MARKERS = (
@@ -378,6 +427,13 @@ def _localize_subject_for_comment(lang_key: str, core_subject: str, title: str) 
     return subject
 
 
+def _pick_variant(variants: Any, seed_str: str) -> str:
+    if isinstance(variants, (list, tuple)) and variants:
+        idx = sum(ord(c) for c in (seed_str or "")) % len(variants)
+        return str(variants[idx])
+    return str(variants)
+
+
 def build_first_comment(
     platform: str,
     lang: str,
@@ -385,20 +441,21 @@ def build_first_comment(
     title: str = "",
     playlist_id: Optional[str] = None,
 ) -> str:
-    """Creates natural native-language first comment without external links."""
+    """Creates natural conversational native-language first comment without external links."""
     lang_key = (lang or "en").lower()
     subject = _localize_subject_for_comment(lang_key, core_subject, title)
+    seed = f"{platform}:{lang_key}:{title}:{subject}"
 
     if platform == "youtube":
         if playlist_id:
-            tpl = YT_FIRST_COMMENT_TEMPLATES.get(lang_key, YT_FIRST_COMMENT_TEMPLATES["en"])
+            tpl = _pick_variant(YT_FIRST_COMMENT_TEMPLATES.get(lang_key, YT_FIRST_COMMENT_TEMPLATES["en"]), seed)
             pl_url = f"https://www.youtube.com/playlist?list={playlist_id}"
             return tpl.format(subject=subject, playlist_url=pl_url)
-        tpl = YT_FIRST_COMMENT_NO_PLAYLIST.get(lang_key, YT_FIRST_COMMENT_NO_PLAYLIST["en"])
+        tpl = _pick_variant(YT_FIRST_COMMENT_NO_PLAYLIST.get(lang_key, YT_FIRST_COMMENT_NO_PLAYLIST["en"]), seed)
         return tpl.format(subject=subject)
 
     # Facebook Reel & Long: strictly zero URLs/links
-    tpl = FB_FIRST_COMMENT_TEMPLATES.get(lang_key, FB_FIRST_COMMENT_TEMPLATES["en"])
+    tpl = _pick_variant(FB_FIRST_COMMENT_TEMPLATES.get(lang_key, FB_FIRST_COMMENT_TEMPLATES["en"]), seed)
     text = tpl.format(subject=subject)
     return re.sub(r"(?:https?://|www\.)\S+", "", text, flags=re.IGNORECASE).strip()
 
@@ -649,18 +706,26 @@ def process_pending_comments(now_utc: Optional[datetime] = None) -> Dict[str, in
             return stats
 
         now = (now_utc or datetime.now(timezone.utc)).astimezone(timezone.utc)
+        posted_ids = _load_posted_comment_ids()
         remaining: List[Dict[str, Any]] = []
         changed = False
 
         for item in items:
             stats["checked"] += 1
             try:
+                item_id = str(item.get("id") or "").strip()
                 platform = str(item.get("platform") or "").lower()
                 lang = str(item.get("lang") or "en").lower()
                 video_id = str(item.get("video_id") or "").strip()
                 comment_text = str(item.get("comment_text") or "").strip()
                 retry_count = int(item.get("retry_count") or 0)
                 pub_dt = _parse_iso_utc(str(item.get("publish_at_utc") or ""))
+
+                if item_id and item_id in posted_ids:
+                    print(f"[✓] Already recorded in DB (zero-duplicate lock): {item_id}")
+                    stats["posted"] += 1
+                    changed = True
+                    continue
 
                 if not (platform in ("youtube", "facebook") and video_id and comment_text and pub_dt):
                     stats["dropped"] += 1
@@ -693,6 +758,8 @@ def process_pending_comments(now_utc: Optional[datetime] = None) -> Dict[str, in
                 if res.get("ok"):
                     tag = "Already posted (skipped duplicate)" if res.get("already_posted") else "Posted smart first comment"
                     print(f"[✓] {tag} [{platform.upper()} | {lang.upper()} | {video_id}]")
+                    _record_posted_comment_id(item_id or f"{platform}_{lang}_{video_id}")
+                    posted_ids.add(item_id or f"{platform}_{lang}_{video_id}")
                     stats["posted"] += 1
                     changed = True
                     continue

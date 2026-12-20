@@ -7,11 +7,12 @@ on:
   workflow_dispatch:
     inputs:
       lang:
-        description: 'Target Language (en, es, de, fr, pt, ja, ko)'
+        description: 'Target Language (all or single: en, es, de, fr, pt, ja, ko)'
         required: true
-        default: 'en'
+        default: 'all'
         type: choice
         options:
+          - all
           - en
           - es
           - de
@@ -20,7 +21,7 @@ on:
           - ja
           - ko
       slot:
-        description: 'Short Slot'
+        description: 'Short Batch Slot'
         required: true
         default: 'short1'
         type: choice
@@ -43,33 +44,18 @@ on:
           - facebook
           - youtube
   schedule:
-    # 6 hours before country prime-time publish (BDT UTC+6 -> UTC)
-    - cron: '0 21 * * *'   # JA Short #1 (03:00 BDT render -> 09:00 BDT publish)
-    - cron: '30 21 * * *'  # KO Short #1 (03:30 BDT render -> 09:30 BDT publish)
-    - cron: '0 3 * * *'    # JA Short #2 (09:00 BDT render -> 15:00 BDT publish)
-    - cron: '30 3 * * *'   # KO Short #2 (09:30 BDT render -> 15:30 BDT publish)
-    - cron: '0 6 * * *'    # DE Short #1 (12:00 BDT render -> 18:00 BDT publish)
-    - cron: '15 6 * * *'   # FR Short #1 (12:15 BDT render -> 18:15 BDT publish)
-    - cron: '30 6 * * *'   # ES Short #1 (12:30 BDT render -> 18:30 BDT publish)
-    - cron: '0 7 * * *'    # JA Short #3 (13:00 BDT render -> 19:00 BDT publish)
-    - cron: '30 7 * * *'   # KO Short #3 (13:30 BDT render -> 19:30 BDT publish)
-    - cron: '0 9 * * *'    # PT Short #1 (15:00 BDT render -> 21:00 BDT publish)
-    - cron: '0 11 * * *'   # DE Short #2 & EN Short #1 (17:00 BDT render -> 23:00 BDT publish)
-    - cron: '15 11 * * *'  # FR Short #2 (17:15 BDT render -> 23:15 BDT publish)
-    - cron: '0 13 * * *'   # ES Short #2 (19:00 BDT render -> 01:00 BDT publish)
-    - cron: '0 15 * * *'   # DE Short #3 & PT Short #2 (21:00 BDT render -> 03:00 BDT publish)
-    - cron: '15 15 * * *'  # FR Short #3 (21:15 BDT render -> 03:15 BDT publish)
-    - cron: '0 16 * * *'   # EN Short #2 (22:00 BDT render -> 04:00 BDT publish)
-    - cron: '0 18 * * *'   # ES Short #3 (00:00 BDT render -> 06:00 BDT publish)
-    - cron: '0 19 * * *'   # PT Short #3 (01:00 BDT render -> 07:00 BDT publish)
-    - cron: '30 20 * * *'  # EN Short #3 (02:30 BDT render -> 08:30 BDT publish)
+    # 3 Daily 7-Language Batches (BST UTC+6 -> UTC)
+    - cron: '0 17 * * *'   # Batch 1 — Short #1: 11:00 PM BST (all 7 languages)
+    - cron: '30 1 * * *'   # Batch 2 — Short #2: 07:30 AM BST (all 7 languages)
+    - cron: '30 11 * * *'  # Batch 4 — Short #3: 05:30 PM BST (all 7 languages)
 
 jobs:
   resolve_slot:
-    name: Resolve Prime-Time Short Slot
+    name: Resolve Batch Short Slot
     runs-on: ubuntu-latest
     outputs:
-      targets: ${{ steps.map.outputs.targets }}
+      lang: ${{ steps.map.outputs.lang }}
+      slot: ${{ steps.map.outputs.slot }}
     steps:
       - id: map
         env:
@@ -78,47 +64,26 @@ jobs:
           DISPATCH_SLOT: ${{ github.event.inputs.slot }}
         run: |
           python - << 'PY'
-          import json, os
+          import os
           cron_map = {
-              "0 21 * * *":  [{"lang": "ja", "slot": "short1"}],
-              "30 21 * * *": [{"lang": "ko", "slot": "short1"}],
-              "0 3 * * *":   [{"lang": "ja", "slot": "short2"}],
-              "30 3 * * *":  [{"lang": "ko", "slot": "short2"}],
-              "0 6 * * *":   [{"lang": "de", "slot": "short1"}],
-              "15 6 * * *":  [{"lang": "fr", "slot": "short1"}],
-              "30 6 * * *":  [{"lang": "es", "slot": "short1"}],
-              "0 7 * * *":   [{"lang": "ja", "slot": "short3"}],
-              "30 7 * * *":  [{"lang": "ko", "slot": "short3"}],
-              "0 9 * * *":   [{"lang": "pt", "slot": "short1"}],
-              "0 11 * * *":  [{"lang": "de", "slot": "short2"}, {"lang": "en", "slot": "short1"}],
-              "15 11 * * *": [{"lang": "fr", "slot": "short2"}],
-              "0 13 * * *":  [{"lang": "es", "slot": "short2"}],
-              "0 15 * * *":  [{"lang": "de", "slot": "short3"}, {"lang": "pt", "slot": "short2"}],
-              "15 15 * * *": [{"lang": "fr", "slot": "short3"}],
-              "0 16 * * *":  [{"lang": "en", "slot": "short2"}],
-              "0 18 * * *":  [{"lang": "es", "slot": "short3"}],
-              "0 19 * * *":  [{"lang": "pt", "slot": "short3"}],
-              "30 20 * * *": [{"lang": "en", "slot": "short3"}],
+              "0 17 * * *":  "short1",
+              "30 1 * * *":  "short2",
+              "30 11 * * *": "short3",
           }
           c = os.environ.get("CRON_EXPR", "").strip()
-          if c in cron_map:
-              targets = cron_map[c]
-          else:
-              targets = [{"lang": os.environ.get("DISPATCH_LANG") or "en", "slot": os.environ.get("DISPATCH_SLOT") or "short1"}]
-          print("targets=" + json.dumps(targets))
+          slot = cron_map.get(c, os.environ.get("DISPATCH_SLOT") or "short1")
+          lang = "all" if c in cron_map else (os.environ.get("DISPATCH_LANG") or "all")
+          print(f"lang={lang} slot={slot}")
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
-              f.write("targets=" + json.dumps(targets) + "\n")
+              f.write(f"lang={lang}\n")
+              f.write(f"slot={slot}\n")
           PY
 
   render_short:
-    name: Render & Schedule Short
+    name: Render & Schedule Batch (${{ needs.resolve_slot.outputs.slot }})
     needs: resolve_slot
     runs-on: ubuntu-latest
-    timeout-minutes: 90
-    strategy:
-      fail-fast: false
-      matrix:
-        target: ${{ fromJson(needs.resolve_slot.outputs.targets) }}
+    timeout-minutes: 150
 
     steps:
       - name: Checkout Repository
@@ -143,7 +108,7 @@ jobs:
         run: |
           pip install -r requirements.txt
 
-      - name: Run Shorts Factory
+      - name: Run Shorts Batch Factory
         env:
           MASTER_MODE: full_auto
           TARGET_PLATFORM: ${{ github.event.inputs.platform || 'all' }}
@@ -189,12 +154,12 @@ jobs:
         run: |
           TOPIC="${{ github.event.inputs.topic || '' }}"
           if [ -n "$TOPIC" ]; then
-            python run_engine.py --mode short --lang "${{ matrix.target.lang }}" --slot "${{ matrix.target.slot }}" --topic "$TOPIC"
+            python run_engine.py --mode short --lang "${{ needs.resolve_slot.outputs.lang }}" --slot "${{ needs.resolve_slot.outputs.slot }}" --topic "$TOPIC"
           else
-            python run_engine.py --mode short --lang "${{ matrix.target.lang }}" --slot "${{ matrix.target.slot }}"
+            python run_engine.py --mode short --lang "${{ needs.resolve_slot.outputs.lang }}" --slot "${{ needs.resolve_slot.outputs.slot }}"
           fi
 
       - name: Persist Anti-Duplicate History & Queues to Repo
         if: always()
         run: |
-          python scripts/sync_repo_state.py --mode append --message "chore: sync ${{ matrix.target.lang }} ${{ matrix.target.slot }} history [skip ci]"
+          python scripts/sync_repo_state.py --mode append --message "chore: sync ${{ needs.resolve_slot.outputs.lang }} ${{ needs.resolve_slot.outputs.slot }} history [skip ci]"

@@ -70,9 +70,14 @@ def _sanitize_title(title: str, max_chars: int = 70) -> str:
 
 
 def _sanitize_fb_reel_caption(caption: str) -> str:
-    """Enforces clean 2-line engaging hook with strictly ZERO URLs for Facebook Reels."""
+    """Enforces clean 2-line engaging hook with strictly ZERO URLs and strips accidental Line 1:/Line 2: labels."""
     no_urls = _strip_urls(caption)
-    lines = [ln.strip() for ln in no_urls.splitlines() if ln.strip()]
+    label_pat = re.compile(
+        r"^(?:line|linha|ligne|zeile|l[ií]nea|hook)\s*\d*\s*[:\-–—]\s*",
+        flags=re.IGNORECASE,
+    )
+    lines = [label_pat.sub("", ln.strip()).strip() for ln in no_urls.splitlines() if ln.strip()]
+    lines = [ln for ln in lines if ln]
     if len(lines) >= 2:
         return "\n".join(lines[:2])
     if len(lines) == 1:
@@ -463,7 +468,7 @@ Return a valid JSON object matching this structure (CRITICAL: output actual docu
     "tags": ["topic keyword 1", "topic keyword 2", "science mystery", "deep space documentary", "horizon archive", "...up to 20 localized SEO keywords"]
   }},
   "facebook_metadata": {{
-    "caption": "Line 1: Shocking 1-sentence hook\\nLine 2: Unsolved mystery cliffhanger (STRICTLY 2 lines max, ZERO URLs, ZERO links)"
+    "caption": "Shocking 1-sentence hook.\\nUnsolved mystery cliffhanger (2 short lines, NEVER write 'Line 1:' or 'Line 2:', ZERO URLs)"
   }},
   "tiktok_metadata": {{
     "caption": "Scroll-stopping 1-liner + 4 topic hashtags (DO NOT mention YouTube)"

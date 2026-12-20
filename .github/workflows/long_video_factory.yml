@@ -7,11 +7,12 @@ on:
   workflow_dispatch:
     inputs:
       lang:
-        description: 'Target Language (en, es, de, fr, pt, ja, ko)'
+        description: 'Target Language (all or single: en, es, de, fr, pt, ja, ko)'
         required: true
-        default: 'en'
+        default: 'all'
         type: choice
         options:
+          - all
           - en
           - es
           - de
@@ -43,20 +44,12 @@ on:
           - facebook
           - youtube
   schedule:
-    # 6 hours before country prime-time publish (BDT UTC+6 -> UTC)
-    # Day rotation determined automatically by Target Publish Day (BDT):
-    #   Sat/Mon/Wed/Fri = 8-12m (medium) | Sun/Tue/Thu = 30-40m (deep_dive)
-    - cron: '0 5 * * *'    # JA Long (11:00 BDT render -> 17:00 BDT publish)
-    - cron: '30 5 * * *'   # KO Long (11:30 BDT render -> 17:30 BDT publish)
-    - cron: '0 13 * * *'   # DE Long (19:00 BDT render -> 01:00 BDT publish)
-    - cron: '15 13 * * *'  # FR Long (19:15 BDT render -> 01:15 BDT publish)
-    - cron: '0 15 * * *'   # ES Long (21:00 BDT render -> 03:00 BDT publish)
-    - cron: '0 17 * * *'   # PT Long (23:00 BDT render -> 05:00 BDT publish)
-    - cron: '30 18 * * *'  # EN Long (00:30 BDT render -> 06:30 BDT publish)
+    # Batch 3 — Long Video (8-12m / 30-40m): 12:30 PM BST (06:30 UTC), all 7 languages
+    - cron: '30 6 * * *'
 
 jobs:
   resolve_slot:
-    name: Resolve Prime-Time Long Slot
+    name: Resolve Long Batch Slot
     runs-on: ubuntu-latest
     outputs:
       lang: ${{ steps.map.outputs.lang }}
@@ -68,27 +61,18 @@ jobs:
         run: |
           python - << 'PY'
           import os
-          cron_map = {
-              "0 5 * * *":   "ja",
-              "30 5 * * *":  "ko",
-              "0 13 * * *":  "de",
-              "15 13 * * *": "fr",
-              "0 15 * * *":  "es",
-              "0 17 * * *":  "pt",
-              "30 18 * * *": "en",
-          }
           c = os.environ.get("CRON_EXPR", "").strip()
-          lang = cron_map.get(c, os.environ.get("DISPATCH_LANG") or "en")
+          lang = "all" if c else (os.environ.get("DISPATCH_LANG") or "all")
           print("lang=" + lang)
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
               f.write("lang=" + lang + "\n")
           PY
 
   render_long:
-    name: Render & Schedule Long Documentary
+    name: Render & Schedule Long Documentary Batch
     needs: resolve_slot
     runs-on: ubuntu-latest
-    timeout-minutes: 330
+    timeout-minutes: 350
 
     steps:
       - name: Checkout Repository
@@ -121,7 +105,7 @@ jobs:
         run: |
           pip install -r requirements.txt
 
-      - name: Run Long Documentary Factory
+      - name: Run Long Documentary Batch Factory
         env:
           MASTER_MODE: full_auto
           TARGET_PLATFORM: ${{ github.event.inputs.platform || 'all' }}

@@ -12,6 +12,7 @@ import urllib.parse
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone, timedelta
 from typing import Dict, Any, Optional, Tuple
+from zoneinfo import ZoneInfo
 
 from engine.config import (
     TEMP_DIR,
@@ -67,29 +68,60 @@ def send_telegram_notification(message: str):
         print(f"[WARN] Failed sending Telegram alert: {e}")
 
 
-COUNTRY_PRIME_SCHEDULE_BDT = {
-    "ja": {"short1": (9, 0), "short2": (15, 0), "long": (17, 0), "short3": (19, 0)},
-    "ko": {"short1": (9, 30), "short2": (15, 30), "long": (17, 30), "short3": (19, 30)},
-    "de": {"short1": (18, 0), "short2": (23, 0), "long": (1, 0), "short3": (3, 0)},
-    "fr": {"short1": (18, 15), "short2": (23, 15), "long": (1, 15), "short3": (3, 15)},
-    "es": {"short1": (18, 30), "short2": (1, 0), "long": (3, 0), "short3": (6, 0)},
-    "pt": {"short1": (21, 0), "short2": (3, 0), "long": (5, 0), "short3": (7, 0)},
-    "en": {"short1": (23, 0), "short2": (4, 0), "long": (6, 30), "short3": (8, 30)},
+COUNTRY_PRIME_SCHEDULE_IANA = {
+    "ja": {"tz": "Asia/Tokyo", "label": "JST", "slots": {"short1": (8, 0), "short2": (12, 30), "long": (18, 0), "short3": (21, 0)}},
+    "ko": {"tz": "Asia/Seoul", "label": "KST", "slots": {"short1": (8, 30), "short2": (13, 0), "long": (18, 30), "short3": (21, 30)}},
+    "de": {"tz": "Europe/Berlin", "label": "CET/CEST", "slots": {"short1": (9, 0), "short2": (13, 0), "long": (17, 0), "short3": (21, 0)}},
+    "fr": {"tz": "Europe/Paris", "label": "CET/CEST", "slots": {"short1": (9, 30), "short2": (13, 30), "long": (17, 30), "short3": (21, 30)}},
+    "es": {"tz": "America/Mexico_City", "label": "CST/CDT", "slots": {"short1": (6, 30), "short2": (11, 30), "long": (14, 30), "short3": (18, 30)}},
+    "pt": {"tz": "America/Sao_Paulo", "label": "BRT", "slots": {"short1": (10, 0), "short2": (15, 0), "long": (18, 0), "short3": (21, 30)}},
+    "en": {"tz": "America/New_York", "label": "ET", "slots": {"short1": (9, 0), "short2": (14, 0), "long": (18, 0), "short3": (21, 0)}},
 }
 
 
 def get_target_publish_utc(lang: str, slot: str, now_utc: Optional[datetime] = None) -> Optional[datetime]:
-    """Resolves the exact target UTC publish datetime (+0 min base offset) from BDT (UTC+6) prime slot."""
-    sched = COUNTRY_PRIME_SCHEDULE_BDT.get((lang or "").lower(), {}).get((slot or "").lower())
+    """
+    Resolves exact target UTC publish datetime using each country's IANA timezone (auto-DST).
+    If today's local fixed slot is < 30 minutes away or already passed, schedules tomorrow's fixed slot.
+    """
+    cfg = COUNTRY_PRIME_SCHEDULE_IANA.get((lang or "").lower())
+    if not cfg:
+        return None
+    sched = cfg["slots"].get((slot or "").lower())
     if not sched:
         return None
+    tz = ZoneInfo(cfg["tz"])
     now = (now_utc or datetime.now(timezone.utc)).astimezone(timezone.utc)
-    now_bdt = now + timedelta(hours=6)
+    now_local = now.astimezone(tz)
     pub_h, pub_m = sched
-    cand_bdt = now_bdt.replace(hour=pub_h, minute=pub_m, second=0, microsecond=0)
-    if (cand_bdt - now_bdt).total_seconds() < 1800:
-        cand_bdt += timedelta(days=1)
-    return (cand_bdt - timedelta(hours=6)).replace(tzinfo=timezone.utc)
+    cand_local = now_local.replace(hour=pub_h, minute=pub_m, second=0, microsecond=0)
+    if (cand_local.astimezone(timezone.utc) - now).total_seconds() < 1800:
+        cand_local = (now_local + timedelta(days=1)).replace(hour=pub_h, minute=pub_m, second=0, microsecond=0)
+    return cand_local.astimezone(timezone.utc)
+
+
+def get_batch_schedule_map(slot: str, langs: list, now_utc: Optional[datetime] = None) -> Dict[str, datetime]:
+    """Computes per-language IANA-DST fixed UTC publish times for a 7-language batch."""
+    out: Dict[str, datetime] = {}
+    ref_now = (now_utc or datetime.now(timezone.utc)).astimezone(timezone.utc)
+    for l in langs:
+        dt = get_target_publish_utc(l, slot, ref_now)
+        if dt:
+            out[l.lower()] = dt
+    return out
+
+
+def format_publish_time_label(lang: str, utc_dt: Optional[datetime]) -> str:
+    """Formats a language's publish time in both Local IANA time and BST (UTC+6)."""
+    if not utc_dt:
+        return "LIVE NOW"
+    cfg = COUNTRY_PRIME_SCHEDULE_IANA.get((lang or "").lower())
+    bst_str = (utc_dt.astimezone(timezone.utc) + timedelta(hours=6)).strftime("%I:%M %p BST")
+    if not cfg:
+        return bst_str
+    local_dt = utc_dt.astimezone(ZoneInfo(cfg["tz"]))
+    tz_abbr = local_dt.tzname() or cfg["label"]
+    return f"{local_dt.strftime('%H:%M')} {tz_abbr} ({bst_str})"
 
 
 def get_long_mode_for_publish_utc(target_publish_utc: datetime) -> str:
@@ -182,6 +214,7 @@ def _format_telegram_report(
     duration_label: str,
     core_subject: str,
     pub_results: Dict[str, Dict[str, Any]],
+    schedule_map: Optional[Dict[str, datetime]] = None,
 ) -> str:
     lines = []
     for l_code, l_res in pub_results.items():
@@ -189,7 +222,9 @@ def _format_telegram_report(
         fb = l_res.get("facebook", {})
         yt_s = yt.get("link") or f"{yt.get('status', 'n/a')} ({str(yt.get('error', yt.get('reason', '')))[:60]})"
         fb_s = fb.get("link") or f"{fb.get('status', 'n/a')} ({str(fb.get('error', fb.get('reason', '')))[:60]})"
-        lines.append(f"🌐 [{l_code.upper()}]:\n  🔴 YouTube: {yt_s}\n  🔵 Facebook: {fb_s}")
+        sched_dt = (schedule_map or {}).get(l_code.lower())
+        time_tag = f" | ⏰ {format_publish_time_label(l_code, sched_dt)}" if sched_dt else ""
+        lines.append(f"🌐 [{l_code.upper()}]{time_tag}:\n  🔴 YouTube: {yt_s}\n  🔵 Facebook: {fb_s}")
 
     return (
         f"{header}\n\n"
@@ -264,6 +299,7 @@ class VideoPipeline:
         target_schedule_utc: Optional[datetime] = None,
         target_lang: Optional[str] = None,
         slot: str = "short1",
+        schedule_times_by_lang: Optional[Dict[str, datetime]] = None,
     ) -> Dict[str, Any]:
         """Creates localized 9:16 Shorts/Reels with 5-part series structure, 80% safe-zone captions, and long-video CTA."""
         active_langs = [target_lang.lower()] if target_lang else get_active_languages(region=region)
@@ -443,34 +479,33 @@ class VideoPipeline:
             master_mode = os.getenv("MASTER_MODE") or settings.get("master_mode", "full_auto")
 
             if master_mode == "full_auto" and ordered_pkgs:
+                batch_scheds = schedule_times_by_lang or get_batch_schedule_map(slot, list(ordered_pkgs.keys()))
                 sched = target_schedule_utc
-                if sched and (sched.timestamp() - time.time()) < 780:
-                    print("[*] Schedule time already near/passed; switching to immediate publish...")
-                    sched = None
 
                 from engine.publisher import publisher
-                stagger = 0 if target_lang else 5
                 pub_results = publisher.publish_all_languages(
                     packages_by_lang=ordered_pkgs,
                     is_shorts=True,
                     base_schedule_time_utc=sched,
-                    stagger_interval_min=stagger,
+                    stagger_interval_min=0,
+                    schedule_times_by_lang=batch_scheds if not target_lang else None,
                 )
 
                 for l_code, res in pub_results.items():
                     yt_r = res.get("youtube", {})
                     fb_r = res.get("facebook", {})
+                    l_sched = (batch_scheds.get(l_code) if not target_lang else sched) or pub_dt
                     if yt_r.get("video_id") or fb_r.get("video_id"):
                         db.record_slot_publish(l_code, slot, publish_date_bdt, {
                             "title": ordered_pkgs[l_code].get("title", title),
                             "core_subject": core_subject,
                             "video_type": "short",
-                            "publish_at_utc": pub_dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                            "publish_at_utc": l_sched.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                             "yt_video_id": yt_r.get("video_id"),
                             "yt_link": yt_r.get("link"),
                             "fb_video_id": fb_r.get("video_id"),
                             "fb_link": fb_r.get("link"),
-                            "scheduled": bool(sched),
+                            "scheduled": bool(res.get("scheduled_utc")),
                         })
                         if slot != "short3":
                             db.advance_series_state(
@@ -488,19 +523,19 @@ class VideoPipeline:
                     "tt_status": "posted" if first_res.get("tiktok", {}).get("status") == "success" else "failed",
                 })
 
-                lbl = f"{primary_lang.upper()} {slot.upper()}" if target_lang else region.upper()
-                if sched:
-                    bst_str = (sched + timedelta(hours=6)).strftime("%I:%M %p")
+                lbl = f"{primary_lang.upper()} {slot.upper()}" if target_lang else f"BATCH {slot.upper()} • {len(pub_results)} CHANNELS"
+                sched_map_for_msg = {primary_lang: sched} if (target_lang and sched) else batch_scheds
+                if any(r.get("scheduled_utc") for r in pub_results.values()):
                     header = (
                         f"⏰ PRE-SCHEDULED ({lbl}) READY!\n"
-                        f"🎯 Launch: {bst_str} BST ({sched.strftime('%H:%M')} UTC)\n"
-                        f"✨ {len(pub_results)} Channels Locked & Subtitled!"
+                        f"🎯 Auto-DST Native Prime-Time Locked (14 Links)\n"
+                        f"✨ {len(pub_results)} Channels Subtitled & Queued!"
                     )
                 else:
                     header = f"🚀 PUBLISHED LIVE ({len(pub_results)} CHANNELS - {lbl})!"
 
                 send_telegram_notification(_format_telegram_report(
-                    header, primary_pkg.get("title", title), f"{en_dur:.1f}s", core_subject, pub_results
+                    header, primary_pkg.get("title", title), f"{en_dur:.1f}s", core_subject, pub_results, schedule_map=sched_map_for_msg
                 ))
 
             return {"status": "success", "video_id": video_id, "video_path": primary_pkg.get("video_path"), "packages": ordered_pkgs}
@@ -521,6 +556,7 @@ class VideoPipeline:
         region: str = "all",
         target_schedule_utc: Optional[datetime] = None,
         target_lang: Optional[str] = None,
+        schedule_times_by_lang: Optional[Dict[str, datetime]] = None,
     ) -> Dict[str, Any]:
         """Creates localized 16:9 Documentaries (8-12m Medium or 30-40m Deep-Dive) across target channels."""
         doc_label = "30-40M DEEP-DIVE DOCUMENTARY" if is_deep_dive else "8-12M MEDIUM DOCUMENTARY"
@@ -706,33 +742,33 @@ class VideoPipeline:
             master_mode = os.getenv("MASTER_MODE") or settings.get("master_mode", "full_auto")
 
             if master_mode == "full_auto" and ordered_pkgs:
+                batch_scheds = schedule_times_by_lang or get_batch_schedule_map("long", list(ordered_pkgs.keys()))
                 sched = target_schedule_utc
-                if sched and (sched.timestamp() - time.time()) < 780:
-                    print("[*] Schedule time already near/passed; switching to immediate publish...")
-                    sched = None
 
                 from engine.publisher import publisher
-                stagger = 0 if target_lang else 5
                 pub_results = publisher.publish_all_languages(
                     packages_by_lang=ordered_pkgs,
                     is_shorts=False,
                     base_schedule_time_utc=sched,
-                    stagger_interval_min=stagger,
+                    stagger_interval_min=0,
+                    schedule_times_by_lang=batch_scheds if not target_lang else None,
                 )
 
                 for l_code, res in pub_results.items():
                     yt_r = res.get("youtube", {})
                     fb_r = res.get("facebook", {})
+                    l_sched = (batch_scheds.get(l_code) if not target_lang else sched) or pub_dt
                     if yt_r.get("video_id") or fb_r.get("video_id"):
                         db.record_slot_publish(l_code, "long", publish_date_bdt, {
                             "title": ordered_pkgs[l_code].get("title", title),
                             "core_subject": core_subject,
                             "video_type": "deep_dive" if is_deep_dive else "medium",
+                            "publish_at_utc": l_sched.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                             "yt_video_id": yt_r.get("video_id"),
                             "yt_link": yt_r.get("link"),
                             "fb_video_id": fb_r.get("video_id"),
                             "fb_link": fb_r.get("link"),
-                            "scheduled": bool(sched),
+                            "scheduled": bool(res.get("scheduled_utc")),
                         })
 
                 db.update_video_status(video_id, {
@@ -742,19 +778,19 @@ class VideoPipeline:
                     "tt_status": "disabled",
                 })
 
-                lbl = primary_lang.upper() if target_lang else f"{len(pub_results)} CHANNELS"
-                if sched:
-                    bst_str = (sched + timedelta(hours=6)).strftime("%I:%M %p")
+                lbl = primary_lang.upper() if target_lang else f"BATCH LONG • {len(pub_results)} CHANNELS"
+                sched_map_for_msg = {primary_lang: sched} if (target_lang and sched) else batch_scheds
+                if any(r.get("scheduled_utc") for r in pub_results.values()):
                     header = (
                         f"⏰ {doc_label} PRE-SCHEDULED ({lbl})!\n"
-                        f"🎯 Launch: {bst_str} BST ({sched.strftime('%H:%M')} UTC)\n"
+                        f"🎯 Auto-DST Native Prime-Time Locked (14 Links)\n"
                         f"✨ {len(pub_results)} Channels Ready!"
                     )
                 else:
                     header = f"🚀 {doc_label} PUBLISHED ({lbl})!"
 
                 send_telegram_notification(_format_telegram_report(
-                    header, primary_pkg.get("title", title), f"{en_dur / 60:.1f} min", core_subject, pub_results
+                    header, primary_pkg.get("title", title), f"{en_dur / 60:.1f} min", core_subject, pub_results, schedule_map=sched_map_for_msg
                 ))
 
             return {"status": "success", "video_id": video_id, "video_path": primary_pkg.get("video_path"), "thumbnail_path": primary_pkg.get("thumbnail_path"), "packages": ordered_pkgs}
@@ -774,9 +810,10 @@ class VideoPipeline:
         region: str = "all",
         target_schedule_utc: Optional[datetime] = None,
         target_lang: Optional[str] = None,
+        schedule_times_by_lang: Optional[Dict[str, datetime]] = None,
     ) -> Dict[str, Any]:
         return self.run_long_video_pipeline(
-            custom_topic=custom_topic, is_deep_dive=False, region=region, target_schedule_utc=target_schedule_utc, target_lang=target_lang
+            custom_topic=custom_topic, is_deep_dive=False, region=region, target_schedule_utc=target_schedule_utc, target_lang=target_lang, schedule_times_by_lang=schedule_times_by_lang
         )
 
     def run_deep_dive_video_pipeline(
@@ -785,9 +822,10 @@ class VideoPipeline:
         region: str = "all",
         target_schedule_utc: Optional[datetime] = None,
         target_lang: Optional[str] = None,
+        schedule_times_by_lang: Optional[Dict[str, datetime]] = None,
     ) -> Dict[str, Any]:
         return self.run_long_video_pipeline(
-            custom_topic=custom_topic, is_deep_dive=True, region=region, target_schedule_utc=target_schedule_utc, target_lang=target_lang
+            custom_topic=custom_topic, is_deep_dive=True, region=region, target_schedule_utc=target_schedule_utc, target_lang=target_lang, schedule_times_by_lang=schedule_times_by_lang
         )
 
 

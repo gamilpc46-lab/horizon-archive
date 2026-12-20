@@ -172,6 +172,16 @@ def _merge_local_db(remote: Dict[str, Any], local: Dict[str, Any]) -> Dict[str, 
     r_set.update(l_set)
     merged["dashboard_settings"] = r_set
 
+    # 7. posted_comment_ids (union deduplicated zero-duplicate comment lock)
+    r_cids = [str(x) for x in (remote.get("posted_comment_ids") or []) if x]
+    l_cids = [str(x) for x in (local.get("posted_comment_ids") or []) if x]
+    seen_c = set(r_cids)
+    for cid in l_cids:
+        if cid not in seen_c:
+            r_cids.append(cid)
+            seen_c.add(cid)
+    merged["posted_comment_ids"] = r_cids[-2000:]
+
     return merged
 
 
@@ -207,9 +217,8 @@ def main() -> int:
 
         merged_pending = _merge_pending_comments(args.mode, remote_pending, base_pending, local_pending)
         merged_playlists = _merge_playlists(remote_playlists, local_playlists)
-        if args.mode == "append":
-            merged_db = _merge_local_db(remote_db, local_db)
-            _write_json(LOCAL_DB_PATH, merged_db)
+        merged_db = _merge_local_db(remote_db, local_db)
+        _write_json(LOCAL_DB_PATH, merged_db)
 
         _write_json(PENDING_PATH, merged_pending)
         _write_json(PLAYLISTS_PATH, merged_playlists)
