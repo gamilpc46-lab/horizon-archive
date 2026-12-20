@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HORIZON ARCHIVE — Autonomous Cloud Video Automation Control</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            gold: '#F59E0B',
+                            amber: '#D97706',
+                            dark: '#030712',
+                            card: '#0f172a',
+                            border: '#1e293b'
+                        }
+                    },
+                    fontFamily: {
+                        cinzel: ['Cinzel', 'serif'],
+                        sans: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #030712;
+            color: #f1f5f9;
+        }
+        .cinzel { font-family: 'Cinzel', serif; }
+        .mono { font-family: 'JetBrains Mono', monospace; }
+        .glow-gold {
+            text-shadow: 0 0 20px rgba(245, 158, 11, 0.4);
+        }
+        .glow-box {
+            box-shadow: 0 0 25px -5px rgba(245, 158, 11, 0.15);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #090d16;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1e293b;
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #334155;
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100 flex flex-col">
+
+    <!-- Top Navigation Header -->
+    <header class="border-b border-slate-800/80 bg-slate-950/80 backdrop-blur sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between">
+            <div class="flex items-center space-x-3.5">
+                <div class="w-10 h-10 rounded-lg bg-gradient-to-tr from-amber-600 to-amber-400 flex items-center justify-center shadow-lg shadow-amber-500/20">
+                    <i class="fa-solid fa-compass text-slate-950 text-xl font-bold"></i>
+                </div>
+                <div>
+                    <h1 class="cinzel text-lg sm:text-xl font-black tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-amber-400 to-amber-100 glow-gold">
+                        HORIZON ARCHIVE
+                    </h1>
+                    <p class="text-[10px] text-slate-400 uppercase tracking-widest font-semibold flex items-center gap-1.5">
+                        <span class="inline-block w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                        Autonomous Halal Cloud Video Engine
+                    </p>
+                </div>
+            </div>
+
+            <!-- Header Status & Time -->
+            <div class="flex items-center space-x-4">
+                <div class="hidden sm:flex flex-col text-right">
+                    <span class="text-xs text-slate-400 font-medium">Dhaka Time (BST)</span>
+                    <span id="clock-bst" class="mono text-sm font-semibold text-amber-400">--:--:--</span>
+                </div>
+                <a id="mobile-link-badge" href="#" target="_blank" class="hidden sm:flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-purple-500/10 text-purple-400 border border-purple-500/30 hover:bg-purple-500/20 transition" title="Open on Mobile Phone from Anywhere">
+                    <i class="fa-solid fa-mobile-screen text-[11px]"></i>
+                    <span id="mobile-link-text">Mobile Link</span>
+                </a>
+                <div id="mode-badge" class="px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-amber-500/10 text-amber-400 border border-amber-500/30 flex items-center gap-1.5">
+                    <i class="fa-solid fa-shield-halved text-[11px]"></i>
+                    <span id="mode-badge-text">Review Mode</span>
+                </div>
+                <button onclick="refreshData()" title="Refresh Dashboard" class="p-2 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-300 hover:text-white transition">
+                    <i class="fa-solid fa-rotate text-sm" id="refresh-icon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+
+        <!-- Stats Overview Grid -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="bg-slate-900/60 border border-slate-800/80 rounded-xl p-4.5 glow-box">
+                <div class="flex items-center justify-between">
+                    <span class="text-xs font-medium text-slate-400">Total Videos</span>
+                    <i class="fa-solid fa-film text-slate-500 text-sm"></i>
+                </div>
+                <div class="mt-2 flex items-baseline gap-2">
+                    <span id="stat-total-videos" class="text-2xl font-bold text-white mono">0</span>
+                    <span class="text-[11px] text-emerald-400 font-medium">Rendered</span>
+                </div>
+            </div>
+
+            <div class="bg-slate-900/60 border border-slate-800/80 rounded-xl p-4.5 glow-box">
+                <div class="flex items-center justify-between">
+                    <span class="text-xs font-medium text-slate-400">Pending Review</span>
+                    <i class="fa-solid fa-hourglass-half text-amber-400 text-sm animate-pulse"></i>
+                </div>
+                <div class="mt-2 flex items-baseline gap-2">
+                    <span id="stat-pending-review" class="text-2xl font-bold text-amber-400 mono">0</span>
+                    <span class="text-[11px] text-slate-400">Needs Approval</span>
+                </div>
+            </div>
+
+            <div class="bg-slate-900/60 border border-slate-800/80 rounded-xl p-4.5 glow-box">
+                <div class="flex items-center justify-between">
+                    <span class="text-xs font-medium text-slate-400">Published</span>
+                    <i class="fa-solid fa-circle-check text-emerald-400 text-sm"></i>
+                </div>
+                <div class="mt-2 flex items-baseline gap-2">
+                    <span id="stat-published" class="text-2xl font-bold text-emerald-400 mono">0</span>
+                    <span class="text-[11px] text-slate-400">Social Channels</span>
+                </div>
+            </div>
+
+            <div class="bg-slate-900/60 border border-slate-800/80 rounded-xl p-4.5 glow-box">
+                <div class="flex items-center justify-between">
+                    <span class="text-xs font-medium text-slate-400">Active Pipeline</span>
+                    <i class="fa-solid fa-bolt text-amber-400 text-sm"></i>
+                </div>
+                <div class="mt-2 flex items-baseline gap-2">
+                    <span id="stat-pipeline-state" class="text-sm font-semibold text-white truncate">100% Halal AI</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Master Automation & Controls Card -->
+        <section class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 glow-box">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 pb-6 border-b border-slate-800/80">
+                <div>
+                    <h2 class="text-lg font-bold text-white flex items-center gap-2">
+                        <i class="fa-solid fa-sliders text-amber-400"></i>
+                        Master Control Center
+                    </h2>
+                    <p class="text-xs text-slate-400 mt-0.5">Configure 24/7 autonomous scheduling, operating mode, and target social platforms.</p>
+                </div>
+                <!-- Master Mode Switch Button -->
+                <div class="flex items-center bg-slate-950 p-1.5 rounded-xl border border-slate-800">
+                    <button id="btn-mode-review" onclick="setMasterMode('review')" class="px-4 py-2 rounded-lg text-xs font-semibold transition flex items-center gap-1.5 bg-amber-500 text-slate-950 shadow-md">
+                        <i class="fa-solid fa-eye text-xs"></i>
+                        Review Mode (Default)
+                    </button>
+                    <button id="btn-mode-auto" onclick="setMasterMode('full_auto')" class="px-4 py-2 rounded-lg text-xs font-semibold text-slate-400 hover:text-white transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-robot text-xs"></i>
+                        Full Auto Mode
+                    </button>
+                </div>
+            </div>
+
+            <!-- Toggles & Scheduling Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-6">
+                <!-- Video Engines Toggles -->
+                <div class="space-y-3">
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">Content Engines</h3>
+                    <div class="flex items-center justify-between p-3 rounded-xl bg-slate-950/60 border border-slate-800/80">
+                        <div class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-mobile-screen text-amber-400"></i>
+                            <div>
+                                <div class="text-xs font-semibold text-white">Shorts Engine (9:16)</div>
+                                <div class="text-[10px] text-slate-400">45-58s Halal Documentary</div>
+                            </div>
+                        </div>
+                        <input type="checkbox" id="toggle-shorts" checked onchange="updateSetting('shorts_engine_enabled', this.checked)" class="w-4 h-4 accent-amber-500 rounded cursor-pointer">
+                    </div>
+                    <div class="flex items-center justify-between p-3 rounded-xl bg-slate-950/60 border border-slate-800/80">
+                        <div class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-tv text-amber-400"></i>
+                            <div>
+                                <div class="text-xs font-semibold text-white">Long Doc Engine (16:9)</div>
+                                <div class="text-[10px] text-slate-400">8-10 Min Mid-Roll Monetized</div>
+                            </div>
+                        </div>
+                        <input type="checkbox" id="toggle-long" checked onchange="updateSetting('long_engine_enabled', this.checked)" class="w-4 h-4 accent-amber-500 rounded cursor-pointer">
+                    </div>
+                </div>
+
+                <!-- Channels Distribution Toggles -->
+                <div class="space-y-3">
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">Publishing Channels</h3>
+                    <div class="flex items-center justify-between p-3 rounded-xl bg-slate-950/60 border border-slate-800/80">
+                        <div class="flex items-center gap-2.5">
+                            <i class="fa-brands fa-youtube text-red-500 text-sm"></i>
+                            <div>
+                                <div class="text-xs font-semibold text-white">YouTube Channel</div>
+                                <div class="text-[10px] text-slate-400">@horizonarchivehq</div>
+                            </div>
+                        </div>
+                        <input type="checkbox" id="toggle-yt" checked onchange="updateSetting('yt_enabled', this.checked)" class="w-4 h-4 accent-amber-500 rounded cursor-pointer">
+                    </div>
+                    <div class="flex items-center justify-between p-3 rounded-xl bg-slate-950/60 border border-slate-800/80">
+                        <div class="flex items-center gap-2.5">
+                            <i class="fa-brands fa-facebook text-blue-500 text-sm"></i>
+                            <div>
+                                <div class="text-xs font-semibold text-white">Facebook Page</div>
+                                <div class="text-[10px] text-slate-400">@horizonarchive</div>
+                            </div>
+                        </div>
+                        <input type="checkbox" id="toggle-fb" checked onchange="updateSetting('fb_enabled', this.checked)" class="w-4 h-4 accent-amber-500 rounded cursor-pointer">
+                    </div>
+                    <div class="flex items-center justify-between p-3 rounded-xl bg-slate-950/60 border border-slate-800/80">
+                        <div class="flex items-center gap-2.5">
+                            <i class="fa-brands fa-tiktok text-slate-200 text-sm"></i>
+                            <div>
+                                <div class="text-xs font-semibold text-white">TikTok Channel</div>
+                                <div class="text-[10px] text-slate-400">@horizonarchivehq</div>
+                            </div>
+                        </div>
+                        <input type="checkbox" id="toggle-tt" checked onchange="updateSetting('tt_enabled', this.checked)" class="w-4 h-4 accent-amber-500 rounded cursor-pointer">
+                    </div>
+                </div>
+
+                <!-- Schedule & Manual Triggers -->
+                <div class="space-y-3">
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">Schedule & Fast Trigger</h3>
+                    <div class="p-3 rounded-xl bg-slate-950/60 border border-slate-800/80 space-y-2">
+                        <div class="text-[11px] text-slate-300 font-medium">Daily Cloud Schedule (Peak US/UK):</div>
+                        <div class="flex items-center gap-2">
+                            <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] mono text-amber-400 font-semibold" title="11:00 AM EST (US Lunch) / 04:00 PM GMT (UK Commute)">10:00 PM BST</span>
+                            <span class="px-2 py-0.5 rounded bg-slate-800 text-[11px] mono text-amber-400 font-semibold" title="03:00 PM EST (US Peak Evening) / 08:00 PM GMT (UK Prime)">02:00 AM BST</span>
+                        </div>
+                        <div class="text-[10px] text-slate-400">🔥 Aligned with US (EST/PST) & UK/Europe Peak Viral Hours</div>
+                    </div>
+                    <!-- Quick Trigger Actions -->
+                    <div class="grid grid-cols-2 gap-2 pt-1">
+                        <button onclick="triggerImmediateGeneration('short')" class="px-3 py-2 rounded-lg bg-amber-500/10 hover:bg-amber-500/20 border border-amber-500/30 text-amber-400 text-xs font-semibold transition flex items-center justify-center gap-1.5">
+                            <i class="fa-solid fa-bolt text-[11px]"></i>
+                            Shorts Now
+                        </button>
+                        <button onclick="triggerImmediateGeneration('long')" class="px-3 py-2 rounded-lg bg-blue-500/10 hover:bg-blue-500/20 border border-blue-500/30 text-blue-400 text-xs font-semibold transition flex items-center justify-center gap-1.5">
+                            <i class="fa-solid fa-film text-[11px]"></i>
+                            Long Doc Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Custom Topic Queue Input -->
+            <div class="mt-6 pt-6 border-t border-slate-800/80">
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                    <div class="relative flex-1">
+                        <i class="fa-solid fa-lightbulb absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-500 text-xs"></i>
+                        <input id="input-custom-topic" type="text" placeholder="Queue a custom topic (e.g. 'Trappist-1 Exoplanets' or 'Mariana Trench Hydrothermal Vents')..." class="w-full bg-slate-950 border border-slate-800 rounded-xl pl-9 pr-4 py-2.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-amber-500/50">
+                    </div>
+                    <select id="select-custom-type" class="bg-slate-950 border border-slate-800 rounded-xl px-3 py-2.5 text-xs text-white focus:outline-none focus:border-amber-500/50">
+                        <option value="short">Shorts (9:16)</option>
+                        <option value="long">Long Doc (16:9)</option>
+                    </select>
+                    <button onclick="queueCustomTopic()" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold text-xs transition flex items-center justify-center gap-2 whitespace-nowrap shadow-md shadow-amber-500/10">
+                        <i class="fa-solid fa-plus text-xs"></i>
+                        Add to Queue
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Human-In-The-Loop Pending Review Queue -->
+        <section class="space-y-4">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h2 class="text-lg font-bold text-white flex items-center gap-2">
+                        <i class="fa-solid fa-clock-rotate-left text-amber-400"></i>
+                        Pending Review Queue
+                    </h2>
+                    <p class="text-xs text-slate-400">Review generated videos, edit copy, and approve for instant publishing.</p>
+                </div>
+                <span id="queue-count-badge" class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20">0 Pending</span>
+            </div>
+
+            <!-- Videos Review Container -->
+            <div id="review-cards-container" class="space-y-4">
+                <!-- Dynamically populated or empty placeholder -->
+                <div id="no-review-placeholder" class="bg-slate-900/40 border border-dashed border-slate-800 rounded-2xl p-12 text-center">
+                    <div class="w-12 h-12 rounded-full bg-slate-800/80 text-slate-500 flex items-center justify-center mx-auto mb-3">
+                        <i class="fa-solid fa-check text-lg text-emerald-400"></i>
+                    </div>
+                    <h3 class="text-sm font-semibold text-slate-300">All Clear! No Videos Pending Review</h3>
+                    <p class="text-xs text-slate-500 mt-1 max-w-sm mx-auto">New videos generated by the scheduled cloud worker or manual trigger will appear here for one-click approval.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Live Activity & Event Stream -->
+        <section class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 glow-box space-y-3">
+            <div class="flex items-center justify-between">
+                <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-terminal text-amber-400 text-xs"></i>
+                    Live Automation Activity Logs
+                </h3>
+                <span class="text-[10px] text-slate-500 font-mono flex items-center gap-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+                    Realtime Sync Active
+                </span>
+            </div>
+            <div id="activity-logs-box" class="h-44 overflow-y-auto bg-slate-950 border border-slate-800/80 rounded-xl p-3 mono text-xs text-slate-400 space-y-1.5">
+                <div class="text-slate-600">[System Initialized] Horizon Archive cloud interface ready.</div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-800/80 bg-slate-950 py-4 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 text-center text-xs text-slate-500">
+            HORIZON ARCHIVE &copy; 2026 — 100% Free Autonomous Halal Cloud Video Engine
+        </div>
+    </footer>
+
+    <script>
+        // Live BST Clock (UTC+6)
+        function updateBSTClock() {
+            const now = new Date();
+            const utcTime = now.getTime() + (now.getTimezoneOffset() * 60000);
+            const bstTime = new Date(utcTime + (3600000 * 6));
+            const hours = String(bstTime.getHours()).padStart(2, '0');
+            const minutes = String(bstTime.getMinutes()).padStart(2, '0');
+            const seconds = String(bstTime.getSeconds()).padStart(2, '0');
+            document.getElementById('clock-bst').innerText = `${hours}:${minutes}:${seconds} BST`;
+        }
+        setInterval(updateBSTClock, 1000);
+        updateBSTClock();
+
+        // Master Mode Switcher
+        async function setMasterMode(mode) {
+            const btnReview = document.getElementById('btn-mode-review');
+            const btnAuto = document.getElementById('btn-mode-auto');
+            const badge = document.getElementById('mode-badge');
+            const badgeText = document.getElementById('mode-badge-text');
+
+            if (mode === 'review') {
+                btnReview.className = "px-4 py-2 rounded-lg text-xs font-semibold transition flex items-center gap-1.5 bg-amber-500 text-slate-950 shadow-md";
+                btnAuto.className = "px-4 py-2 rounded-lg text-xs font-semibold text-slate-400 hover:text-white transition flex items-center gap-1.5";
+                badge.className = "px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-amber-500/10 text-amber-400 border border-amber-500/30 flex items-center gap-1.5";
+                badgeText.innerText = "Review Mode";
+            } else {
+                btnAuto.className = "px-4 py-2 rounded-lg text-xs font-semibold transition flex items-center gap-1.5 bg-emerald-500 text-slate-950 shadow-md";
+                btnReview.className = "px-4 py-2 rounded-lg text-xs font-semibold text-slate-400 hover:text-white transition flex items-center gap-1.5";
+                badge.className = "px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 flex items-center gap-1.5";
+                badgeText.innerText = "Full Auto Mode";
+            }
+            try {
+                await fetch('/api/mode', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({ mode })
+                });
+                logActivity(`[Mode Changed] System now operating in ${mode.toUpperCase()} mode.`);
+            } catch(e) {
+                console.warn(e);
+            }
+        }
+
+        // Trigger Immediate Generation
+        async function triggerImmediateGeneration(type) {
+            const name = type === 'short' ? 'Shorts (9:16)' : 'Long Documentary (16:9)';
+            logActivity(`[Trigger Manual] Immediate generation started for ${name}`);
+            try {
+                const res = await fetch('/api/trigger', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({ mode: type })
+                });
+                const data = await res.json();
+                alert(`🚀 ${name} generation job started successfully in the background!\n\nVideo will appear in the Review Queue below once rendering finishes.`);
+            } catch(e) {
+                alert(`Trigger failed: ${e}`);
+            }
+        }
+
+        // Publish Video Action
+        async function publishVideo(videoId, platform, btnElement) {
+            if (btnElement) {
+                btnElement.disabled = true;
+                btnElement.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> Publishing to ${platform.toUpperCase()}...`;
+            }
+            logActivity(`[Publishing Initiated] Video ${videoId.slice(0, 8)}... to ${platform.toUpperCase()}`);
+
+            try {
+                const res = await fetch('/api/publish', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({ video_id: videoId, platform: platform })
+                });
+                const data = await res.json();
+                if (data.success) {
+                    alert(`🎉 Successfully published video to ${platform.toUpperCase()}!\n\nCheck live post on YouTube, Facebook, or TikTok.`);
+                    refreshData();
+                } else {
+                    alert(`Publishing failed: ${data.error || JSON.stringify(data)}`);
+                    if (btnElement) {
+                        btnElement.disabled = false;
+                        btnElement.innerText = "Retry Publish";
+                    }
+                }
+            } catch(e) {
+                alert(`Network error during publishing: ${e}`);
+                if (btnElement) {
+                    btnElement.disabled = false;
+                    btnElement.innerText = "Retry";
+                }
+            }
+        }
+
+        // Activity Logger
+        function logActivity(text) {
+            const box = document.getElementById('activity-logs-box');
+            const now = new Date().toLocaleTimeString();
+            const div = document.createElement('div');
+            div.className = "hover:text-slate-200 transition py-0.5";
+            div.innerHTML = `<span class="text-amber-500/70 font-semibold">[${now}]</span> ${text}`;
+            box.insertBefore(div, box.firstChild);
+        }
+
+        // Refresh Data & Populate Dashboard
+        async function refreshData() {
+            const icon = document.getElementById('refresh-icon');
+            if (icon) icon.classList.add('fa-spin');
+
+            try {
+                const res = await fetch('/api/data');
+                const data = await res.json();
+
+                // Mobile URL badge
+                if (data.mobile_url) {
+                    const mb = document.getElementById('mobile-link-badge');
+                    if (mb) {
+                        mb.href = data.mobile_url;
+                        document.getElementById('mobile-link-text').innerText = "📱 Mobile Link";
+                    }
+                }
+                document.getElementById('stat-pending-review').innerText = data.stats.pending || 0;
+                document.getElementById('stat-published').innerText = data.stats.published || 0;
+                document.getElementById('queue-count-badge').innerText = `${data.stats.pending || 0} Pending`;
+
+                // Settings
+                if (data.settings && data.settings.master_mode) {
+                    const isAuto = data.settings.master_mode === 'full_auto';
+                    document.getElementById('mode-badge-text').innerText = isAuto ? "Full Auto Mode" : "Review Mode";
+                }
+
+                // Render Review Queue
+                const container = document.getElementById('review-cards-container');
+                const pendingVideos = (data.videos || []).filter(v => v.review_status === 'pending_review');
+
+                if (pendingVideos.length === 0) {
+                    container.innerHTML = `
+                        <div class="bg-slate-900/40 border border-dashed border-slate-800 rounded-2xl p-12 text-center">
+                            <div class="w-12 h-12 rounded-full bg-slate-800/80 text-slate-500 flex items-center justify-center mx-auto mb-3">
+                                <i class="fa-solid fa-check text-lg text-emerald-400"></i>
+                            </div>
+                            <h3 class="text-sm font-semibold text-slate-300">All Clear! No Videos Pending Review</h3>
+                            <p class="text-xs text-slate-500 mt-1 max-w-sm mx-auto">New videos generated by the scheduled cloud worker or manual trigger will appear here for one-click approval.</p>
+                        </div>
+                    `;
+                } else {
+                    container.innerHTML = pendingVideos.map(v => {
+                        const isShort = v.video_type === 'short';
+                        const badgeColor = isShort ? 'bg-amber-500/20 text-amber-400 border-amber-500/30' : 'bg-blue-500/20 text-blue-400 border-blue-500/30';
+                        const typeLabel = isShort ? 'SHORTS (9:16)' : 'LONG DOC (16:9)';
+                        const ytDesc = (v.metadata && v.metadata.youtube && v.metadata.youtube.description) || '';
+
+                        return `
+                        <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-5 glow-box space-y-4">
+                            <div class="flex flex-col lg:flex-row gap-5 items-start">
+                                <!-- Video Player / Preview -->
+                                <div class="w-full lg:w-72 shrink-0 rounded-xl overflow-hidden bg-black border border-slate-800 flex items-center justify-center">
+                                    <video src="${v.web_video_url}" controls preload="metadata" class="w-full max-h-72 object-contain rounded-xl"></video>
+                                </div>
+
+                                <!-- Metadata Details -->
+                                <div class="flex-1 space-y-2.5">
+                                    <div class="flex items-center gap-2">
+                                        <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider border ${badgeColor}">
+                                            ${typeLabel}
+                                        </span>
+                                        <span class="text-xs text-slate-400 mono">ID: ${v.id.slice(0, 8)}</span>
+                                        <span class="text-xs text-amber-400/80 font-medium ml-auto flex items-center gap-1">
+                                            <i class="fa-solid fa-clock text-[10px]"></i> ${Math.round((v.metadata && v.metadata.duration) || 0)}s
+                                        </span>
+                                    </div>
+
+                                    <h3 class="text-base font-bold text-white">${v.title}</h3>
+                                    <p class="text-xs text-slate-400 line-clamp-2">${ytDesc}</p>
+
+                                    <!-- Channel Publishing Status Indicators -->
+                                    <div class="flex flex-wrap gap-2 pt-1 text-[11px]">
+                                        <span class="px-2 py-0.5 rounded bg-slate-950 border border-slate-800 text-slate-300 flex items-center gap-1">
+                                            <i class="fa-brands fa-youtube text-red-500"></i> YouTube: <span class="text-amber-400">${v.yt_status}</span>
+                                        </span>
+                                        <span class="px-2 py-0.5 rounded bg-slate-950 border border-slate-800 text-slate-300 flex items-center gap-1">
+                                            <i class="fa-brands fa-facebook text-blue-500"></i> Facebook: <span class="text-amber-400">${v.fb_status}</span>
+                                        </span>
+                                        <span class="px-2 py-0.5 rounded bg-slate-950 border border-slate-800 text-slate-300 flex items-center gap-1">
+                                            <i class="fa-brands fa-tiktok text-slate-300"></i> TikTok: <span class="text-amber-400">${v.tt_status}</span>
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Action Buttons -->
+                            <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-slate-800/80">
+                                <div class="flex items-center gap-2">
+                                    <button onclick="publishVideo('${v.id}', 'youtube', this)" class="px-3 py-1.5 rounded-lg bg-red-600/10 hover:bg-red-600/20 border border-red-500/30 text-red-400 text-xs font-semibold transition flex items-center gap-1.5">
+                                        <i class="fa-brands fa-youtube"></i> YouTube Only
+                                    </button>
+                                    <button onclick="publishVideo('${v.id}', 'facebook', this)" class="px-3 py-1.5 rounded-lg bg-blue-600/10 hover:bg-blue-600/20 border border-blue-500/30 text-blue-400 text-xs font-semibold transition flex items-center gap-1.5">
+                                        <i class="fa-brands fa-facebook"></i> Facebook Only
+                                    </button>
+                                    <button onclick="publishVideo('${v.id}', 'tiktok', this)" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 text-xs font-semibold transition flex items-center gap-1.5">
+                                        <i class="fa-brands fa-tiktok"></i> TikTok Only
+                                    </button>
+                                </div>
+                                <button onclick="publishVideo('${v.id}', 'all', this)" class="px-5 py-2 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-slate-950 text-xs font-bold transition flex items-center gap-2 shadow-lg shadow-emerald-500/20">
+                                    <i class="fa-solid fa-paper-plane text-xs"></i> Approve & Publish to All 3 Channels
+                                </button>
+                            </div>
+                        </div>
+                        `;
+                    }).join('');
+                }
+
+            } catch(e) {
+                console.error("Dashboard refresh error:", e);
+            } finally {
+                if (icon) setTimeout(() => icon.classList.remove('fa-spin'), 600);
+            }
+        }
+
+        // Load Initial State
+        refreshData();
+    </script>
+</body>
+</html>

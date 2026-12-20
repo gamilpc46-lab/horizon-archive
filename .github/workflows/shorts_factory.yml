@@ -1,0 +1,200 @@
+name: Horizon Archive - Shorts & Reels Factory
+
+permissions:
+  contents: write
+
+on:
+  workflow_dispatch:
+    inputs:
+      lang:
+        description: 'Target Language (en, es, de, fr, pt, ja, ko)'
+        required: true
+        default: 'en'
+        type: choice
+        options:
+          - en
+          - es
+          - de
+          - fr
+          - pt
+          - ja
+          - ko
+      slot:
+        description: 'Short Slot'
+        required: true
+        default: 'short1'
+        type: choice
+        options:
+          - short1
+          - short2
+          - short3
+      topic:
+        description: 'Optional Custom Topic'
+        required: false
+        default: ''
+        type: string
+      platform:
+        description: 'Target Platform (all, facebook, youtube)'
+        required: false
+        default: 'all'
+        type: choice
+        options:
+          - all
+          - facebook
+          - youtube
+  schedule:
+    # 6 hours before country prime-time publish (BDT UTC+6 -> UTC)
+    - cron: '0 21 * * *'   # JA Short #1 (03:00 BDT render -> 09:00 BDT publish)
+    - cron: '30 21 * * *'  # KO Short #1 (03:30 BDT render -> 09:30 BDT publish)
+    - cron: '0 3 * * *'    # JA Short #2 (09:00 BDT render -> 15:00 BDT publish)
+    - cron: '30 3 * * *'   # KO Short #2 (09:30 BDT render -> 15:30 BDT publish)
+    - cron: '0 6 * * *'    # DE Short #1 (12:00 BDT render -> 18:00 BDT publish)
+    - cron: '15 6 * * *'   # FR Short #1 (12:15 BDT render -> 18:15 BDT publish)
+    - cron: '30 6 * * *'   # ES Short #1 (12:30 BDT render -> 18:30 BDT publish)
+    - cron: '0 7 * * *'    # JA Short #3 (13:00 BDT render -> 19:00 BDT publish)
+    - cron: '30 7 * * *'   # KO Short #3 (13:30 BDT render -> 19:30 BDT publish)
+    - cron: '0 9 * * *'    # PT Short #1 (15:00 BDT render -> 21:00 BDT publish)
+    - cron: '0 11 * * *'   # DE Short #2 & EN Short #1 (17:00 BDT render -> 23:00 BDT publish)
+    - cron: '15 11 * * *'  # FR Short #2 (17:15 BDT render -> 23:15 BDT publish)
+    - cron: '0 13 * * *'   # ES Short #2 (19:00 BDT render -> 01:00 BDT publish)
+    - cron: '0 15 * * *'   # DE Short #3 & PT Short #2 (21:00 BDT render -> 03:00 BDT publish)
+    - cron: '15 15 * * *'  # FR Short #3 (21:15 BDT render -> 03:15 BDT publish)
+    - cron: '0 16 * * *'   # EN Short #2 (22:00 BDT render -> 04:00 BDT publish)
+    - cron: '0 18 * * *'   # ES Short #3 (00:00 BDT render -> 06:00 BDT publish)
+    - cron: '0 19 * * *'   # PT Short #3 (01:00 BDT render -> 07:00 BDT publish)
+    - cron: '30 20 * * *'  # EN Short #3 (02:30 BDT render -> 08:30 BDT publish)
+
+jobs:
+  resolve_slot:
+    name: Resolve Prime-Time Short Slot
+    runs-on: ubuntu-latest
+    outputs:
+      targets: ${{ steps.map.outputs.targets }}
+    steps:
+      - id: map
+        env:
+          CRON_EXPR: ${{ github.event.schedule }}
+          DISPATCH_LANG: ${{ github.event.inputs.lang }}
+          DISPATCH_SLOT: ${{ github.event.inputs.slot }}
+        run: |
+          python - << 'PY'
+          import json, os
+          cron_map = {
+              "0 21 * * *":  [{"lang": "ja", "slot": "short1"}],
+              "30 21 * * *": [{"lang": "ko", "slot": "short1"}],
+              "0 3 * * *":   [{"lang": "ja", "slot": "short2"}],
+              "30 3 * * *":  [{"lang": "ko", "slot": "short2"}],
+              "0 6 * * *":   [{"lang": "de", "slot": "short1"}],
+              "15 6 * * *":  [{"lang": "fr", "slot": "short1"}],
+              "30 6 * * *":  [{"lang": "es", "slot": "short1"}],
+              "0 7 * * *":   [{"lang": "ja", "slot": "short3"}],
+              "30 7 * * *":  [{"lang": "ko", "slot": "short3"}],
+              "0 9 * * *":   [{"lang": "pt", "slot": "short1"}],
+              "0 11 * * *":  [{"lang": "de", "slot": "short2"}, {"lang": "en", "slot": "short1"}],
+              "15 11 * * *": [{"lang": "fr", "slot": "short2"}],
+              "0 13 * * *":  [{"lang": "es", "slot": "short2"}],
+              "0 15 * * *":  [{"lang": "de", "slot": "short3"}, {"lang": "pt", "slot": "short2"}],
+              "15 15 * * *": [{"lang": "fr", "slot": "short3"}],
+              "0 16 * * *":  [{"lang": "en", "slot": "short2"}],
+              "0 18 * * *":  [{"lang": "es", "slot": "short3"}],
+              "0 19 * * *":  [{"lang": "pt", "slot": "short3"}],
+              "30 20 * * *": [{"lang": "en", "slot": "short3"}],
+          }
+          c = os.environ.get("CRON_EXPR", "").strip()
+          if c in cron_map:
+              targets = cron_map[c]
+          else:
+              targets = [{"lang": os.environ.get("DISPATCH_LANG") or "en", "slot": os.environ.get("DISPATCH_SLOT") or "short1"}]
+          print("targets=" + json.dumps(targets))
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("targets=" + json.dumps(targets) + "\n")
+          PY
+
+  render_short:
+    name: Render & Schedule Short
+    needs: resolve_slot
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        target: ${{ fromJson(needs.resolve_slot.outputs.targets) }}
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install System Dependencies (CJK & Global Fonts)
+        run: |
+          if ! fc-list | grep -qi "Noto Sans CJK"; then
+            sudo find /etc/apt/sources.list.d/ -maxdepth 1 -type f ! -name 'ubuntu*' -delete || true
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends fonts-montserrat fonts-noto-cjk libfontconfig1
+            sudo fc-cache -f
+          fi
+
+      - name: Install Python Requirements
+        run: |
+          pip install -r requirements.txt
+
+      - name: Run Shorts Factory
+        env:
+          MASTER_MODE: full_auto
+          TARGET_PLATFORM: ${{ github.event.inputs.platform || 'all' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_REFRESH_TOKEN_ES: ${{ secrets.YOUTUBE_REFRESH_TOKEN_ES }}
+          YOUTUBE_REFRESH_TOKEN_DE: ${{ secrets.YOUTUBE_REFRESH_TOKEN_DE }}
+          YOUTUBE_REFRESH_TOKEN_FR: ${{ secrets.YOUTUBE_REFRESH_TOKEN_FR }}
+          YOUTUBE_REFRESH_TOKEN_PT: ${{ secrets.YOUTUBE_REFRESH_TOKEN_PT }}
+          YOUTUBE_REFRESH_TOKEN_JA: ${{ secrets.YOUTUBE_REFRESH_TOKEN_JA }}
+          YOUTUBE_REFRESH_TOKEN_KO: ${{ secrets.YOUTUBE_REFRESH_TOKEN_KO }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          FB_PAGE_ID_ES: ${{ secrets.FB_PAGE_ID_ES }}
+          FB_PAGE_ACCESS_TOKEN_ES: ${{ secrets.FB_PAGE_ACCESS_TOKEN_ES }}
+          FB_PAGE_ID_DE: ${{ secrets.FB_PAGE_ID_DE }}
+          FB_PAGE_ACCESS_TOKEN_DE: ${{ secrets.FB_PAGE_ACCESS_TOKEN_DE }}
+          FB_PAGE_ID_FR: ${{ secrets.FB_PAGE_ID_FR }}
+          FB_PAGE_ACCESS_TOKEN_FR: ${{ secrets.FB_PAGE_ACCESS_TOKEN_FR }}
+          FB_PAGE_ID_PT: ${{ secrets.FB_PAGE_ID_PT }}
+          FB_PAGE_ACCESS_TOKEN_PT: ${{ secrets.FB_PAGE_ACCESS_TOKEN_PT }}
+          FB_PAGE_ID_JA: ${{ secrets.FB_PAGE_ID_JA }}
+          FB_PAGE_ACCESS_TOKEN_JA: ${{ secrets.FB_PAGE_ACCESS_TOKEN_JA }}
+          FB_PAGE_ID_KO: ${{ secrets.FB_PAGE_ID_KO }}
+          FB_PAGE_ACCESS_TOKEN_KO: ${{ secrets.FB_PAGE_ACCESS_TOKEN_KO }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_ACCESS_TOKEN: ${{ secrets.TIKTOK_ACCESS_TOKEN }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          TIKTOK_OPEN_ID: ${{ secrets.TIKTOK_OPEN_ID }}
+        run: |
+          TOPIC="${{ github.event.inputs.topic || '' }}"
+          if [ -n "$TOPIC" ]; then
+            python run_engine.py --mode short --lang "${{ matrix.target.lang }}" --slot "${{ matrix.target.slot }}" --topic "$TOPIC"
+          else
+            python run_engine.py --mode short --lang "${{ matrix.target.lang }}" --slot "${{ matrix.target.slot }}"
+          fi
+
+      - name: Persist Anti-Duplicate History & Queues to Repo
+        if: always()
+        run: |
+          python scripts/sync_repo_state.py --mode append --message "chore: sync ${{ matrix.target.lang }} ${{ matrix.target.slot }} history [skip ci]"

@@ -1,0 +1,32 @@
+{
+  "playlists": {
+    "fr": {
+      "playlist_id": "PLDZhOzwiaUQk",
+      "title": "Documentaires Complets — Horizon Archive"
+    },
+    "pt": {
+      "playlist_id": "PLAWWIHKb-OXQ",
+      "title": "Documentários Completos — Horizon Archive"
+    },
+    "en": {
+      "playlist_id": "PLZD0J4LFUuDI",
+      "title": "Full Documentaries — Horizon Archive"
+    },
+    "ja": {
+      "playlist_id": "PLDtFYo9tsBH8",
+      "title": "完全版ドキュメンタリー — Horizon Archive"
+    },
+    "ko": {
+      "playlist_id": "PLXY4nmxWc5jE",
+      "title": "전체 다큐멘터리 — Horizon Archive"
+    },
+    "es": {
+      "playlist_id": "PLRSC8dwczJfY",
+      "title": "Documentales Completos — Horizon Archive"
+    },
+    "de": {
+      "playlist_id": "PLNdGql0R-XeI",
+      "title": "Vollständige Dokumentationen — Horizon Archive"
+    }
+  }
+}

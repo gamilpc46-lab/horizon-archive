@@ -1,0 +1,86 @@
+name: Horizon Archive - Social Publisher
+
+on:
+  workflow_dispatch:
+    inputs:
+      video_id:
+        description: 'UUID of video from Supabase database'
+        required: true
+        type: string
+      platform:
+        description: 'Publish Destination'
+        required: true
+        default: 'all'
+        type: choice
+        options:
+          - all
+          - youtube
+          - facebook
+          - tiktok
+  repository_dispatch:
+    types: [publish-video]
+
+jobs:
+  publish:
+    name: Publish Approved Video to Social Channels
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install Dependencies
+        run: |
+          pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run Publishing Engine
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_REFRESH_TOKEN_ES: ${{ secrets.YOUTUBE_REFRESH_TOKEN_ES }}
+          YOUTUBE_REFRESH_TOKEN_DE: ${{ secrets.YOUTUBE_REFRESH_TOKEN_DE }}
+          YOUTUBE_REFRESH_TOKEN_FR: ${{ secrets.YOUTUBE_REFRESH_TOKEN_FR }}
+          YOUTUBE_REFRESH_TOKEN_PT: ${{ secrets.YOUTUBE_REFRESH_TOKEN_PT }}
+          YOUTUBE_REFRESH_TOKEN_JA: ${{ secrets.YOUTUBE_REFRESH_TOKEN_JA }}
+          YOUTUBE_REFRESH_TOKEN_KO: ${{ secrets.YOUTUBE_REFRESH_TOKEN_KO }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          FB_PAGE_ID_ES: ${{ secrets.FB_PAGE_ID_ES }}
+          FB_PAGE_ACCESS_TOKEN_ES: ${{ secrets.FB_PAGE_ACCESS_TOKEN_ES }}
+          FB_PAGE_ID_DE: ${{ secrets.FB_PAGE_ID_DE }}
+          FB_PAGE_ACCESS_TOKEN_DE: ${{ secrets.FB_PAGE_ACCESS_TOKEN_DE }}
+          FB_PAGE_ID_FR: ${{ secrets.FB_PAGE_ID_FR }}
+          FB_PAGE_ACCESS_TOKEN_FR: ${{ secrets.FB_PAGE_ACCESS_TOKEN_FR }}
+          FB_PAGE_ID_PT: ${{ secrets.FB_PAGE_ID_PT }}
+          FB_PAGE_ACCESS_TOKEN_PT: ${{ secrets.FB_PAGE_ACCESS_TOKEN_PT }}
+          FB_PAGE_ID_JA: ${{ secrets.FB_PAGE_ID_JA }}
+          FB_PAGE_ACCESS_TOKEN_JA: ${{ secrets.FB_PAGE_ACCESS_TOKEN_JA }}
+          FB_PAGE_ID_KO: ${{ secrets.FB_PAGE_ID_KO }}
+          FB_PAGE_ACCESS_TOKEN_KO: ${{ secrets.FB_PAGE_ACCESS_TOKEN_KO }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_ACCESS_TOKEN: ${{ secrets.TIKTOK_ACCESS_TOKEN }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          TIKTOK_OPEN_ID: ${{ secrets.TIKTOK_OPEN_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          INPUT_VIDEO_ID: ${{ github.event.inputs.video_id }}
+          INPUT_PLATFORM: ${{ github.event.inputs.platform || 'all' }}
+        run: |
+          python -c "
+          import os
+          video_id = os.environ.get('INPUT_VIDEO_ID', '')
+          platform = os.environ.get('INPUT_PLATFORM', 'all')
+          print(f'Starting publishing job for video {video_id} to {platform}...')
+          "

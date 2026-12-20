@@ -1,0 +1,174 @@
+name: Horizon Archive - Long Documentary Factory
+
+permissions:
+  contents: write
+
+on:
+  workflow_dispatch:
+    inputs:
+      lang:
+        description: 'Target Language (en, es, de, fr, pt, ja, ko)'
+        required: true
+        default: 'en'
+        type: choice
+        options:
+          - en
+          - es
+          - de
+          - fr
+          - pt
+          - ja
+          - ko
+      mode:
+        description: 'Format (auto=BDT day alternation, medium=8-12m, deep_dive=30-40m)'
+        required: true
+        default: 'auto'
+        type: choice
+        options:
+          - auto
+          - medium
+          - deep_dive
+      topic:
+        description: 'Optional Custom Topic'
+        required: false
+        default: ''
+        type: string
+      platform:
+        description: 'Target Platform (all, facebook, youtube)'
+        required: false
+        default: 'all'
+        type: choice
+        options:
+          - all
+          - facebook
+          - youtube
+  schedule:
+    # 6 hours before country prime-time publish (BDT UTC+6 -> UTC)
+    # Day rotation determined automatically by Target Publish Day (BDT):
+    #   Sat/Mon/Wed/Fri = 8-12m (medium) | Sun/Tue/Thu = 30-40m (deep_dive)
+    - cron: '0 5 * * *'    # JA Long (11:00 BDT render -> 17:00 BDT publish)
+    - cron: '30 5 * * *'   # KO Long (11:30 BDT render -> 17:30 BDT publish)
+    - cron: '0 13 * * *'   # DE Long (19:00 BDT render -> 01:00 BDT publish)
+    - cron: '15 13 * * *'  # FR Long (19:15 BDT render -> 01:15 BDT publish)
+    - cron: '0 15 * * *'   # ES Long (21:00 BDT render -> 03:00 BDT publish)
+    - cron: '0 17 * * *'   # PT Long (23:00 BDT render -> 05:00 BDT publish)
+    - cron: '30 18 * * *'  # EN Long (00:30 BDT render -> 06:30 BDT publish)
+
+jobs:
+  resolve_slot:
+    name: Resolve Prime-Time Long Slot
+    runs-on: ubuntu-latest
+    outputs:
+      lang: ${{ steps.map.outputs.lang }}
+    steps:
+      - id: map
+        env:
+          CRON_EXPR: ${{ github.event.schedule }}
+          DISPATCH_LANG: ${{ github.event.inputs.lang }}
+        run: |
+          python - << 'PY'
+          import os
+          cron_map = {
+              "0 5 * * *":   "ja",
+              "30 5 * * *":  "ko",
+              "0 13 * * *":  "de",
+              "15 13 * * *": "fr",
+              "0 15 * * *":  "es",
+              "0 17 * * *":  "pt",
+              "30 18 * * *": "en",
+          }
+          c = os.environ.get("CRON_EXPR", "").strip()
+          lang = cron_map.get(c, os.environ.get("DISPATCH_LANG") or "en")
+          print("lang=" + lang)
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("lang=" + lang + "\n")
+          PY
+
+  render_long:
+    name: Render & Schedule Long Documentary
+    needs: resolve_slot
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Ensure Adequate Runner Disk Space
+        run: |
+          FREE_GB=$(df -BG / | awk 'NR==2 {print $4}' | tr -d 'G')
+          echo "Initial free disk: ${FREE_GB} GB"
+          if [ "$FREE_GB" -lt 18 ]; then
+            sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /usr/local/share/boost "$AGENT_TOOLSDIRECTORY"
+          fi
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install System Dependencies (CJK & Global Fonts)
+        run: |
+          if ! fc-list | grep -qi "Noto Sans CJK"; then
+            sudo find /etc/apt/sources.list.d/ -maxdepth 1 -type f ! -name 'ubuntu*' -delete || true
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends fonts-montserrat fonts-noto-cjk libfontconfig1
+            sudo fc-cache -f
+          fi
+
+      - name: Install Python Requirements
+        run: |
+          pip install -r requirements.txt
+
+      - name: Run Long Documentary Factory
+        env:
+          MASTER_MODE: full_auto
+          TARGET_PLATFORM: ${{ github.event.inputs.platform || 'all' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_REFRESH_TOKEN_ES: ${{ secrets.YOUTUBE_REFRESH_TOKEN_ES }}
+          YOUTUBE_REFRESH_TOKEN_DE: ${{ secrets.YOUTUBE_REFRESH_TOKEN_DE }}
+          YOUTUBE_REFRESH_TOKEN_FR: ${{ secrets.YOUTUBE_REFRESH_TOKEN_FR }}
+          YOUTUBE_REFRESH_TOKEN_PT: ${{ secrets.YOUTUBE_REFRESH_TOKEN_PT }}
+          YOUTUBE_REFRESH_TOKEN_JA: ${{ secrets.YOUTUBE_REFRESH_TOKEN_JA }}
+          YOUTUBE_REFRESH_TOKEN_KO: ${{ secrets.YOUTUBE_REFRESH_TOKEN_KO }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          FB_PAGE_ID_ES: ${{ secrets.FB_PAGE_ID_ES }}
+          FB_PAGE_ACCESS_TOKEN_ES: ${{ secrets.FB_PAGE_ACCESS_TOKEN_ES }}
+          FB_PAGE_ID_DE: ${{ secrets.FB_PAGE_ID_DE }}
+          FB_PAGE_ACCESS_TOKEN_DE: ${{ secrets.FB_PAGE_ACCESS_TOKEN_DE }}
+          FB_PAGE_ID_FR: ${{ secrets.FB_PAGE_ID_FR }}
+          FB_PAGE_ACCESS_TOKEN_FR: ${{ secrets.FB_PAGE_ACCESS_TOKEN_FR }}
+          FB_PAGE_ID_PT: ${{ secrets.FB_PAGE_ID_PT }}
+          FB_PAGE_ACCESS_TOKEN_PT: ${{ secrets.FB_PAGE_ACCESS_TOKEN_PT }}
+          FB_PAGE_ID_JA: ${{ secrets.FB_PAGE_ID_JA }}
+          FB_PAGE_ACCESS_TOKEN_JA: ${{ secrets.FB_PAGE_ACCESS_TOKEN_JA }}
+          FB_PAGE_ID_KO: ${{ secrets.FB_PAGE_ID_KO }}
+          FB_PAGE_ACCESS_TOKEN_KO: ${{ secrets.FB_PAGE_ACCESS_TOKEN_KO }}
+        run: |
+          MODE="${{ github.event.inputs.mode || 'auto' }}"
+          TOPIC="${{ github.event.inputs.topic || '' }}"
+          if [ -n "$TOPIC" ]; then
+            python run_engine.py --mode "$MODE" --lang "${{ needs.resolve_slot.outputs.lang }}" --slot long --topic "$TOPIC"
+          else
+            python run_engine.py --mode "$MODE" --lang "${{ needs.resolve_slot.outputs.lang }}" --slot long
+          fi
+
+      - name: Persist Anti-Duplicate History & Queues to Repo
+        if: always()
+        run: |
+          python scripts/sync_repo_state.py --mode append --message "chore: sync ${{ needs.resolve_slot.outputs.lang }} long doc history [skip ci]"

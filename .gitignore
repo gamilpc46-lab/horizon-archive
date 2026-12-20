@@ -1,0 +1,32 @@
+# Environment variables
+.env
+.env.local
+cloudflare_worker/bundle.js
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+
+# Video & Temp files
+temp/
+output/
+downloads/
+*.mp4
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.wav
+!sfx/**/*.wav
+!fonts/*
+
+# OS
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+.DS_Store

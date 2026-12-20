@@ -1,0 +1,14 @@
+name = "horizon-archive-worker"
+main = "worker.js"
+compatibility_date = "2024-04-01"
+
+[triggers]
+crons = [
+  "20 8 * * *",   # 02:20 PM BST (1h40m ahead of 04:00 PM BST Asia Slot)
+  "20 15 * * *",  # 09:20 PM BST (1h40m ahead of 11:00 PM BST West Slot 1)
+  "20 19 * * *"   # 01:20 AM BST (1h40m ahead of 03:00 AM BST Night Mega Slot)
+]
+
+[vars]
+SUPABASE_URL = "https://gtseiasudaecsuhgcxtv.supabase.co"
+GITHUB_REPO = "masoncarter4816-ctrl/horizon-archive"

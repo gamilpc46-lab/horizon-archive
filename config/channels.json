@@ -1,0 +1,188 @@
+{
+  "default_language": "en",
+  "stagger_interval_minutes": 5,
+  "channels": {
+    "en": {
+      "name": "Horizon Archive",
+      "native_name": "Horizon Archive (English)",
+      "language_code": "en",
+      "enabled": true,
+      "voice": "en-US-ChristopherNeural",
+      "voice_alt": "en-GB-RyanNeural",
+      "font_family": "Montserrat, Arial, sans-serif",
+      "font_file": "Montserrat-Bold.ttf",
+      "funnel_text": "Search Horizon Archive on YouTube",
+      "zoom_variation": 1.0,
+      "bgm_volume_db": -18.0,
+      "color_adjust": "eq=contrast=1.06:brightness=0.01:saturation=1.08",
+      "youtube": {
+        "channel_id": "UCeWSXYyH0GWRTGgIdtiZ28g",
+        "channel_title": "Horizon Archive",
+        "env_token_key": "YOUTUBE_REFRESH_TOKEN",
+        "is_authenticated": true
+      },
+      "facebook": {
+        "page_id": "1461566567041140",
+        "env_token_key": "FB_PAGE_ACCESS_TOKEN",
+        "is_configured": true,
+        "page_name": "Horizon Archive"
+      }
+    },
+    "es": {
+      "name": "Horizon Archive Español",
+      "native_name": "Horizon Archive Español",
+      "language_code": "es",
+      "enabled": true,
+      "voice": "es-ES-AlvaroNeural",
+      "voice_alt": "es-MX-JorgeNeural",
+      "font_family": "Montserrat, Arial, sans-serif",
+      "font_file": "Montserrat-Bold.ttf",
+      "funnel_text": "Busca Horizon Archive en YouTube",
+      "zoom_variation": 1.01,
+      "bgm_volume_db": -18.4,
+      "color_adjust": "eq=contrast=1.07:brightness=0.015:saturation=1.10",
+      "youtube": {
+        "channel_id": "UC27hDLJiX6PaEBnTczY34FA",
+        "channel_title": "Horizon Archive Español",
+        "env_token_key": "YOUTUBE_REFRESH_TOKEN_ES",
+        "is_authenticated": true
+      },
+      "facebook": {
+        "page_id": "1495006590359569",
+        "env_token_key": "FB_PAGE_ACCESS_TOKEN_ES",
+        "is_configured": true,
+        "page_name": "Horizon Archive Español"
+      }
+    },
+    "de": {
+      "name": "Horizon Archive Deutsch",
+      "native_name": "Horizon Archive Deutsch",
+      "language_code": "de",
+      "enabled": true,
+      "voice": "de-DE-ConradNeural",
+      "voice_alt": "de-DE-ChristophNeural",
+      "font_family": "Montserrat, Arial, sans-serif",
+      "font_file": "Montserrat-Bold.ttf",
+      "funnel_text": "Suche Horizon Archive auf YouTube",
+      "zoom_variation": 1.02,
+      "bgm_volume_db": -17.6,
+      "color_adjust": "eq=contrast=1.05:brightness=0.008:saturation=1.07",
+      "youtube": {
+        "channel_id": "UCKVLZzUieozc2rVDWXEpdkQ",
+        "channel_title": "Horizon Archive Deutsch",
+        "env_token_key": "YOUTUBE_REFRESH_TOKEN_DE",
+        "is_authenticated": true
+      },
+      "facebook": {
+        "page_id": "1507266979131633",
+        "env_token_key": "FB_PAGE_ACCESS_TOKEN_DE",
+        "is_configured": true,
+        "page_name": "Horizon Archive Deutsch"
+      }
+    },
+    "fr": {
+      "name": "Horizon Archive Français",
+      "native_name": "Horizon Archive Français",
+      "language_code": "fr",
+      "enabled": true,
+      "voice": "fr-FR-HenriNeural",
+      "voice_alt": "fr-FR-AlainNeural",
+      "font_family": "Montserrat, Arial, sans-serif",
+      "font_file": "Montserrat-Bold.ttf",
+      "funnel_text": "Recherchez Horizon Archive sur YouTube",
+      "zoom_variation": 1.015,
+      "bgm_volume_db": -18.2,
+      "color_adjust": "eq=contrast=1.06:brightness=0.012:saturation=1.09",
+      "youtube": {
+        "channel_id": "UC5xDbTE0bSrHPQ50iRSsYZA",
+        "channel_title": "Horizon Archive Français",
+        "env_token_key": "YOUTUBE_REFRESH_TOKEN_FR",
+        "is_authenticated": true
+      },
+      "facebook": {
+        "page_id": "1546911721830039",
+        "env_token_key": "FB_PAGE_ACCESS_TOKEN_FR",
+        "is_configured": true,
+        "page_name": "Horizon Archive Français"
+      }
+    },
+    "pt": {
+      "name": "Horizon Archive Português",
+      "native_name": "Horizon Archive Português",
+      "language_code": "pt",
+      "enabled": true,
+      "voice": "pt-BR-AntonioNeural",
+      "voice_alt": "pt-PT-DuarteNeural",
+      "font_family": "Montserrat, Arial, sans-serif",
+      "font_file": "Montserrat-Bold.ttf",
+      "funnel_text": "Pesquise Horizon Archive no YouTube",
+      "zoom_variation": 1.025,
+      "bgm_volume_db": -17.8,
+      "color_adjust": "eq=contrast=1.08:brightness=0.01:saturation=1.12",
+      "youtube": {
+        "channel_id": "UC9SolMeXKam99OAua8rUeTA",
+        "channel_title": "Horizon Archive Português",
+        "env_token_key": "YOUTUBE_REFRESH_TOKEN_PT",
+        "is_authenticated": true
+      },
+      "facebook": {
+        "page_id": "1379805198560414",
+        "env_token_key": "FB_PAGE_ACCESS_TOKEN_PT",
+        "is_configured": true,
+        "page_name": "Horizon Archive Português"
+      }
+    },
+    "ja": {
+      "name": "Horizon Archive 日本語",
+      "native_name": "Horizon Archive 日本語",
+      "language_code": "ja",
+      "enabled": true,
+      "voice": "ja-JP-KeitaNeural",
+      "voice_alt": "ja-JP-NanamiNeural",
+      "font_family": "Yu Gothic, Meiryo, MS Gothic, Noto Sans CJK JP, sans-serif",
+      "font_file": "YuGothM.ttc",
+      "funnel_text": "YouTubeで Horizon Archive を検索",
+      "zoom_variation": 1.008,
+      "bgm_volume_db": -18.6,
+      "color_adjust": "eq=contrast=1.06:brightness=0.005:saturation=1.06",
+      "youtube": {
+        "channel_id": "UCuROGE730JxDKUso-jRpQpQ",
+        "channel_title": "Horizon Archive 日本語",
+        "env_token_key": "YOUTUBE_REFRESH_TOKEN_JA",
+        "is_authenticated": true
+      },
+      "facebook": {
+        "page_id": "1480340638496773",
+        "env_token_key": "FB_PAGE_ACCESS_TOKEN_JA",
+        "is_configured": true,
+        "page_name": "Horizon Archive 日本語"
+      }
+    },
+    "ko": {
+      "name": "Horizon Archive 한국어",
+      "native_name": "Horizon Archive 한국어",
+      "language_code": "ko",
+      "enabled": true,
+      "voice": "ko-KR-InJoonNeural",
+      "voice_alt": "ko-KR-HyunsuMultilingualNeural",
+      "font_family": "Malgun Gothic, Batang, Noto Sans CJK KR, sans-serif",
+      "font_file": "malgun.ttf",
+      "funnel_text": "YouTube에서 Horizon Archive 검색",
+      "zoom_variation": 1.018,
+      "bgm_volume_db": -18.0,
+      "color_adjust": "eq=contrast=1.07:brightness=0.012:saturation=1.08",
+      "youtube": {
+        "channel_id": "UCzyEENzBO8yYEYKu9kqnh0A",
+        "channel_title": "Horizon Archive 한국어",
+        "env_token_key": "YOUTUBE_REFRESH_TOKEN_KO",
+        "is_authenticated": true
+      },
+      "facebook": {
+        "page_id": "1445828488619849",
+        "env_token_key": "FB_PAGE_ACCESS_TOKEN_KO",
+        "is_configured": true,
+        "page_name": "Horizon Archive 한국어"
+      }
+    }
+  }
+}
