@@ -18743,6 +18743,51 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "magnetar-mystery",
+      "title": "1,000 Trillion Gauss",
+      "script_hash": "75ffb2e0968b72b225f189ba35fefc051ac8880ca9c831ffa2debe267655122c",
+      "video_type": "long",
+      "storage_path": "",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_magnetar-mystery_en.jpg",
+      "review_status": "pending_review",
+      "metadata": {
+        "format": "medium",
+        "region": "ja",
+        "duration": 293.61474899999996,
+        "languages": [],
+        "youtube": {
+          "description": "Magnetars are the most powerful magnets in the universe, with fields reaching up to 1,000 trillion Gauss. These extreme objects are formed when a massive star undergoes a supernova explosion, leaving behind a neutron star with an incredibly strong magnetic field. The magnetic field of a magnetar is so strong that it can strip the electrons from atoms, creating a region around the star that is devoid of matter. \n    The study of magnetars has led to several key discoveries, including the detection of giant flares, which are massive releases of energy that can be seen from millions of light-years away. These flares are thought to be caused by the sudden release of magnetic energy, which can heat up the surrounding plasma to incredibly high temperatures. \n    The extreme properties of magnetars make them ideal for studying the behavior of matter in extreme conditions. For example, the strong magnetic field of a magnetar can create a region around the star that is filled with highly energetic particles, which can be used to study the behavior of particles in extreme environments. \n    Key discoveries in the field of magnetar research include the detection of the first magnetar, which was discovered in 1992, and the observation of the most powerful magnetar flare ever recorded, which was seen in 2004. \n    The study of magnetars is an active area of research, with scientists using a variety of techniques to study these extreme objects. Some of the key SEO terms in this field include magnetar, neutron star, supernova, and extreme astrophysics. \n    Other key discoveries include the detection of magnetar winds, which are streams of highly energetic particles that are emitted by magnetars, and the observation of magnetar quiescent states, which are periods of low activity that can last for years or even decades.",
+          "hashtags": [
+            "#MagnetarPhysics",
+            "#NeutronStars",
+            "#Supernovae",
+            "#ExtremeAstrophysics",
+            "#SpaceScience"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "science documentary",
+            "horizon archive",
+            "magnetar",
+            "neutron star",
+            "supernova",
+            "extreme astrophysics"
+          ]
+        },
+        "facebook": {
+          "caption": "Imagine a star that is so powerful, it can melt the very fabric of space around it. This is the reality of magnetars, the most extreme objects in the universe. With magnetic fields reaching up to 1,000 trillion Gauss, these stars are a marvel of astrophysics. But what happens when a magnetar goes into a state of extreme activity, releasing enormous amounts of energy into space? #MagnetarMystery #SpaceScience #Astrophysics"
+        }
+      },
+      "id": "0def1092bd1118e74f8cabd333c4a707",
+      "created_at": "2026-12-20T10:44:04.190811+00:00",
+      "updated_at": "2026-12-20T10:44:04.190826+00:00",
+      "yt_status": "pending",
+      "fb_status": "pending",
+      "tt_status": "pending"
     }
   ],
   "activity_logs": [],
