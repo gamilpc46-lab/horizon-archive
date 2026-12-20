@@ -1477,6 +1477,62 @@
       "script_hash": "8d1a1489fbe3fc4c32d132a7efbad7738479ea59b3b08b1e5ee9a2a460bbda32",
       "video_type": "short",
       "created_at": "2026-12-20T09:13:58.058936+00:00"
+    },
+    {
+      "topic_slug": "bismuth-crystal-lattice-anomaly",
+      "core_subject": "Bismuth Crystal Self-Assembly",
+      "title": "The Metal That Grows Itself: A Physical Paradox (Part 1/5)",
+      "script_hash": "238da38df9899620d704b5123970b1252cb741d961e9fb6fb7b6e6b64f20dd13",
+      "video_type": "short",
+      "created_at": "2026-12-20T20:33:16.003975+00:00"
+    },
+    {
+      "topic_slug": "bismuth-crystal-lattice-anomaly",
+      "core_subject": "Bismuth Crystal Self-Assembly",
+      "title": "El metal imposible que crece solo - Parte 1/5",
+      "script_hash": "238da38df9899620d704b5123970b1252cb741d961e9fb6fb7b6e6b64f20dd13",
+      "video_type": "short",
+      "created_at": "2026-12-20T20:33:16.050344+00:00"
+    },
+    {
+      "topic_slug": "bismuth-crystal-lattice-anomaly",
+      "core_subject": "Bismuth Crystal Self-Assembly",
+      "title": "Das Metall, das von selbst wächst: Ein physikalisches Rätsel (Teil",
+      "script_hash": "238da38df9899620d704b5123970b1252cb741d961e9fb6fb7b6e6b64f20dd13",
+      "video_type": "short",
+      "created_at": "2026-12-20T20:33:16.087029+00:00"
+    },
+    {
+      "topic_slug": "bismuth-crystal-lattice-anomaly",
+      "core_subject": "Bismuth Crystal Self-Assembly",
+      "title": "Le métal vivant qui défie la physique (Partie 1/5)",
+      "script_hash": "238da38df9899620d704b5123970b1252cb741d961e9fb6fb7b6e6b64f20dd13",
+      "video_type": "short",
+      "created_at": "2026-12-20T20:33:16.122627+00:00"
+    },
+    {
+      "topic_slug": "bismuth-crystal-lattice-anomaly",
+      "core_subject": "Bismuth Crystal Self-Assembly",
+      "title": "O Metal Que Constrói Cidades Sozinho (Parte 1/5)",
+      "script_hash": "238da38df9899620d704b5123970b1252cb741d961e9fb6fb7b6e6b64f20dd13",
+      "video_type": "short",
+      "created_at": "2026-12-20T20:33:16.150882+00:00"
+    },
+    {
+      "topic_slug": "bismuth-crystal-lattice-anomaly",
+      "core_subject": "Bismuth Crystal Self-Assembly",
+      "title": "自己増殖する金属の謎：物理法則を超える結晶の秘密 第1/5話",
+      "script_hash": "238da38df9899620d704b5123970b1252cb741d961e9fb6fb7b6e6b64f20dd13",
+      "video_type": "short",
+      "created_at": "2026-12-20T20:33:16.193652+00:00"
+    },
+    {
+      "topic_slug": "bismuth-crystal-lattice-anomaly",
+      "core_subject": "Bismuth Crystal Self-Assembly",
+      "title": "스스로 자라나는 기적의 금속: 물리적 역설 (파트 1/5)",
+      "script_hash": "238da38df9899620d704b5123970b1252cb741d961e9fb6fb7b6e6b64f20dd13",
+      "video_type": "short",
+      "created_at": "2026-12-20T20:33:16.230030+00:00"
     }
   ],
   "used_media_ids": [
@@ -18788,6 +18844,69 @@
       "yt_status": "pending",
       "fb_status": "pending",
       "tt_status": "pending"
+    },
+    {
+      "topic_slug": "bismuth-crystal-lattice-anomaly",
+      "title": "The Metal That Grows Itself: A Physical Paradox (Part 1/5)",
+      "script_hash": "238da38df9899620d704b5123970b1252cb741d961e9fb6fb7b6e6b64f20dd13",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_bismuth-crystal-lattice-anomaly.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "slot": "short1",
+        "duration": 46.61,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Deep within specialized laboratories, a heavy metal defies standard thermodynamic cooling to form impossible, recursive geometric structures. This mineral mimics biological growth patterns without any genetic code or external guidance.\n- Bismuth atoms form complex hopper crystals at room temperature.\n- The self-organizing lattice follows a precise, repeating fractal geometry.\n- Geometric expansion occurs at rates that challenge traditional metallurgical cooling models.",
+          "hashtags": [
+            "#Bismuth",
+            "#CrystalGrowth",
+            "#FractalGeometry",
+            "#MaterialScience",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "Bismuth",
+            "Crystal Paradox",
+            "Material Science",
+            "Fractal Physics",
+            "Geology",
+            "Atomic Structure",
+            "Laboratory Science",
+            "Horizon Archive",
+            "Self-Assembly",
+            "Scientific Mystery",
+            "Deep Science",
+            "Condensed Matter",
+            "Crystal Lattice",
+            "Physics Documentary",
+            "Non-biological growth",
+            "Hopper Crystals",
+            "Mineralogy",
+            "Thermodynamics",
+            "Molecular Geometry",
+            "Rare Earth Elements"
+          ]
+        },
+        "facebook": {
+          "caption": "This heavy metal grows into perfect, complex staircases that shouldn't exist in nature.\nWhat happens when we force this structure to grow in total zero-gravity environments?"
+        }
+      },
+      "id": "ca5f9d5290f02fdf966ab69cd8404038",
+      "created_at": "2026-12-20T20:33:16.272072+00:00",
+      "updated_at": "2026-12-20T22:04:30.406694+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -22728,45 +22847,45 @@
   "series_state": {
     "de": {
       "series_number": 3,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-19T11:37:31.570568+00:00"
+      "updated_at": "2026-12-20T22:04:30.219505+00:00"
     },
     "es": {
       "series_number": 3,
-      "next_part": 4,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-19T13:44:43.705485+00:00"
+      "updated_at": "2026-12-20T22:04:30.177474+00:00"
     },
     "en": {
       "series_number": 3,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-19T16:45:36.405137+00:00"
+      "updated_at": "2026-12-20T22:04:30.134327+00:00"
     },
     "ja": {
       "series_number": 3,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-19T03:46:53.399971+00:00"
+      "updated_at": "2026-12-20T22:04:30.346985+00:00"
     },
     "ko": {
       "series_number": 3,
-      "next_part": 3,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-19T04:17:07.485824+00:00"
+      "updated_at": "2026-12-20T22:04:30.389044+00:00"
     },
     "pt": {
       "series_number": 3,
       "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-20T09:17:50.815321+00:00"
+      "updated_at": "2026-12-20T22:04:30.304437+00:00"
     },
     "fr": {
       "series_number": 3,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-19T11:53:34.060378+00:00"
+      "updated_at": "2026-12-20T22:04:30.261827+00:00"
     }
   },
   "published_slots": {},

@@ -1,3 +1,74 @@
 {
-  "comments": []
+  "comments": [
+    {
+      "id": "facebook_en_4582656025334184",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "4582656025334184",
+      "publish_at_utc": "2026-12-21T14:00:00Z",
+      "comment_text": "Quick question — what surprised you most about Bismuth Crystal Self-Assembly? Follow Horizon Archive so you catch tomorrow's mystery!",
+      "retry_count": 0,
+      "post_id": "122111459769568246"
+    },
+    {
+      "id": "facebook_es_2092434234807285",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "2092434234807285",
+      "publish_at_utc": "2026-12-21T12:30:00Z",
+      "comment_text": "Lo más loco de El metal imposible que crece solo - Parte 1/5 es lo que aún nadie puede explicar — ¿tú qué opinas?",
+      "retry_count": 0,
+      "post_id": "122117631249551592"
+    },
+    {
+      "id": "facebook_de_1516340677262822",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "1516340677262822",
+      "publish_at_utc": "2026-12-21T08:00:00Z",
+      "comment_text": "Reicht unsere heutige Physik für Das Metall, das von selbst wächst: Ein physikalisches Rätsel (Teil aus oder übersehen wir etwas Großes? Was denkst du?",
+      "retry_count": 0,
+      "post_id": "122118549669554203"
+    },
+    {
+      "id": "facebook_fr_1462571742697791",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "1462571742697791",
+      "publish_at_utc": "2026-12-21T08:30:00Z",
+      "comment_text": "Le plus fou avec Le métal vivant qui défie la physique, c'est ce qu'on ignore encore — quelle est votre théorie ?",
+      "retry_count": 0,
+      "post_id": "122117046765560238"
+    },
+    {
+      "id": "facebook_pt_2340853406696546",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "2340853406696546",
+      "publish_at_utc": "2026-12-21T13:00:00Z",
+      "comment_text": "O mais impressionante sobre Auto-organização de Cristais de Bismuto ainda está sem resposta — o que você acha que realmente aconteceu?",
+      "retry_count": 0,
+      "post_id": "122115715263554752"
+    },
+    {
+      "id": "facebook_ja_1135038212849050",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1135038212849050",
+      "publish_at_utc": "2026-12-20T23:00:00Z",
+      "comment_text": "ちょっとした質問ですが、ビスマスの自己組織化とフラクタル結晶で一番驚いたのはどこですか？次回の謎も見逃さないようフォローしてください！",
+      "retry_count": 0,
+      "post_id": "122116319475570875"
+    },
+    {
+      "id": "facebook_ko_1703179144589367",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "1703179144589367",
+      "publish_at_utc": "2026-12-20T23:30:00Z",
+      "comment_text": "짧은 질문 하나! 비스무트 결정 자기조립에서 가장 놀라웠던 점은 무엇인가요? 다음 편도 놓치지 않게 팔로우해 주세요!",
+      "retry_count": 0,
+      "post_id": "122112163695570305"
+    }
+  ]
 }
