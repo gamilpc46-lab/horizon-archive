@@ -260,11 +260,9 @@ class ScriptGenerator:
         # Live-verified active Flash / Lite models prioritized by reliability & latency
         self.candidate_models = [
             "gemini-3.1-flash-lite-preview",
-            "gemini-3.1-flash-lite",
-            "gemini-3.5-flash-lite",
             "gemini-flash-lite-latest",
             "gemini-3-flash-preview",
-            "gemini-3.5-flash",
+            "gemini-flash-latest",
         ]
         self._rr_lock = threading.Lock()
         self._rr_index = 0
