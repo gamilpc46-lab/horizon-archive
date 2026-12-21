@@ -504,11 +504,12 @@ NICHE: Mind-blowing, verified scientific mysteries in Deep Space, Deep Ocean Tre
 VIRAL SHORTS RETENTION RULES:
 1. STRICT NO-HUMAN INANIMATE VISUALS: ZERO humans, ZERO women, men, children, faces, portraits, hands, or animals, ZERO instruments. ONLY galaxies, stars, black holes, ocean depths, volcanoes, glaciers, desert monoliths, ancient stone ruins, museum artifacts, antique clockwork gears.
 2. WORD COUNT, NARRATIVE ARC & FAST SCENE CUTS: Total narration across all scenes MUST be strictly 95 to 125 words (~34-48 seconds spoken). Split into 10 to 13 ultra-fast-paced scenes (~8-11 words each, every 2.5-3.5 seconds the visual changes!) following a continuous cause-and-effect puzzle ("Common myth or question -> surprising twist -> visual scale/data proof -> jaw-dropping payoff").
-3. COLD-OPEN 1.5s SCROLL-STOP HOOK: Scene 1 MUST start IMMEDIATELY in the first 1.5 seconds with a punchy pattern-interrupt contradiction or mind-bending "What if..." / "Everyone thinks X — actually, that's wrong" hook — ZERO slow intro or "Welcome to".
+3. COLD-OPEN 1.5s-3s PATTERN-INTERRUPT HOOK: Scene 1 MUST start IMMEDIATELY in the first 1.5 to 3 seconds with a bold Pattern Interrupt — a shocking contradiction ("Everyone thinks X — actually, that's wrong"), an unbelievable verified number, or a high-stakes question. STRICTLY BAN generic intros like "Welcome back", "Today we will talk about", "In this video", "Have you ever wondered".
 4. ON-SCREEN VISUAL PROOF (HUD TELEMETRY): On 4 to 6 key scenes, include `motion_type` ("counter", "orbital", "scale_bar", or "timeline"), a short universal `visual_stat` (numbers/units like "40B SUNS", "200 km/s", "96% -> 0%", "+12h 31m"), and a 1-3 word `callout_label` so viewers see live animated numbers and diagrams proving every claim! For remaining scenes set `motion_type: "cinematic"`.
-5. RE-WATCH & COMMENT-WORTHY ENDING: End the final scene with a natural, thought-provoking question or subtle perspective twist (NOT spammy "comment below" / "like and subscribe" bait) that sparks curiosity and re-watches.
-6. HIGH-CTR VIRAL TITLE (Angle: {chosen_style}, STRICTLY under 60 chars, ZERO URLs):
+5. SMOOTH LOOP / RE-WATCH CLOSING: End the final scene with a smooth loop-back sentence or thought-provoking twist/question connecting naturally back to Scene 1's opening premise (NOT spammy "comment below" / "like and subscribe" bait) so viewers re-watch or comment naturally.
+6. HIGH-CTR VIRAL TITLE & COMPLEMENTARY HOOK (Angle: {chosen_style}, STRICTLY under 60 chars, ZERO URLs):
    - Use ONLY the assigned angle ({chosen_style}) and NEVER repeat the same opening verb, adjective, or dramatic phrasing from recent titles. Include the series tag ({part_label}) for non-teaser shorts.
+   - Also output `hook_text`: strictly 2 to 4 punchy curiosity words complementary to the title (NEVER copy the title verbatim) for the opening 1.6s overlay.
 7. DYNAMIC TOPIC-SPECIFIC HASHTAGS & 15-20 SEO TAGS: Generate 4-5 unique viral hashtags specific to THIS exact mystery AND 15-20 high-volume YouTube SEO keyword tags (e.g. #Magnetar #NeutronStar #CosmicParadox #DeepSpaceAnomaly #Astrophysics) — NEVER reuse generic static hashtag blocks!
 8. CRYSTAL-CLEAR STOCK KEYWORDS & BRAND-FREE FLUX PROMPTS:
    - `visual_keywords`: 3-4 unambiguous inanimate visual nouns (e.g. "deep space galaxies cosmos nebula", "quantum physics fluid waves", "ancient stone ruins architecture", "antique clockwork gears"). NEVER write ambiguous words like "person", "face", "human", "web", or "titan" alone!
@@ -634,11 +635,11 @@ NICHE: Deep Space Anomalies, Abyssal Ocean Trenches, Extreme Planet Physics, or 
 RULES:
 1. STRICT NO-HUMAN INANIMATE VISUALS: ZERO humans, women, men, children, faces, portraits, hands, or animals, ZERO instruments. ONLY cosmic phenomena, ancient ruins, museum artifacts, clockwork mechanisms, mountains, volcanic calderas, abyssal trenches.
 2. SCRIPT PACING: Strictly 1300 to 1500 words TOTAL across 14 to 16 rich scenes (~85-100 words per scene).
-3. COLD-OPEN HOOK (First 15 seconds): Drop straight into the most mysterious fact, chilling paradox, or unanswered question in Scene 1. ZERO welcome lines, ZERO "welcome to", ZERO generic intro!
+3. COLD-OPEN PATTERN-INTERRUPT HOOK (First 1.5-3 seconds): Drop straight into a shocking curiosity gap, counter-intuitive claim, or chilling unanswered question in Scene 1. STRICTLY BAN "Welcome back", "Today we will talk about", "In this video", "Welcome to", or any slow generic intro!
 4. NATURAL MID-ROLL CTA (35-40% mark, around Scene 5 or 6): Weave ONE brief, story-matched line naturally into the mystery inviting viewers to subscribe/follow for the deeper cosmic archive before revealing the next anomaly.
 5. END TEASER (Final Scene): End the last scene with ONE vivid cliffhanger sentence teasing the next documentary investigation.
 6. BRAND-FREE INANIMATE VISUALS & KEYWORDS: `visual_keywords` must use clear inanimate scenery nouns (e.g. "deep space galaxies cosmos nebula", "quantum physics fluid waves", "ancient stone ruins architecture", "antique clockwork gears" — NEVER "person", "face", "human", "web", "titan"). Include "{NO_HUMAN_PROMPT_CLAUSE}" inside `flux_prompt` and `thumbnail_flux_prompt`. NEVER include "National Geographic", "NatGeo", "BBC", or any brand/logo.
-7. THUMBNAIL HOOK: `thumbnail_title` MUST be strictly 2 to 4 ultra-punchy curiosity words max (e.g. "NOTHING ESCAPES HERE", "IT SHOULDN'T EXIST").
+7. HIGH-CTR COMPLEMENTARY THUMBNAIL: `thumbnail_title` MUST be strictly 2 to 4 ultra-punchy curiosity words max (e.g. "NOTHING ESCAPES HERE", "IT SHOULDN'T EXIST") — NEVER copy-paste the video `title`! `thumbnail_flux_prompt` MUST describe ONE single massive dramatic focal subject (never cluttered tiny objects) with high-contrast rim lighting and clean dark sky space for text.
 8. HIGH-CTR TITLE ({chosen_style}, STRICTLY under 68 chars, ZERO URLs): Clean, irresistible curiosity-gap title with NO URLs or links.
 9. DYNAMIC TOPIC HASHTAGS & ZERO CHAPTERS: Generate 4 unique topic-specific hashtags; STRICTLY NO timestamps, NO video chapters, NO comment-bait spam.
 10. BANNED CLICHES: Never use "welcome to", "don't forget to like", "smash that subscribe button", "like and subscribe", "comment below", "pinned comment", "let's dive in", "delve into", "tapestry".
@@ -891,9 +892,10 @@ Return valid JSON:
 
         prompt = f"""
 You are an elite native documentary scriptwriter for {lang_name} ({target_lang}).
-Translate and culturally adapt these English documentary narrations into natural, vivid, native {lang_name} ({target_lang}).
+Adapt these English documentary narrations into natural, vivid, spoken conversational {lang_name} ({target_lang}).
 CRITICAL RULES:
 - MUST be written 100% in natural native {lang_name} script/words — NEVER leave English sentences untranslated!
+- NEVER translate opening hooks (Scene 1) or closing loops literally word-for-word; rewrite them into punchy, spoken, curiosity-driven native {lang_name} phrasing that stops native scrollers immediately!
 - Keep exact same number of items ({len(batch_scenes)}) and matching `scene_number` keys.
 - Match the punchy documentary cadence and keep roughly similar spoken duration (~10-15% word flexibility).
 
@@ -971,7 +973,7 @@ You are a top viral YouTube strategist and native copywriter for "{brand}" ({lan
 Adapt all titles, thumbnail headline, descriptions, and topic-specific hashtags into natural, high-CTR native {lang_name}.
 STRICT RULES:
 1. Everything MUST be 100% written in natural idiomatic {lang_name} — NO clunky machine typos, NO leftover English sentences!
-2. `thumbnail_title` & `hook_text`: strictly 2 to 5 ultra-bold curiosity words in {lang_name} (for thumbnail & 1.5s opening frame).
+2. `thumbnail_title` & `hook_text`: strictly 2 to 4 ultra-bold curiosity words in {lang_name} complementary to the title (NEVER copy the `title` verbatim!).
 3. `title`: engaging viral curiosity-gap title in {lang_name} (STRICTLY under 68 chars, ZERO URLs). Vary opening verbs & structure — NEVER repeat consecutive verbs/formulas (e.g., never repeat 'hurler'/'ELLE A HURLÉ' back-to-back). {badge_rule}
 {fb_caption_rule}
 5. COUNTRY-TARGETED NATIVE HASHTAGS & 15-20 SEO TAGS: For this {lang_name} ({target_lang}) channel, generate 4-5 UNIQUE viral #hashtags AND 15-20 trending YouTube SEO search `tags` 100% in natural native {lang_name} script & local search phrasing (except `#HorizonArchive` / `#Shorts` — NEVER leave tags or hashtags in English!). NO timestamps or chapters.
