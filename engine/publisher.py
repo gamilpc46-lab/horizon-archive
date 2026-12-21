@@ -350,7 +350,8 @@ class SocialPublisher:
                 hook_lines = [label_pat.sub("", ln.strip()).strip() for ln in clean_desc.splitlines() if ln.strip()]
                 hook_lines = [ln for ln in hook_lines if ln]
                 hook_body = "\n".join(hook_lines[:2]) if len(hook_lines) >= 2 else (hook_lines[0] if hook_lines else "")
-                clean_title = re.sub(r"(?:https?://|www\.)\S+", "", title or "", flags=re.IGNORECASE).strip()
+                clean_title = re.sub(r"(?:https?://|www\.)\S+", "", title or "", flags=re.IGNORECASE)
+                clean_title = re.sub(r"#shorts\b", "", clean_title, flags=re.IGNORECASE).strip()
                 clean_tags = []
                 seen_fb = set()
                 if hashtags:
@@ -697,7 +698,7 @@ class SocialPublisher:
         finish_payload: Dict[str, Any] = {
             "upload_phase": "finish",
             "upload_session_id": session_id,
-            "title": title[:100],
+            "title": re.sub(r"#shorts\b", "", title or "", flags=re.IGNORECASE).strip()[:100],
             "description": clean_desc[:2000],
             "content_category": "SCIENCE",
             "default_language": lang.lower(),
