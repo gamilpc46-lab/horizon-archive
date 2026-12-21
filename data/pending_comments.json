@@ -1,3 +1,130 @@
 {
-  "comments": []
+  "comments": [
+    {
+      "id": "youtube_en_XooErFD5JSw",
+      "platform": "youtube",
+      "lang": "en",
+      "video_id": "XooErFD5JSw",
+      "publish_at_utc": "2026-12-21T23:00:00Z",
+      "comment_text": "If you could ask scientists one question about The Amaterasu Particle and Ultra-High-Energy Cosmic Rays, what would it be?\n\nWatch the complete series: https://www.youtube.com/playlist?list=PLZD0J4LFUuDI",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_en_2210099899716367",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "2210099899716367",
+      "publish_at_utc": "2026-12-21T23:00:00Z",
+      "comment_text": "Do you think The Amaterasu Particle and Ultra-High-Energy Cosmic Rays can be explained with today's physics, or are we missing something huge? Follow for part two!",
+      "retry_count": 0
+    },
+    {
+      "id": "youtube_es_rAeuhH_1H3U",
+      "platform": "youtube",
+      "lang": "es",
+      "video_id": "rAeuhH_1H3U",
+      "publish_at_utc": "2026-12-21T20:30:00Z",
+      "comment_text": "Si pudieras resolver un solo enigma sobre Partícula Amaterasu y Rayos Cósmicos de Ultra Alta Energía, ¿cuál elegirías?\n\nTodos los documentales completos: https://www.youtube.com/playlist?list=PLRSC8dwczJfY",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_es_1747077566982463",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "1747077566982463",
+      "publish_at_utc": "2026-12-21T20:30:00Z",
+      "comment_text": "¿Crees que la física actual basta para explicar Partícula Amaterasu y Rayos Cósmicos de Ultra Alta Energía, o falta algo enorme? ¡Cuéntanos tu teoría!",
+      "retry_count": 0
+    },
+    {
+      "id": "youtube_de_tdM4X97CnMg",
+      "platform": "youtube",
+      "lang": "de",
+      "video_id": "tdM4X97CnMg",
+      "publish_at_utc": "2026-12-21T16:00:00Z",
+      "comment_text": "Welches Detail zu Das Geister-Teilchen aus der absoluten Leere hat dich hier am meisten überrascht?\n\nMehr vollständige Dokumentationen: https://www.youtube.com/playlist?list=PLNdGql0R-XeI",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_de_1688297879698575",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "1688297879698575",
+      "publish_at_utc": "2026-12-21T16:00:00Z",
+      "comment_text": "Das Verrückteste an Das Geister-Teilchen aus der absoluten Leere ist noch völlig ungelöst — was ist deine Vermutung?",
+      "retry_count": 0
+    },
+    {
+      "id": "youtube_fr_Xo7p2_EWiNk",
+      "platform": "youtube",
+      "lang": "fr",
+      "video_id": "Xo7p2_EWiNk",
+      "publish_at_utc": "2026-12-21T16:30:00Z",
+      "comment_text": "À votre avis, quelle pièce du puzzle nous manque encore pour comprendre La particule Amaterasu et les rayons cosmiques d'ultra-haute énergie ?\n\nArchive complète ici : https://www.youtube.com/playlist?list=PLDZhOzwiaUQk",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_fr_2315844225624328",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "2315844225624328",
+      "publish_at_utc": "2026-12-21T16:30:00Z",
+      "comment_text": "Pensez-vous que la physique actuelle suffit à expliquer La particule Amaterasu et les rayons cosmiques d'ultra-haute énergie ? Donnez votre avis !",
+      "retry_count": 0
+    },
+    {
+      "id": "youtube_pt_xGzejxKDr3A",
+      "platform": "youtube",
+      "lang": "pt",
+      "video_id": "xGzejxKDr3A",
+      "publish_at_utc": "2026-12-21T21:00:00Z",
+      "comment_text": "Você acha que a ciência já está perto de decifrar Partícula Amaterasu e Raios Cósmicos de Energia Ultra-Alta ou falta algo enorme?\n\nTodos os documentários aqui: https://www.youtube.com/playlist?list=PLAWWIHKb-OXQ",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_pt_1155499273921799",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "1155499273921799",
+      "publish_at_utc": "2026-12-21T21:00:00Z",
+      "comment_text": "O mais impressionante sobre Partícula Amaterasu e Raios Cósmicos de Energia Ultra-Alta ainda está sem resposta — o que você acha que realmente aconteceu?",
+      "retry_count": 0
+    },
+    {
+      "id": "youtube_ja_ofsZ0UC0_d0",
+      "platform": "youtube",
+      "lang": "ja",
+      "video_id": "ofsZ0UC0_d0",
+      "publish_at_utc": "2026-12-22T09:00:00Z",
+      "comment_text": "率直に聞きたいのですが、アマテラス粒子と超高エネルギー宇宙線の中で一番「ありえない」と感じたのはどの点ですか？\n\n完全版ドキュメンタリー一覧: https://www.youtube.com/playlist?list=PLDtFYo9tsBH8",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ja_1189328986918857",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1189328986918857",
+      "publish_at_utc": "2026-12-22T09:00:00Z",
+      "comment_text": "ちょっとした質問ですが、アマテラス粒子と超高エネルギー宇宙線で一番驚いたのはどこですか？次回の謎も見逃さないようフォローしてください！",
+      "retry_count": 0
+    },
+    {
+      "id": "youtube_ko_1fiPp4pacsY",
+      "platform": "youtube",
+      "lang": "ko",
+      "video_id": "1fiPp4pacsY",
+      "publish_at_utc": "2026-12-22T09:30:00Z",
+      "comment_text": "솔직히 아마테라스 입자와 초고에너지 우주선 이야기 중 가장 이해하기 어렵거나 소름 돋았던 부분은 무엇인가요?\n\n전체 다큐멘터리 몰아보기: https://www.youtube.com/playlist?list=PLXY4nmxWc5jE",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ko_1719247046474566",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "1719247046474566",
+      "publish_at_utc": "2026-12-22T09:30:00Z",
+      "comment_text": "짧은 질문 하나! 아마테라스 입자와 초고에너지 우주선에서 가장 놀라웠던 점은 무엇인가요? 다음 편도 놓치지 않게 팔로우해 주세요!",
+      "retry_count": 0
+    }
+  ]
 }

@@ -1533,6 +1533,62 @@
       "script_hash": "238da38df9899620d704b5123970b1252cb741d961e9fb6fb7b6e6b64f20dd13",
       "video_type": "short",
       "created_at": "2026-12-20T20:33:16.230030+00:00"
+    },
+    {
+      "topic_slug": "amaterasu-particle-void-anomaly",
+      "core_subject": "The Amaterasu Particle and Ultra-High-Energy Cosmic Rays",
+      "title": "244 Exa-Electronvolts: The Particle From a Dead Void",
+      "script_hash": "42e7b1838ce7bf0d93c5c27b5cdc29a4dfc4c473c81e56faeb4e05d68f8fd48c",
+      "video_type": "long",
+      "created_at": "2026-12-21T13:23:46.226114+00:00"
+    },
+    {
+      "topic_slug": "amaterasu-particle-void-anomaly",
+      "core_subject": "The Amaterasu Particle and Ultra-High-Energy Cosmic Rays",
+      "title": "La partícula que no debería existir: El misterio de Amaterasu",
+      "script_hash": "42e7b1838ce7bf0d93c5c27b5cdc29a4dfc4c473c81e56faeb4e05d68f8fd48c",
+      "video_type": "long",
+      "created_at": "2026-12-21T13:23:46.267553+00:00"
+    },
+    {
+      "topic_slug": "amaterasu-particle-void-anomaly",
+      "core_subject": "The Amaterasu Particle and Ultra-High-Energy Cosmic Rays",
+      "title": "Das Geister-Teilchen aus der absoluten Leere",
+      "script_hash": "42e7b1838ce7bf0d93c5c27b5cdc29a4dfc4c473c81e56faeb4e05d68f8fd48c",
+      "video_type": "long",
+      "created_at": "2026-12-21T13:23:46.309978+00:00"
+    },
+    {
+      "topic_slug": "amaterasu-particle-void-anomaly",
+      "core_subject": "The Amaterasu Particle and Ultra-High-Energy Cosmic Rays",
+      "title": "Une particule impossible surgit du vide : Le mystère Amaterasu",
+      "script_hash": "42e7b1838ce7bf0d93c5c27b5cdc29a4dfc4c473c81e56faeb4e05d68f8fd48c",
+      "video_type": "long",
+      "created_at": "2026-12-21T13:23:46.354271+00:00"
+    },
+    {
+      "topic_slug": "amaterasu-particle-void-anomaly",
+      "core_subject": "The Amaterasu Particle and Ultra-High-Energy Cosmic Rays",
+      "title": "A partícula impossível que desafia as leis da física",
+      "script_hash": "42e7b1838ce7bf0d93c5c27b5cdc29a4dfc4c473c81e56faeb4e05d68f8fd48c",
+      "video_type": "long",
+      "created_at": "2026-12-21T13:23:46.403909+00:00"
+    },
+    {
+      "topic_slug": "amaterasu-particle-void-anomaly",
+      "core_subject": "The Amaterasu Particle and Ultra-High-Energy Cosmic Rays",
+      "title": "「アマテラス」：何もない虚無から飛来した謎の超高エネルギー粒子",
+      "script_hash": "42e7b1838ce7bf0d93c5c27b5cdc29a4dfc4c473c81e56faeb4e05d68f8fd48c",
+      "video_type": "long",
+      "created_at": "2026-12-21T13:23:46.440310+00:00"
+    },
+    {
+      "topic_slug": "amaterasu-particle-void-anomaly",
+      "core_subject": "The Amaterasu Particle and Ultra-High-Energy Cosmic Rays",
+      "title": "아무것도 없는 허공에서 '이것'이 지구를 타격했습니다",
+      "script_hash": "42e7b1838ce7bf0d93c5c27b5cdc29a4dfc4c473c81e56faeb4e05d68f8fd48c",
+      "video_type": "long",
+      "created_at": "2026-12-21T13:23:46.484406+00:00"
     }
   ],
   "used_media_ids": [
@@ -18907,6 +18963,70 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "amaterasu-particle-void-anomaly",
+      "title": "244 Exa-Electronvolts: The Particle From a Dead Void",
+      "script_hash": "42e7b1838ce7bf0d93c5c27b5cdc29a4dfc4c473c81e56faeb4e05d68f8fd48c",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_amaterasu-particle-void-anomaly.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_amaterasu-particle-void-anomaly_en.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "deep_dive",
+        "region": "all",
+        "duration": 1870.9374999999998,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "In 2021, the Telescope Array experiment in Utah detected a single subatomic particle with a kinetic energy of 244 exa-electronvolts, a level of power that defies the Greisen-Zatsepin-Kuzmin (GZK) limit. Named the Amaterasu particle, this cosmic ray is one of the most energetic events ever recorded in the history of astrophysics, rivaling the famous 'Oh-My-God' particle of 1991. The sheer scale of this energy suggests a source of unimaginable power, yet its trajectory points back to a region of space that is completely empty.\n\nThis deep-dive documentary explores the staggering implications of a particle that shouldn't exist. We investigate the mechanics of ultra-high-energy cosmic rays (UHECRs) and the magnetic fields that should have deflected them. Because the Amaterasu particle traveled through the cosmos with such velocity, it should have been slowed down by the cosmic microwave background radiation, yet it arrived at Earth with its energy nearly intact. This suggests either a source much closer than anticipated or physics beyond our current Standard Model.\n\nWe analyze the 'Local Void,' the desolate region of space from which this particle originated. With no known galaxies, supernovae, or supermassive black holes in that direction, scientists are left with a haunting paradox. Is there an invisible accelerator in the darkness, or are we witnessing the breakdown of Lorentz invariance at extreme energy scales? The documentary synthesizes data from global observatory arrays to reconstruct the moment of impact and the subsequent particle shower that blanketed the desert floor.\n\nFinally, we look toward the future of high-energy astronomy and the construction of next-generation detectors. If the vacuum of space can produce such catastrophic energy without a visible host, our understanding of the cosmic web and the distribution of matter must be fundamentally revised. We stand at the threshold of a new physics where the void is no longer empty, but a breeding ground for the most powerful phenomena in the universe.\n\n8 Key Discoveries:\n- The Amaterasu particle's energy is equivalent to a brick falling from waist height concentrated into a single proton.\n- Its trajectory originates from the Local Void, a region devoid of known high-energy sources.\n- The particle exceeds the GZK limit, which should theoretically suppress such high-energy rays over long distances.\n- Analysis of the 700-square-kilometer Telescope Array grid that captured the event.\n- Comparison with the 1991 'Oh-My-God' particle and its 320 exa-electronvolt signature.\n- The role of intergalactic magnetic fields in failing to deflect the particle's path.\n- Theoretical models of 'Topological Defects' in the early universe as potential sources.\n- The possibility of new physics beyond the Standard Model to explain UHECR survival.",
+          "hashtags": [
+            "#AmaterasuParticle",
+            "#CosmicRayAnomaly",
+            "#HighEnergyPhysics",
+            "#TheLocalVoid",
+            "#AstrophysicsDeepDive"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "deep dive documentary",
+            "horizon archive",
+            "Amaterasu particle",
+            "cosmic rays",
+            "UHECR",
+            "Telescope Array",
+            "quantum physics",
+            "GZK limit",
+            "particle physics",
+            "space mystery",
+            "astronomy",
+            "local void",
+            "kinetic energy",
+            "subatomic particles",
+            "scientific anomaly",
+            "cosmic microwave background",
+            "physics paradox"
+          ]
+        },
+        "facebook": {
+          "caption": "A single particle just hit Earth with the energy of a falling brick, but it came from a region of space where nothing exists. Scientists are baffled by the Amaterasu particle, a cosmic ray that defies the laws of energy loss across the vacuum. Where did it come from, and what is hiding in the Local Void? #AmaterasuParticle #SpaceMystery #HorizonArchive"
+        }
+      },
+      "id": "226bb8179141a76bd86d8c66c149b325",
+      "created_at": "2026-12-21T13:23:46.505397+00:00",
+      "updated_at": "2026-12-21T15:16:14.900631+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
