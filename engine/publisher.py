@@ -107,7 +107,9 @@ class SocialPublisher:
         linked_long_url: Optional[str] = None,
         core_subject: Optional[str] = None,
     ) -> Dict[str, Any]:
-        """Uploads video to YouTube with quotaExceeded isolation, scheduling, and top CTA link."""
+        """Uploads video to YouTube with pre-upload file validation, quotaExceeded isolation, scheduling, and top CTA link."""
+        if not video_path or not os.path.exists(video_path) or os.path.getsize(video_path) < 10240:
+            return {"status": "failed", "platform": "youtube", "error": f"Invalid or empty MP4 file: {video_path}"}
         token = self.get_youtube_access_token(lang)
         if not token:
             print(f"[INFO] YouTube credentials missing for '{lang}'. Skipping YouTube.")
@@ -332,7 +334,9 @@ class SocialPublisher:
         linked_long_url: Optional[str] = None,
         core_subject: Optional[str] = None,
     ) -> Dict[str, Any]:
-        """Publishes Reel (9:16) or Horizontal Video (16:9) to Facebook Page cleanly with URL-free Reels captions & scheduled first comment."""
+        """Publishes Reel (9:16) or Horizontal Video (16:9) to Facebook Page cleanly with pre-upload MP4 validation."""
+        if not video_path or not os.path.exists(video_path) or os.path.getsize(video_path) < 10240:
+            return {"status": "failed", "platform": "facebook", "error": f"Invalid or empty MP4 file: {video_path}"}
         page_id, page_token = get_facebook_credentials(lang)
         if not (page_id and page_token):
             print(f"[INFO] Facebook credentials missing for '{lang}'. Skipping Facebook.")

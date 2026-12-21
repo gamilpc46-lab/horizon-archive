@@ -52,20 +52,35 @@ def _run_comment_queue_safely(stage: str):
 
 
 def send_telegram_notification(message: str):
-    """Sends immediate execution summary alert to user's Telegram."""
-    if not (TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID):
+    """Sends immediate execution summary alert to user's Telegram, safely chunked <= 4096 chars."""
+    if not (TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID) or not message:
         return
     url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
-    try:
-        data = urllib.parse.urlencode({
-            "chat_id": TELEGRAM_CHAT_ID,
-            "text": message,
-            "disable_web_page_preview": "true",
-        }).encode("utf-8")
-        req = urllib.request.Request(url, data=data)
-        urllib.request.urlopen(req, timeout=15)
-    except Exception as e:
-        print(f"[WARN] Failed sending Telegram alert: {e}")
+    max_len = 3900
+    chunks = []
+    text = str(message)
+    while len(text) > max_len:
+        split_at = text.rfind("\n\n", 0, max_len)
+        if split_at <= 0:
+            split_at = text.rfind("\n", 0, max_len)
+        if split_at <= 0:
+            split_at = max_len
+        chunks.append(text[:split_at].strip())
+        text = text[split_at:].strip()
+    if text:
+        chunks.append(text)
+
+    for chunk in chunks:
+        try:
+            data = urllib.parse.urlencode({
+                "chat_id": TELEGRAM_CHAT_ID,
+                "text": chunk,
+                "disable_web_page_preview": "true",
+            }).encode("utf-8")
+            req = urllib.request.Request(url, data=data)
+            urllib.request.urlopen(req, timeout=15)
+        except Exception as e:
+            print(f"[WARN] Failed sending Telegram alert: {e}")
 
 
 COUNTRY_PRIME_SCHEDULE_IANA = {

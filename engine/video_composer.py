@@ -319,6 +319,7 @@ class VideoComposer:
         crf = "23" if total_duration > 600 else "21"
         acodec_args = ["-c:a", "copy"] if str(audio_path).lower().endswith(".aac") else ["-c:a", "aac", "-b:a", "192k"]
 
+        shorts_cap = ["-t", "59.0"] if is_shorts else []
         cmd = [
             self.ffmpeg, "-y",
             "-f", "concat",
@@ -334,6 +335,7 @@ class VideoComposer:
             *acodec_args,
             "-movflags", "+faststart",
             "-shortest",
+            *shorts_cap,
             final_mp4,
         ]
 
@@ -357,6 +359,7 @@ class VideoComposer:
                 *acodec_args,
                 "-movflags", "+faststart",
                 "-shortest",
+                *shorts_cap,
                 final_mp4,
             ]
             proc2 = subprocess.run(cmd_sub_only, capture_output=True, text=True)
