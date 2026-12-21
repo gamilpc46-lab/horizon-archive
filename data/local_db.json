@@ -1589,6 +1589,62 @@
       "script_hash": "42e7b1838ce7bf0d93c5c27b5cdc29a4dfc4c473c81e56faeb4e05d68f8fd48c",
       "video_type": "long",
       "created_at": "2026-12-21T13:23:46.484406+00:00"
+    },
+    {
+      "topic_slug": "lithium-6-stellar-depletion",
+      "core_subject": "Lithium-6 isotope stellar destruction anomaly",
+      "title": "99% Missing: The Forbidden Isotope Case #02",
+      "script_hash": "5a54f6f30534d54e247e8be40aaec85fbf00573d0cdfffe7740a834b1b551950",
+      "video_type": "short",
+      "created_at": "2026-12-21T19:20:42.620285+00:00"
+    },
+    {
+      "topic_slug": "lithium-6-stellar-depletion",
+      "core_subject": "Lithium-6 isotope stellar destruction anomaly",
+      "title": "El isótopo prohibido desparece Parte 2/5",
+      "script_hash": "5a54f6f30534d54e247e8be40aaec85fbf00573d0cdfffe7740a834b1b551950",
+      "video_type": "short",
+      "created_at": "2026-12-21T19:20:42.675355+00:00"
+    },
+    {
+      "topic_slug": "lithium-6-stellar-depletion",
+      "core_subject": "Lithium-6 isotope stellar destruction anomaly",
+      "title": "Das Lithium-Rätsel: 99% spurlos verschwunden (Teil 2/5)",
+      "script_hash": "5a54f6f30534d54e247e8be40aaec85fbf00573d0cdfffe7740a834b1b551950",
+      "video_type": "short",
+      "created_at": "2026-12-21T19:20:42.717382+00:00"
+    },
+    {
+      "topic_slug": "lithium-6-stellar-depletion",
+      "core_subject": "Lithium-6 isotope stellar destruction anomaly",
+      "title": "L'énigme du Lithium-6 : 99% ont disparu (Partie 2/5)",
+      "script_hash": "5a54f6f30534d54e247e8be40aaec85fbf00573d0cdfffe7740a834b1b551950",
+      "video_type": "short",
+      "created_at": "2026-12-21T19:20:42.778351+00:00"
+    },
+    {
+      "topic_slug": "lithium-6-stellar-depletion",
+      "core_subject": "Lithium-6 isotope stellar destruction anomaly",
+      "title": "O átomo que desapareceu do cosmos Parte 2/5",
+      "script_hash": "5a54f6f30534d54e247e8be40aaec85fbf00573d0cdfffe7740a834b1b551950",
+      "video_type": "short",
+      "created_at": "2026-12-21T19:20:42.821724+00:00"
+    },
+    {
+      "topic_slug": "lithium-6-stellar-depletion",
+      "core_subject": "Lithium-6 isotope stellar destruction anomaly",
+      "title": "消えた99%の謎：禁断の同位体崩壊 第2話",
+      "script_hash": "5a54f6f30534d54e247e8be40aaec85fbf00573d0cdfffe7740a834b1b551950",
+      "video_type": "short",
+      "created_at": "2026-12-21T19:20:42.868238+00:00"
+    },
+    {
+      "topic_slug": "lithium-6-stellar-depletion",
+      "core_subject": "Lithium-6 isotope stellar destruction anomaly",
+      "title": "우주에서 사라진 99%의 흔적: 금지된 동위원소의 비밀 (파트 2/5)",
+      "script_hash": "5a54f6f30534d54e247e8be40aaec85fbf00573d0cdfffe7740a834b1b551950",
+      "video_type": "short",
+      "created_at": "2026-12-21T19:20:42.912350+00:00"
     }
   ],
   "used_media_ids": [
@@ -19027,6 +19083,66 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "lithium-6-stellar-depletion",
+      "title": "99% Missing: The Forbidden Isotope Case #02",
+      "script_hash": "5a54f6f30534d54e247e8be40aaec85fbf00573d0cdfffe7740a834b1b551950",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_lithium-6-stellar-depletion.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "slot": "short1",
+        "duration": 48.84,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Every primordial star hides a violent isotopic mismatch that current astrophysics equations fail to resolve. Discover how fragile atomic bonds vanish inside ancient stellar cores before fusion even begins.\n- 99 percent of primordial Lithium-6 destroyed instantly\n- Core temperature thresholds exceed standard stellar models by millions of degrees\n- Isotopic fingerprints remain completely missing across generation-two stars",
+          "hashtags": [
+            "#LithiumAnomaly",
+            "#StellarEvolution",
+            "#Astrophysics",
+            "#CosmicMystery",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "lithium anomaly",
+            "stellar core physics",
+            "primordial isotopes",
+            "astrophysics mystery",
+            "horizon archive",
+            "deep space documentary",
+            "nuclear fusion paradox",
+            "ancient stars",
+            "element destruction",
+            "cosmic chemistry",
+            "stellar physics",
+            "isotope depletion",
+            "universe origin",
+            "quantum nuclear reactions",
+            "space anomaly",
+            "scientific documentary",
+            "unsolved physics"
+          ]
+        },
+        "facebook": {
+          "caption": "An entire isotope vanishes from the cosmos leaving no trace behind.\nWhat consumes these fragile atoms before stars ignite their engines?"
+        }
+      },
+      "id": "eae3edeb9cb1d5527d79da964432437c",
+      "created_at": "2026-12-21T19:20:42.980954+00:00",
+      "updated_at": "2026-12-21T21:05:54.293082+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -22967,45 +23083,45 @@
   "series_state": {
     "de": {
       "series_number": 3,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-20T22:04:30.219505+00:00"
+      "updated_at": "2026-12-21T21:05:54.106915+00:00"
     },
     "es": {
       "series_number": 3,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-20T22:04:30.177474+00:00"
+      "updated_at": "2026-12-21T21:05:54.050662+00:00"
     },
     "en": {
       "series_number": 3,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-20T22:04:30.134327+00:00"
+      "updated_at": "2026-12-21T21:05:53.993355+00:00"
     },
     "ja": {
       "series_number": 3,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-20T22:04:30.346985+00:00"
+      "updated_at": "2026-12-21T21:05:54.235679+00:00"
     },
     "ko": {
       "series_number": 3,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-20T22:04:30.389044+00:00"
+      "updated_at": "2026-12-21T21:05:54.276175+00:00"
     },
     "pt": {
       "series_number": 3,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-20T22:04:30.304437+00:00"
+      "updated_at": "2026-12-21T21:05:54.195443+00:00"
     },
     "fr": {
       "series_number": 3,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-20T22:04:30.261827+00:00"
+      "updated_at": "2026-12-21T21:05:54.154544+00:00"
     }
   },
   "published_slots": {},

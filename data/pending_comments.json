@@ -53,6 +53,76 @@
       "publish_at_utc": "2026-12-22T09:30:00Z",
       "comment_text": "짧은 질문 하나! 아마테라스 입자와 초고에너지 우주선에서 가장 놀라웠던 점은 무엇인가요? 다음 편도 놓치지 않게 팔로우해 주세요!",
       "retry_count": 0
+    },
+    {
+      "id": "facebook_en_2123561314998615",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "2123561314998615",
+      "publish_at_utc": "2026-12-22T14:00:00Z",
+      "comment_text": "Do you think Lithium-6 isotope stellar destruction anomaly can be explained with today's physics, or are we missing something huge? Follow for part two!",
+      "retry_count": 0,
+      "post_id": "122111773845568246"
+    },
+    {
+      "id": "facebook_es_2425791091582678",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "2425791091582678",
+      "publish_at_utc": "2026-12-22T14:30:00Z",
+      "comment_text": "¿Crees que la física actual basta para explicar Anomalía de destrucción estelar del isótopo litio-6, o falta algo enorme? ¡Cuéntanos tu teoría!",
+      "retry_count": 0,
+      "post_id": "122117891979551592"
+    },
+    {
+      "id": "facebook_de_2334090987411042",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "2334090987411042",
+      "publish_at_utc": "2026-12-22T08:00:00Z",
+      "comment_text": "Das Verrückteste an Das Lithium-Rätsel: 99% spurlos verschwunden ist noch völlig ungelöst — was ist deine Vermutung?",
+      "retry_count": 0,
+      "post_id": "122118857169554203"
+    },
+    {
+      "id": "facebook_fr_2379149839608514",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "2379149839608514",
+      "publish_at_utc": "2026-12-22T08:30:00Z",
+      "comment_text": "Pensez-vous que la physique actuelle suffit à expliquer L'énigme du Lithium-6 : 99% ont disparu ? Donnez votre avis !",
+      "retry_count": 0,
+      "post_id": "122117393511560238"
+    },
+    {
+      "id": "facebook_pt_1179698078087953",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "1179698078087953",
+      "publish_at_utc": "2026-12-22T12:00:00Z",
+      "comment_text": "Pergunta rápida: o que mais te surpreendeu em Anomalia de destruição estelar do isótopo de Lítio-6? Siga a página para não perder a continuação!",
+      "retry_count": 0,
+      "post_id": "122115991641554752"
+    },
+    {
+      "id": "facebook_ja_4554453944835298",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "4554453944835298",
+      "publish_at_utc": "2026-12-21T23:30:00Z",
+      "comment_text": "リチウム6同位体の恒星内消滅異常にはまだ誰も説明できない謎が残っています。あなたの予想はどれですか？",
+      "retry_count": 0,
+      "post_id": "122116658919570875"
+    },
+    {
+      "id": "facebook_ko_1222457947007206",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "1222457947007206",
+      "publish_at_utc": "2026-12-22T00:00:00Z",
+      "comment_text": "리튬-6 동위원소 별 생성 이상 현상에는 아직도 풀리지 않은 부분이 남아 있습니다. 여러분의 생각은 어떤가요?",
+      "retry_count": 0,
+      "post_id": "122112540009570305"
     }
   ]
 }
