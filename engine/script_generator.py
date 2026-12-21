@@ -260,6 +260,29 @@ def _validate_localized_text(text: str, lang: str, english_ref: str = "") -> boo
     return True
 
 
+def _validate_localized_hashtags(hashtags: Any, lang: str, en_hashtags: Any = None) -> bool:
+    """Ensures hashtags are genuinely localized in the target language (not left in English)."""
+    if not isinstance(hashtags, list) or len(hashtags) < 3:
+        return False
+    lang_lower = (lang or "en").lower()
+    if lang_lower == "en":
+        return True
+    cleaned = [str(h).strip() for h in hashtags if str(h).strip() and str(h).strip().lower() not in ("#shorts", "#horizonarchive")]
+    if len(cleaned) < 2:
+        return False
+    joined = " ".join(cleaned)
+    if lang_lower == "ja":
+        return sum(1 for h in cleaned if re.search(r"[\u3040-\u30ff\u4e00-\u9faf]", h)) >= 2
+    if lang_lower == "ko":
+        return sum(1 for h in cleaned if re.search(r"[\uac00-\ud7af]", h)) >= 2
+    if lang_lower in ("es", "de", "fr", "pt") and isinstance(en_hashtags, list) and en_hashtags:
+        en_set = {str(x).strip().lower().lstrip("#") for x in en_hashtags if str(x).strip()}
+        same_count = sum(1 for h in cleaned if h.lower().lstrip("#") in en_set)
+        if same_count > len(cleaned) // 2:
+            return False
+    return bool(joined)
+
+
 class ScriptGenerator:
     def __init__(self):
         self.api_key = GEMINI_API_KEY
@@ -996,7 +1019,7 @@ Return ONLY valid JSON:
   "thumbnail_title": "2-4 BOLD WORDS",
   "youtube_metadata": {{
     "description": "Adapted YouTube description in {lang_name}",
-    "hashtags": ["#NativeTag1", "#NativeTag2", "#NativeTag3", "#NativeTag4", "#HorizonArchive"],
+    "hashtags": ["#NativeTag1", "#NativeTag2", "#NativeTag3", "#NativeTag4", "#NativeTag5"],
     "tags": ["native SEO keyword 1", "native SEO keyword 2", "native SEO keyword 3", "...15-20 native trending search keywords in {lang_name}"]
   }},
   "facebook_metadata": {{
@@ -1008,11 +1031,15 @@ Return ONLY valid JSON:
 }}
 """
         translated_meta = {}
+        en_htags = (master_script.get("youtube_metadata") or {}).get("hashtags", [])
         for attempt in range(2):
             translated_meta = self._call_gemini(meta_prompt, max_tokens=4096)
-            if _validate_localized_text(translated_meta.get("title", ""), target_lang, master_script.get("title", "")):
+            title_ok = _validate_localized_text(translated_meta.get("title", ""), target_lang, master_script.get("title", ""))
+            tr_htags = (translated_meta.get("youtube_metadata") or {}).get("hashtags", []) if isinstance(translated_meta.get("youtube_metadata"), dict) else []
+            tags_ok = _validate_localized_hashtags(tr_htags, target_lang, en_htags)
+            if title_ok and tags_ok:
                 break
-            print(f"[WARN] Metadata translation check failed for '{target_lang}', retrying...")
+            print(f"[WARN] Metadata/hashtag localization check failed for '{target_lang}' (title_ok={title_ok}, tags_ok={tags_ok}), retrying...")
 
         scenes = _normalize_scenes(master_script.get("scenes"))
         indexed_scenes = [{"scene_number": s.get("scene_number", i + 1), "narration": s.get("narration", "")} for i, s in enumerate(scenes)]

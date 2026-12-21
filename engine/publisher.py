@@ -335,24 +335,44 @@ class SocialPublisher:
             clean_desc = re.sub(r"(?:https?://|www\.)\S+", "", description or "", flags=re.IGNORECASE).strip()
 
             if is_shorts:
-                # Place title + 4-5 localized viral hashtags right at the top of Facebook Reels caption (zero URLs)
+                # Place title + 4-5 deduplicated localized viral hashtags right at the top of Facebook Reels caption (zero URLs)
                 label_pat = re.compile(r"^(?:line|linha|ligne|zeile|l[ií]nea|hook)\s*\d*\s*[:\-–—]\s*", flags=re.IGNORECASE)
                 hook_lines = [label_pat.sub("", ln.strip()).strip() for ln in clean_desc.splitlines() if ln.strip()]
                 hook_lines = [ln for ln in hook_lines if ln]
                 hook_body = "\n".join(hook_lines[:2]) if len(hook_lines) >= 2 else (hook_lines[0] if hook_lines else "")
                 clean_title = re.sub(r"(?:https?://|www\.)\S+", "", title or "", flags=re.IGNORECASE).strip()
                 clean_tags = []
+                seen_fb = set()
                 if hashtags:
-                    for h in hashtags[:5]:
-                        ht = h.strip()
-                        if ht:
-                            clean_tags.append(ht if ht.startswith("#") else f"#{ht}")
+                    for h in hashtags:
+                        ht = re.sub(r"\s+", "", str(h).strip())
+                        if not ht:
+                            continue
+                        if not ht.startswith("#"):
+                            ht = f"#{ht}"
+                        if ht.lower() not in seen_fb and ht.lower() != "#shorts":
+                            seen_fb.add(ht.lower())
+                            clean_tags.append(ht)
+                        if len(clean_tags) >= 5:
+                            break
                 tag_str = " ".join(clean_tags[:5])
                 top_line = f"{clean_title} {tag_str}".strip() if (clean_title or tag_str) else ""
                 clean_desc = f"{top_line}\n\n{hook_body}".strip() if (top_line and hook_body) else (top_line or hook_body)
             else:
                 if hashtags and "#" not in clean_desc:
-                    clean_tags = [h if h.startswith("#") else f"#{h}" for h in hashtags[:5]]
+                    clean_tags = []
+                    seen_fb = set()
+                    for h in hashtags:
+                        ht = re.sub(r"\s+", "", str(h).strip())
+                        if not ht:
+                            continue
+                        if not ht.startswith("#"):
+                            ht = f"#{ht}"
+                        if ht.lower() not in seen_fb and ht.lower() != "#shorts":
+                            seen_fb.add(ht.lower())
+                            clean_tags.append(ht)
+                        if len(clean_tags) >= 5:
+                            break
                     if clean_tags:
                         clean_desc = f"{clean_desc}\n\n{' '.join(clean_tags)}".strip()
 
