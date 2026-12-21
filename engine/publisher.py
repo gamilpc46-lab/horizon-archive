@@ -193,20 +193,30 @@ class SocialPublisher:
         if tag_block and tag_block not in clean_desc:
             clean_desc = f"{clean_desc}\n\n{tag_block}".strip()
 
+        # YouTube forbids '<' and '>' in snippet title/description/tags and enforces <=500 total chars across tags
+        final_title = re.sub(r"[<>]", "", final_title).strip()
+        clean_desc = re.sub(r"[<>]", "", clean_desc).strip()
+
         clean_seo_tags = []
         seen_seo = set()
+        total_tag_chars = 0
         for t in (tags or []):
-            ts = str(t).strip()
+            ts = re.sub(r"[<>]", "", str(t)).strip()
             if ts and ts.lower() not in seen_seo:
+                # Account for quotes/comma overhead per tag safely under YouTube's 500-char limit
+                add_cost = len(ts) + (3 if " " in ts else 1)
+                if total_tag_chars + add_cost > 460:
+                    continue
                 seen_seo.add(ts.lower())
                 clean_seo_tags.append(ts)
+                total_tag_chars += add_cost
             if len(clean_seo_tags) >= 20:
                 break
 
         body = {
             "snippet": {
                 "title": final_title[:100],
-                "description": clean_desc,
+                "description": clean_desc[:5000],
                 "tags": clean_seo_tags[:20],
                 "categoryId": "27",
                 "defaultLanguage": yt_lang,
@@ -939,21 +949,28 @@ class SocialPublisher:
             linked = (linked_long_by_lang or {}).get(lang) or pkg.get("linked_long_video") or {}
             yt_meta = pkg.get("youtube_metadata") or {}
             fb_meta = pkg.get("facebook_metadata") or {}
-            res = self.publish_all(
-                video_path=pkg["video_path"],
-                title=pkg["title"],
-                description=yt_meta.get("description", pkg["title"]),
-                tags=yt_meta.get("tags", ["documentary", "science"]),
-                thumbnail_path=pkg.get("thumbnail_path"),
-                is_shorts=is_shorts,
-                schedule_time_utc=lang_sched,
-                lang=lang,
-                fb_caption=fb_meta.get("caption"),
-                hashtags=yt_meta.get("hashtags", []),
-                linked_long_yt_url=linked.get("yt_link"),
-                linked_long_fb_url=linked.get("fb_link"),
-                core_subject=pkg.get("core_subject"),
-            )
+            try:
+                res = self.publish_all(
+                    video_path=pkg["video_path"],
+                    title=pkg["title"],
+                    description=yt_meta.get("description", pkg["title"]),
+                    tags=yt_meta.get("tags", ["documentary", "science"]),
+                    thumbnail_path=pkg.get("thumbnail_path"),
+                    is_shorts=is_shorts,
+                    schedule_time_utc=lang_sched,
+                    lang=lang,
+                    fb_caption=fb_meta.get("caption"),
+                    hashtags=yt_meta.get("hashtags", []),
+                    linked_long_yt_url=linked.get("yt_link"),
+                    linked_long_fb_url=linked.get("fb_link"),
+                    core_subject=pkg.get("core_subject"),
+                )
+            except Exception as pe:
+                print(f"[WARN] Batch publish isolated error for [{lang.upper()}]: {pe}")
+                res = {
+                    "youtube": {"status": "failed", "error": str(pe)[:200]},
+                    "facebook": {"status": "failed", "error": str(pe)[:200]},
+                }
             res["scheduled_utc"] = lang_sched.strftime("%Y-%m-%dT%H:%M:%SZ") if lang_sched else None
             all_results[lang] = res
 
