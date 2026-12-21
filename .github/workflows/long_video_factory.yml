@@ -44,8 +44,8 @@ on:
           - facebook
           - youtube
   schedule:
-    # Batch 3 — Long Video (8-12m / 30-40m): 12:30 PM BST (06:30 UTC), all 7 languages
-    - cron: '30 6 * * *'
+    # Batch 3 — Long Video (8-12m / 30-40m): 10:00 AM BST (04:00 UTC), all 7 languages
+    - cron: '0 4 * * *'
 
 jobs:
   resolve_slot:

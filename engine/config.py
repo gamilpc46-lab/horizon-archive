@@ -195,6 +195,14 @@ BRAND_NAME = "Horizon Archive"
 WATERMARK_TEXT = "Horizon Archive"
 YOUTUBE_HANDLE = "@horizonarchivehq"
 
+# 4-Batch Daily Render Schedule (BST UTC+6 -> UTC cron)
+RENDER_BATCH_SCHEDULE_BST = {
+    "short1": {"bst": "23:00", "cron_utc": "0 17 * * *"},
+    "short2": {"bst": "05:40", "cron_utc": "40 23 * * *"},
+    "long":   {"bst": "10:00", "cron_utc": "0 4 * * *"},
+    "short3": {"bst": "14:30", "cron_utc": "30 8 * * *"},
+}
+
 # Supported Languages & Region Profiles
 SUPPORTED_LANGUAGES = ["en", "es", "de", "fr", "pt", "ja", "ko"]
 REGION_LANGUAGES = {

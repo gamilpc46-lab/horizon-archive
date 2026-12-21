@@ -46,8 +46,8 @@ on:
   schedule:
     # 3 Daily 7-Language Batches (BST UTC+6 -> UTC)
     - cron: '0 17 * * *'   # Batch 1 — Short #1: 11:00 PM BST (all 7 languages)
-    - cron: '30 1 * * *'   # Batch 2 — Short #2: 07:30 AM BST (all 7 languages)
-    - cron: '30 11 * * *'  # Batch 4 — Short #3: 05:30 PM BST (all 7 languages)
+    - cron: '40 23 * * *'  # Batch 2 — Short #2: 05:40 AM BST (all 7 languages)
+    - cron: '30 8 * * *'   # Batch 4 — Short #3: 02:30 PM BST (all 7 languages)
 
 jobs:
   resolve_slot:
@@ -67,8 +67,8 @@ jobs:
           import os
           cron_map = {
               "0 17 * * *":  "short1",
-              "30 1 * * *":  "short2",
-              "30 11 * * *": "short3",
+              "40 23 * * *": "short2",
+              "30 8 * * *":  "short3",
           }
           c = os.environ.get("CRON_EXPR", "").strip()
           slot = cron_map.get(c, os.environ.get("DISPATCH_SLOT") or "short1")
