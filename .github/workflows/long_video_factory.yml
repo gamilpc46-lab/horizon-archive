@@ -43,9 +43,10 @@ on:
           - all
           - facebook
           - youtube
-  schedule:
-    # Batch 3 — Long Video (8-12m / 30-40m): 10:00 AM BST (04:00 UTC), all 7 languages
-    - cron: '0 4 * * *'
+
+concurrency:
+  group: long-video-factory
+  cancel-in-progress: false
 
 jobs:
   resolve_slot:
@@ -56,13 +57,11 @@ jobs:
     steps:
       - id: map
         env:
-          CRON_EXPR: ${{ github.event.schedule }}
           DISPATCH_LANG: ${{ github.event.inputs.lang }}
         run: |
           python - << 'PY'
           import os
-          c = os.environ.get("CRON_EXPR", "").strip()
-          lang = "all" if c else (os.environ.get("DISPATCH_LANG") or "all")
+          lang = (os.environ.get("DISPATCH_LANG") or "all").strip()
           print("lang=" + lang)
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
               f.write("lang=" + lang + "\n")

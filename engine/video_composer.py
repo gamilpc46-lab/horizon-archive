@@ -319,7 +319,7 @@ class VideoComposer:
         crf = "23" if total_duration > 600 else "21"
         acodec_args = ["-c:a", "copy"] if str(audio_path).lower().endswith(".aac") else ["-c:a", "aac", "-b:a", "192k"]
 
-        shorts_cap = ["-t", "59.0"] if is_shorts else []
+        shorts_cap = ["-t", "58.0"] if is_shorts else []
         cmd = [
             self.ffmpeg, "-y",
             "-f", "concat",

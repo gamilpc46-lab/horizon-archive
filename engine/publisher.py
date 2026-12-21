@@ -12,6 +12,7 @@ import os
 import re
 import random
 import time
+import unicodedata
 from datetime import datetime, timedelta, timezone
 import requests
 from typing import Dict, Any, Optional
@@ -349,13 +350,26 @@ class SocialPublisher:
             clean_desc = re.sub(r"(?:https?://|www\.)\S+", "", description or "", flags=re.IGNORECASE).strip()
 
             if is_shorts:
-                # Place title + 4-5 deduplicated localized viral hashtags right at the top of Facebook Reels caption (zero URLs)
+                # Strictly 3-part Facebook caption:
+                # (a) Title (1 short catchy line, NO #hashtags)
+                # (b) Description (1 short paragraph, max 2-3 lines)
+                # (c) 1 clean bottom block of 4-5 accent-deduplicated hashtags
+                raw_title = re.sub(r"(?:https?://|www\.)\S+", "", title or "", flags=re.IGNORECASE)
+                raw_title = re.sub(r"#\S+", "", raw_title).strip(" -–—|:")
+                fb_title = raw_title.splitlines()[0].strip() if raw_title else ""
+
                 label_pat = re.compile(r"^(?:line|linha|ligne|zeile|l[ií]nea|hook)\s*\d*\s*[:\-–—]\s*", flags=re.IGNORECASE)
-                hook_lines = [label_pat.sub("", ln.strip()).strip() for ln in clean_desc.splitlines() if ln.strip()]
+                no_hash_desc = re.sub(r"#\S+", "", clean_desc)
+                hook_lines = [label_pat.sub("", ln.strip()).strip() for ln in no_hash_desc.splitlines() if ln.strip()]
                 hook_lines = [ln for ln in hook_lines if ln]
-                hook_body = "\n".join(hook_lines[:2]) if len(hook_lines) >= 2 else (hook_lines[0] if hook_lines else "")
-                clean_title = re.sub(r"(?:https?://|www\.)\S+", "", title or "", flags=re.IGNORECASE)
-                clean_title = re.sub(r"#shorts\b", "", clean_title, flags=re.IGNORECASE).strip()
+                fb_body = " ".join(hook_lines[:3]).strip()
+                if not fb_body:
+                    fb_body = fb_title
+
+                def _fold_tag(tag_str: str) -> str:
+                    nfkd = unicodedata.normalize("NFKD", tag_str.lower())
+                    return "".join(ch for ch in nfkd if not unicodedata.combining(ch))
+
                 clean_tags = []
                 seen_fb = set()
                 if hashtags:
@@ -365,31 +379,48 @@ class SocialPublisher:
                             continue
                         if not ht.startswith("#"):
                             ht = f"#{ht}"
-                        if ht.lower() not in seen_fb and ht.lower() != "#shorts":
-                            seen_fb.add(ht.lower())
+                        folded = _fold_tag(ht)
+                        if folded not in seen_fb and folded not in ("#shorts", "#reels"):
+                            seen_fb.add(folded)
                             clean_tags.append(ht)
                         if len(clean_tags) >= 5:
                             break
-                tag_str = " ".join(clean_tags[:5])
-                top_line = f"{clean_title} {tag_str}".strip() if (clean_title or tag_str) else ""
-                clean_desc = f"{top_line}\n\n{hook_body}".strip() if (top_line and hook_body) else (top_line or hook_body)
+                tag_block = " ".join(clean_tags[:5])
+                parts = [p for p in (fb_title, fb_body, tag_block) if p]
+                clean_desc = "\n\n".join(parts)
             else:
-                if hashtags and "#" not in clean_desc:
-                    clean_tags = []
-                    seen_fb = set()
+                raw_title = re.sub(r"(?:https?://|www\.)\S+", "", title or "", flags=re.IGNORECASE)
+                raw_title = re.sub(r"#\S+", "", raw_title).strip(" -–—|:")
+                fb_title = raw_title.splitlines()[0].strip() if raw_title else ""
+
+                no_hash_desc = re.sub(r"#\S+", "", clean_desc)
+                desc_lines = [ln.strip() for ln in no_hash_desc.splitlines() if ln.strip()]
+                fb_body = " ".join(desc_lines[:3]).strip()
+                if len(fb_body) > 360:
+                    fb_body = fb_body[:357].rsplit(" ", 1)[0].strip() + "..."
+
+                def _fold_tag(tag_str: str) -> str:
+                    nfkd = unicodedata.normalize("NFKD", tag_str.lower())
+                    return "".join(ch for ch in nfkd if not unicodedata.combining(ch))
+
+                clean_tags = []
+                seen_fb = set()
+                if hashtags:
                     for h in hashtags:
                         ht = re.sub(r"\s+", "", str(h).strip())
                         if not ht:
                             continue
                         if not ht.startswith("#"):
                             ht = f"#{ht}"
-                        if ht.lower() not in seen_fb and ht.lower() != "#shorts":
-                            seen_fb.add(ht.lower())
+                        folded = _fold_tag(ht)
+                        if folded not in seen_fb and folded not in ("#shorts", "#reels"):
+                            seen_fb.add(folded)
                             clean_tags.append(ht)
                         if len(clean_tags) >= 5:
                             break
-                    if clean_tags:
-                        clean_desc = f"{clean_desc}\n\n{' '.join(clean_tags)}".strip()
+                tag_block = " ".join(clean_tags[:5])
+                parts = [p for p in (fb_title, fb_body, tag_block) if p]
+                clean_desc = "\n\n".join(parts)
 
             if is_shorts:
                 res = self._publish_fb_reel(
@@ -702,7 +733,7 @@ class SocialPublisher:
         finish_payload: Dict[str, Any] = {
             "upload_phase": "finish",
             "upload_session_id": session_id,
-            "title": re.sub(r"#shorts\b", "", title or "", flags=re.IGNORECASE).strip()[:100],
+            "title": re.sub(r"#\S+", "", title or "").strip(" -–—|:")[:100],
             "description": clean_desc[:2000],
             "content_category": "SCIENCE",
             "default_language": lang.lower(),
@@ -978,6 +1009,15 @@ class SocialPublisher:
                 }
             res["scheduled_utc"] = lang_sched.strftime("%Y-%m-%dT%H:%M:%SZ") if lang_sched else None
             all_results[lang] = res
+
+            # Free large rendered media immediately after uploading each language (prevents disk-full on 7x 40m docs)
+            if not is_shorts:
+                try:
+                    vp = pkg.get("video_path")
+                    if vp and os.path.exists(vp):
+                        os.remove(vp)
+                except OSError:
+                    pass
 
             if idx < len(packages_by_lang) - 1:
                 if lang_sched or base_schedule_time_utc:

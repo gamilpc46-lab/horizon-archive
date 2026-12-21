@@ -165,8 +165,8 @@ TIKTOK_OPEN_ID = os.environ.get("TIKTOK_OPEN_ID", "")
 SHORTS_WIDTH = 1080
 SHORTS_HEIGHT = 1920
 SHORTS_FPS = 60
-SHORTS_MIN_DUR = 30.0
-SHORTS_MAX_DUR = 52.0
+SHORTS_MIN_DUR = 40.0
+SHORTS_MAX_DUR = 58.0
 
 LONG_WIDTH = 1920
 LONG_HEIGHT = 1080
@@ -195,12 +195,11 @@ BRAND_NAME = "Horizon Archive"
 WATERMARK_TEXT = "Horizon Archive"
 YOUTUBE_HANDLE = "@horizonarchivehq"
 
-# 4-Batch Daily Render Schedule (BST UTC+6 -> UTC cron)
+# 3-Batch Daily Render Schedule (BST UTC+6 -> UTC, triggered via cron-job.org)
 RENDER_BATCH_SCHEDULE_BST = {
-    "short1": {"bst": "23:00", "cron_utc": "0 17 * * *"},
-    "short2": {"bst": "05:40", "cron_utc": "40 23 * * *"},
+    "short1": {"bst": "01:00", "cron_utc": "0 19 * * *"},
+    "short2": {"bst": "06:00", "cron_utc": "0 0 * * *"},
     "long":   {"bst": "10:00", "cron_utc": "0 4 * * *"},
-    "short3": {"bst": "14:30", "cron_utc": "30 8 * * *"},
 }
 
 # Supported Languages & Region Profiles

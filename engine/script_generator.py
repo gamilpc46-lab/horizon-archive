@@ -484,10 +484,10 @@ class ScriptGenerator:
         lang: str = "en",
     ) -> Dict[str, Any]:
         """
-        Generates a 9:16 Shorts script (32-50 seconds, 95-125 words) across 10-13 rapid visual scenes
+        Generates a 9:16 Shorts script (40-58 seconds, 115-145 words) across 11-14 rapid visual scenes
         with a 5-part numbered mini-series structure, myth-busting 1.5s scroll-stopping hook,
         on-screen visual proof telemetry (motion_type/visual_stat), 2s cliffhanger CTA,
-        and dynamic topic-specific hashtags (or unsolved teaser tied to the day's Long Video).
+        and dynamic topic-specific hashtags.
         """
         used_topics = db.get_used_topics()
         forbidden_list = [f"- {t.get('core_subject')} ({t.get('title')})" for t in used_topics[-120:]]
@@ -526,7 +526,7 @@ NICHE: Mind-blowing, verified scientific mysteries in Deep Space, Deep Ocean Tre
 
 VIRAL SHORTS RETENTION RULES:
 1. STRICT NO-HUMAN INANIMATE VISUALS: ZERO humans, ZERO women, men, children, faces, portraits, hands, or animals, ZERO instruments. ONLY galaxies, stars, black holes, ocean depths, volcanoes, glaciers, desert monoliths, ancient stone ruins, museum artifacts, antique clockwork gears.
-2. WORD COUNT, NARRATIVE ARC & FAST SCENE CUTS: Total narration across all scenes MUST be strictly 95 to 125 words (~34-48 seconds spoken). Split into 10 to 13 ultra-fast-paced scenes (~8-11 words each, every 2.5-3.5 seconds the visual changes!) following a continuous cause-and-effect puzzle ("Common myth or question -> surprising twist -> visual scale/data proof -> jaw-dropping payoff").
+2. WORD COUNT, NARRATIVE ARC & FAST SCENE CUTS: Total narration across all scenes MUST be strictly 115 to 145 words (~42-55 seconds spoken — NEVER under 40s or over 58s). Split into 11 to 14 ultra-fast-paced scenes (~9-11 words each, every 3-4 seconds the visual changes!) following a continuous cause-and-effect puzzle ("Common myth or question -> surprising twist -> visual scale/data proof -> jaw-dropping payoff").
 3. COLD-OPEN 1.5s-3s PATTERN-INTERRUPT HOOK: Scene 1 MUST start IMMEDIATELY in the first 1.5 to 3 seconds with a bold Pattern Interrupt — a shocking contradiction ("Everyone thinks X — actually, that's wrong"), an unbelievable verified number, or a high-stakes question. STRICTLY BAN generic intros like "Welcome back", "Today we will talk about", "In this video", "Have you ever wondered".
 4. ON-SCREEN VISUAL PROOF (HUD TELEMETRY): On 4 to 6 key scenes, include `motion_type` ("counter", "orbital", "scale_bar", or "timeline"), a short universal `visual_stat` (numbers/units like "40B SUNS", "200 km/s", "96% -> 0%", "+12h 31m"), and a 1-3 word `callout_label` so viewers see live animated numbers and diagrams proving every claim! For remaining scenes set `motion_type: "cinematic"`.
 5. SMOOTH LOOP / RE-WATCH CLOSING: End the final scene with a smooth loop-back sentence or thought-provoking twist/question connecting naturally back to Scene 1's opening premise (NOT spammy "comment below" / "like and subscribe" bait) so viewers re-watch or comment naturally.
@@ -577,7 +577,7 @@ Return a valid JSON object matching this structure (CRITICAL: output actual docu
 }}
 Allowed sfx_theme values: "ocean", "space", "wind", "rain".
 Allowed motion_type values: "counter", "orbital", "scale_bar", "timeline", "cinematic".
-Ensure 10 to 13 scenes total and 95 to 125 narration words total.
+Ensure 11 to 14 scenes total and 115 to 145 narration words total.
 """
         result = self._call_gemini(prompt, max_tokens=4096)
 

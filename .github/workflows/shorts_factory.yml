@@ -28,7 +28,6 @@ on:
         options:
           - short1
           - short2
-          - short3
       topic:
         description: 'Optional Custom Topic'
         required: false
@@ -43,11 +42,10 @@ on:
           - all
           - facebook
           - youtube
-  schedule:
-    # 3 Daily 7-Language Batches (BST UTC+6 -> UTC)
-    - cron: '0 17 * * *'   # Batch 1 — Short #1: 11:00 PM BST (all 7 languages)
-    - cron: '40 23 * * *'  # Batch 2 — Short #2: 05:40 AM BST (all 7 languages)
-    - cron: '30 8 * * *'   # Batch 4 — Short #3: 02:30 PM BST (all 7 languages)
+
+concurrency:
+  group: shorts-factory-${{ github.event.inputs.slot || 'short1' }}
+  cancel-in-progress: false
 
 jobs:
   resolve_slot:
@@ -59,20 +57,13 @@ jobs:
     steps:
       - id: map
         env:
-          CRON_EXPR: ${{ github.event.schedule }}
           DISPATCH_LANG: ${{ github.event.inputs.lang }}
           DISPATCH_SLOT: ${{ github.event.inputs.slot }}
         run: |
           python - << 'PY'
           import os
-          cron_map = {
-              "0 17 * * *":  "short1",
-              "40 23 * * *": "short2",
-              "30 8 * * *":  "short3",
-          }
-          c = os.environ.get("CRON_EXPR", "").strip()
-          slot = cron_map.get(c, os.environ.get("DISPATCH_SLOT") or "short1")
-          lang = "all" if c in cron_map else (os.environ.get("DISPATCH_LANG") or "all")
+          slot = (os.environ.get("DISPATCH_SLOT") or "short1").strip()
+          lang = (os.environ.get("DISPATCH_LANG") or "all").strip()
           print(f"lang={lang} slot={slot}")
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
               f.write(f"lang={lang}\n")

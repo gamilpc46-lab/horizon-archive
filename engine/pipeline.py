@@ -5,6 +5,7 @@ Halal media & SFX mixing, anti-duplicate variation, multi-region 1.5h pre-schedu
 auto-commenting, and clean Telegram reporting.
 """
 
+import html
 import os
 import time
 import urllib.request
@@ -51,7 +52,7 @@ def _run_comment_queue_safely(stage: str):
     return None
 
 
-def send_telegram_notification(message: str):
+def send_telegram_notification(message: str, parse_mode: Optional[str] = "HTML"):
     """Sends immediate execution summary alert to user's Telegram, safely chunked <= 4096 chars."""
     if not (TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID) or not message:
         return
@@ -71,26 +72,37 @@ def send_telegram_notification(message: str):
         chunks.append(text)
 
     for chunk in chunks:
+        payload = {
+            "chat_id": TELEGRAM_CHAT_ID,
+            "text": chunk,
+            "disable_web_page_preview": "true",
+        }
+        if parse_mode:
+            payload["parse_mode"] = parse_mode
         try:
-            data = urllib.parse.urlencode({
-                "chat_id": TELEGRAM_CHAT_ID,
-                "text": chunk,
-                "disable_web_page_preview": "true",
-            }).encode("utf-8")
+            data = urllib.parse.urlencode(payload).encode("utf-8")
             req = urllib.request.Request(url, data=data)
             urllib.request.urlopen(req, timeout=15)
         except Exception as e:
+            if parse_mode:
+                try:
+                    payload.pop("parse_mode", None)
+                    data = urllib.parse.urlencode(payload).encode("utf-8")
+                    urllib.request.urlopen(urllib.request.Request(url, data=data), timeout=15)
+                    continue
+                except Exception:
+                    pass
             print(f"[WARN] Failed sending Telegram alert: {e}")
 
 
 COUNTRY_PRIME_SCHEDULE_IANA = {
-    "ja": {"tz": "Asia/Tokyo", "label": "JST", "slots": {"short1": (8, 0), "short2": (12, 30), "long": (18, 0), "short3": (21, 0)}},
-    "ko": {"tz": "Asia/Seoul", "label": "KST", "slots": {"short1": (8, 30), "short2": (13, 0), "long": (18, 30), "short3": (21, 30)}},
-    "de": {"tz": "Europe/Berlin", "label": "CET/CEST", "slots": {"short1": (9, 0), "short2": (13, 0), "long": (17, 0), "short3": (21, 0)}},
-    "fr": {"tz": "Europe/Paris", "label": "CET/CEST", "slots": {"short1": (9, 30), "short2": (13, 30), "long": (17, 30), "short3": (21, 30)}},
-    "es": {"tz": "America/Mexico_City", "label": "CST/CDT", "slots": {"short1": (6, 30), "short2": (11, 30), "long": (14, 30), "short3": (18, 30)}},
-    "pt": {"tz": "America/Sao_Paulo", "label": "BRT", "slots": {"short1": (10, 0), "short2": (15, 0), "long": (18, 0), "short3": (21, 30)}},
-    "en": {"tz": "America/New_York", "label": "ET", "slots": {"short1": (9, 0), "short2": (14, 0), "long": (18, 0), "short3": (21, 0)}},
+    "ja": {"tz": "Asia/Tokyo", "slots": {"short1": (8, 30), "short2": (13, 30), "long": (19, 30)}},
+    "ko": {"tz": "Asia/Seoul", "slots": {"short1": (9, 0), "short2": (14, 0), "long": (20, 0)}},
+    "de": {"tz": "Europe/Berlin", "slots": {"short1": (9, 0), "short2": (14, 0), "long": (19, 30)}},
+    "fr": {"tz": "Europe/Paris", "slots": {"short1": (9, 30), "short2": (14, 30), "long": (20, 0)}},
+    "pt": {"tz": "America/Sao_Paulo", "slots": {"short1": (9, 0), "short2": (14, 0), "long": (19, 30)}},
+    "en": {"tz": "America/New_York", "slots": {"short1": (9, 0), "short2": (14, 0), "long": (19, 30)}},
+    "es": {"tz": "America/Mexico_City", "slots": {"short1": (8, 30), "short2": (13, 30), "long": (19, 0)}},
 }
 
 
@@ -126,30 +138,26 @@ def get_batch_schedule_map(slot: str, langs: list, now_utc: Optional[datetime] =
     return out
 
 
-def format_publish_time_label(lang: str, utc_dt: Optional[datetime]) -> str:
-    """Formats a language's publish time in both Local IANA time and BST (UTC+6)."""
+def format_publish_time_label(lang: str, utc_dt: Optional[datetime], now_utc: Optional[datetime] = None) -> str:
+    """Formats a language's publish time strictly in Bangladesh Time (Asia/Dhaka) as আজ/কাল + time."""
     if not utc_dt:
-        return "LIVE NOW"
-    cfg = COUNTRY_PRIME_SCHEDULE_IANA.get((lang or "").lower())
-    bst_str = (utc_dt.astimezone(timezone.utc) + timedelta(hours=6)).strftime("%I:%M %p BST")
-    if not cfg:
-        return bst_str
-    local_dt = utc_dt.astimezone(ZoneInfo(cfg["tz"]))
-    tz_abbr = local_dt.tzname() or cfg["label"]
-    return f"{local_dt.strftime('%H:%M')} {tz_abbr} ({bst_str})"
+        return "এখনই"
+    dhaka_tz = ZoneInfo("Asia/Dhaka")
+    pub_bd = utc_dt.astimezone(dhaka_tz)
+    now_bd = (now_utc or datetime.now(timezone.utc)).astimezone(dhaka_tz)
+    day_word = "আজ" if pub_bd.date() <= now_bd.date() else "কাল"
+    time_str = pub_bd.strftime("%I:%M %p").lstrip("0")
+    return f"{day_word} {time_str}"
 
 
 def get_long_mode_for_publish_utc(target_publish_utc: datetime) -> str:
     """
-    Alternates Long-Video format by Target Publish Day in BDT (UTC+6):
-    - Sat, Mon, Wed, Fri -> 'medium' (8-12 min)
-    - Sun, Tue, Thu -> 'deep_dive' (30-40 min)
+    Strictly alternates Long-Video format day-by-day in Asia/Dhaka:
+    Even ordinal day -> 'medium' (8-12 min)
+    Odd ordinal day  -> 'deep_dive' (30-40 min)
     """
-    pub_bdt = target_publish_utc.astimezone(timezone.utc) + timedelta(hours=6)
-    pub_day = pub_bdt.strftime("%a")
-    if pub_day in ("Sat", "Mon", "Wed", "Fri"):
-        return "medium"
-    return "deep_dive"
+    pub_bd = target_publish_utc.astimezone(ZoneInfo("Asia/Dhaka"))
+    return "medium" if (pub_bd.toordinal() % 2 == 0) else "deep_dive"
 
 
 def get_schedule_plan(now_utc: Optional[datetime] = None) -> Tuple[str, str, Optional[datetime]]:
@@ -224,31 +232,32 @@ def _compute_scene_durations(scenes: list, total_dur: float, min_scene_sec: floa
 
 
 def _format_telegram_report(
-    header: str,
-    title: str,
+    batch_label: str,
     duration_label: str,
     core_subject: str,
     pub_results: Dict[str, Dict[str, Any]],
     schedule_map: Optional[Dict[str, datetime]] = None,
 ) -> str:
+    total = len(pub_results)
+    ok_count = sum(
+        1 for r in pub_results.values()
+        if (r.get("youtube", {}).get("link") or r.get("facebook", {}).get("link"))
+    )
     lines = []
     for l_code, l_res in pub_results.items():
         yt = l_res.get("youtube", {})
         fb = l_res.get("facebook", {})
-        yt_s = yt.get("link") or f"{yt.get('status', 'n/a')} ({str(yt.get('error', yt.get('reason', '')))[:60]})"
-        fb_s = fb.get("link") or f"{fb.get('status', 'n/a')} ({str(fb.get('error', fb.get('reason', '')))[:60]})"
+        yt_link = yt.get("link")
+        fb_link = fb.get("link")
+        yt_part = f'<a href="{html.escape(yt_link, quote=True)}">YT</a>' if yt_link else "YT ❌"
+        fb_part = f'<a href="{html.escape(fb_link, quote=True)}">FB</a>' if fb_link else "FB ❌"
         sched_dt = (schedule_map or {}).get(l_code.lower())
-        time_tag = f" | ⏰ {format_publish_time_label(l_code, sched_dt)}" if sched_dt else ""
-        lines.append(f"🌐 [{l_code.upper()}]{time_tag}:\n  🔴 YouTube: {yt_s}\n  🔵 Facebook: {fb_s}")
+        bd_time = format_publish_time_label(l_code, sched_dt)
+        lines.append(f"🌐 {l_code.upper()} — {bd_time} | {yt_part} • {fb_part}")
 
-    return (
-        f"{header}\n\n"
-        f"📌 Title: {title}\n"
-        f"⏱ Duration: {duration_label}\n"
-        f"🏷 Topic: {core_subject}\n\n"
-        + "\n\n".join(lines)
-        + "\n\n🌟 Horizon Archive 100% Autonomous Factory"
-    )
+    hdr = f"<b>Horizon Archive — {html.escape(batch_label)} ({html.escape(duration_label)}) • {ok_count}/{total} OK</b>"
+    topic_ln = f"📌 {html.escape(core_subject)}"
+    return f"{hdr}\n{topic_ln}\n\n" + "\n".join(lines)
 
 
 def _cleanup_workspace_artifacts():
@@ -380,7 +389,7 @@ class VideoPipeline:
             rendered_clips = []
             for i, scene in enumerate(scenes):
                 dur = scene_durations[i]
-                pad = 4.0 if i == len(scenes) - 1 else 0.0
+                pad = 8.0 if i == len(scenes) - 1 else 0.0
                 media_path, media_type, _ = media_fetcher.fetch_scene_visual(
                     i + 1,
                     scene.get("visual_keywords", "deep space nebula"),
@@ -422,9 +431,11 @@ class VideoPipeline:
                         l_voice,
                         chan_prof.get("voice"),
                         SHORTS_MIN_DUR,
-                        min(SHORTS_MAX_DUR, en_dur + 3.0),
-                        target_match_dur=min(en_dur, 40.0),
+                        min(SHORTS_MAX_DUR, max(SHORTS_MIN_DUR + 2.0, en_dur + 3.0)),
+                        target_match_dur=max(42.0, min(en_dur, 55.0)),
                     )
+
+                l_dur = max(SHORTS_MIN_DUR, min(SHORTS_MAX_DUR, l_dur))
 
                 l_scenes = pkg_script.get("scenes", scenes)
                 l_ass = str(TEMP_DIR / f"{topic_slug}_{lang}_subtitles.ass")
@@ -538,19 +549,10 @@ class VideoPipeline:
                     "tt_status": "posted" if first_res.get("tiktok", {}).get("status") == "success" else "failed",
                 })
 
-                lbl = f"{primary_lang.upper()} {slot.upper()}" if target_lang else f"BATCH {slot.upper()} • {len(pub_results)} CHANNELS"
+                batch_label = "Short #1" if slot == "short1" else ("Short #2" if slot == "short2" else slot.upper())
                 sched_map_for_msg = {primary_lang: sched} if (target_lang and sched) else batch_scheds
-                if any(r.get("scheduled_utc") for r in pub_results.values()):
-                    header = (
-                        f"⏰ PRE-SCHEDULED ({lbl}) READY!\n"
-                        f"🎯 Auto-DST Native Prime-Time Locked (14 Links)\n"
-                        f"✨ {len(pub_results)} Channels Subtitled & Queued!"
-                    )
-                else:
-                    header = f"🚀 PUBLISHED LIVE ({len(pub_results)} CHANNELS - {lbl})!"
-
                 send_telegram_notification(_format_telegram_report(
-                    header, primary_pkg.get("title", title), f"{en_dur:.1f}s", core_subject, pub_results, schedule_map=sched_map_for_msg
+                    batch_label, f"{en_dur:.1f}s", core_subject, pub_results, schedule_map=sched_map_for_msg
                 ))
 
             return {"status": "success", "video_id": video_id, "video_path": primary_pkg.get("video_path"), "packages": ordered_pkgs}
@@ -702,6 +704,12 @@ class VideoPipeline:
                 l_mp4 = video_composer.compose_final_video(
                     rendered_clips, l_mixed, l_ass, l_dur, l_out, is_shorts=False, lang=lang
                 )
+                for tmp_p in [l_voice, l_mixed, l_ass]:
+                    try:
+                        if tmp_p and os.path.exists(tmp_p):
+                            os.remove(tmp_p)
+                    except OSError:
+                        pass
                 return lang, {
                     "video_path": l_mp4,
                     "title": pkg_script.get("title", title),
@@ -793,19 +801,10 @@ class VideoPipeline:
                     "tt_status": "disabled",
                 })
 
-                lbl = primary_lang.upper() if target_lang else f"BATCH LONG • {len(pub_results)} CHANNELS"
+                batch_label = "Long 30-40m" if is_deep_dive else "Long 8-12m"
                 sched_map_for_msg = {primary_lang: sched} if (target_lang and sched) else batch_scheds
-                if any(r.get("scheduled_utc") for r in pub_results.values()):
-                    header = (
-                        f"⏰ {doc_label} PRE-SCHEDULED ({lbl})!\n"
-                        f"🎯 Auto-DST Native Prime-Time Locked (14 Links)\n"
-                        f"✨ {len(pub_results)} Channels Ready!"
-                    )
-                else:
-                    header = f"🚀 {doc_label} PUBLISHED ({lbl})!"
-
                 send_telegram_notification(_format_telegram_report(
-                    header, primary_pkg.get("title", title), f"{en_dur / 60:.1f} min", core_subject, pub_results, schedule_map=sched_map_for_msg
+                    batch_label, f"{en_dur / 60:.1f}m", core_subject, pub_results, schedule_map=sched_map_for_msg
                 ))
 
             return {"status": "success", "video_id": video_id, "video_path": primary_pkg.get("video_path"), "thumbnail_path": primary_pkg.get("thumbnail_path"), "packages": ordered_pkgs}
