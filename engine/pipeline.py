@@ -210,7 +210,7 @@ def _calibrate_voice(
 
     if dur < min_dur or dur > max_dur:
         ratio = ((dur - desired_target) / max(1.0, desired_target)) * 100.0
-        rate_adj = max(-12, min(8, int(round(ratio))))
+        rate_adj = max(-10, min(8, int(round(ratio))))
         if abs(rate_adj) >= 3:
             rate_str = f"+{rate_adj}%" if rate_adj > 0 else f"{rate_adj}%"
             print(f"  [*] Calibrating speech rate to {rate_str} (measured {dur:.1f}s -> target ~{desired_target:.1f}s)...")
@@ -660,7 +660,7 @@ class VideoPipeline:
             rendered_clips = []
             for i, scene in enumerate(scenes):
                 dur = scene_durations[i]
-                pad = 15.0 if i == len(scenes) - 1 else 0.0
+                pad = 90.0 if i == len(scenes) - 1 else 0.0
                 media_path, media_type, _ = media_fetcher.fetch_scene_visual(
                     i + 1,
                     scene.get("visual_keywords", "deep cosmos stars"),
@@ -709,8 +709,7 @@ class VideoPipeline:
                         l_voice,
                         chan_prof.get("voice"),
                         min_dur,
-                        min(max_dur, en_dur + 12.0),
-                        target_match_dur=en_dur,
+                        max_dur + 90.0,
                     )
 
                 l_scenes = pkg_script.get("scenes", scenes)
