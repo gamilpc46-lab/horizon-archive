@@ -616,6 +616,15 @@ Ensure 11 to 14 scenes total and 115 to 145 narration words total.
         result["tiktok_metadata"] = tt_meta
 
         full_narration = " ".join([s["narration"] for s in scenes])
+        if len(full_narration.split()) < 1050:
+            scenes = self._expand_long_chapters_if_short(
+                scenes,
+                core_subject=result.get("core_subject", result.get("title", "Cosmic Mystery")),
+                min_words=1150,
+                words_per_scene=110,
+                max_passes=2,
+            )
+            full_narration = " ".join([s["narration"] for s in scenes])
         script_hash = hashlib.sha256(full_narration.encode("utf-8")).hexdigest()
         topic_slug = result.get("topic_slug", f"horizon-mystery-{int(time.time())}")
         title = result.get("title", "")
@@ -641,7 +650,7 @@ Ensure 11 to 14 scenes total and 115 to 145 narration words total.
         return result
 
     def generate_long_script(self, custom_topic: Optional[str] = None, _retry: int = 0, lang: str = "en") -> Dict[str, Any]:
-        """Generates a 16:9 8-12 minute Medium-Long Documentary script (1300-1500 words across 14-16 scenes)."""
+        """Generates a 16:9 8-12 minute Medium-Long Documentary script (1,200-1,800 words across 14-16 scenes)."""
         used_topics = db.get_used_topics()
         forbidden_list = [f"- {t.get('core_subject')} ({t.get('title')})" for t in used_topics[-120:]]
         forbidden_str = "\n".join(forbidden_list) if forbidden_list else "None yet."
@@ -657,7 +666,7 @@ You are the executive documentary writer for "{BRAND_NAME}" — high-RPM, ultra-
 NICHE: Deep Space Anomalies, Abyssal Ocean Trenches, Extreme Planet Physics, or Ancient Stone Megastructures.
 RULES:
 1. STRICT NO-HUMAN INANIMATE VISUALS: ZERO humans, women, men, children, faces, portraits, hands, or animals, ZERO instruments. ONLY cosmic phenomena, ancient ruins, museum artifacts, clockwork mechanisms, mountains, volcanic calderas, abyssal trenches.
-2. SCRIPT PACING: Strictly 1300 to 1500 words TOTAL across 14 to 16 rich scenes (~85-100 words per scene).
+2. SCRIPT PACING: Strictly 1,200 to 1,800 words TOTAL across 14 to 16 rich scenes (~85-115 words per scene).
 3. COLD-OPEN PATTERN-INTERRUPT HOOK (First 1.5-3 seconds): Drop straight into a shocking curiosity gap, counter-intuitive claim, or chilling unanswered question in Scene 1. STRICTLY BAN "Welcome back", "Today we will talk about", "In this video", "Welcome to", or any slow generic intro!
 4. NATURAL MID-ROLL CTA (35-40% mark, around Scene 5 or 6): Weave ONE brief, story-matched line naturally into the mystery inviting viewers to subscribe/follow for the deeper cosmic archive before revealing the next anomaly.
 5. END TEASER (Final Scene): End the last scene with ONE vivid cliffhanger sentence teasing the next documentary investigation.
@@ -737,6 +746,15 @@ Return valid JSON:
         result["tiktok_metadata"] = _coerce_dict(result.get("tiktok_metadata"))
 
         full_narration = " ".join([s["narration"] for s in scenes])
+        if len(full_narration.split()) < 1050:
+            scenes = self._expand_long_chapters_if_short(
+                scenes,
+                core_subject=result.get("core_subject", result.get("title", "Cosmic Mystery")),
+                min_words=1150,
+                words_per_scene=110,
+                max_passes=2,
+            )
+            full_narration = " ".join([s["narration"] for s in scenes])
         script_hash = hashlib.sha256(full_narration.encode("utf-8")).hexdigest()
         topic_slug = result.get("topic_slug", f"deep-doc-{int(time.time())}")
         title = result.get("title", "")
@@ -754,9 +772,69 @@ Return valid JSON:
         result["full_narration"] = full_narration
         return result
 
+    def _expand_long_chapters_if_short(
+        self,
+        scenes: List[Dict[str, Any]],
+        core_subject: str,
+        min_words: int,
+        words_per_scene: int = 150,
+        max_passes: int = 3,
+    ) -> List[Dict[str, Any]]:
+        """Auto-expands short Long/Deep-Dive scripts with additional rich chapters until min_words is reached."""
+        expanded = [dict(s) for s in scenes]
+        for pass_idx in range(1, max_passes + 1):
+            cur_words = len(" ".join(s.get("narration", "") for s in expanded).split())
+            if cur_words >= min_words:
+                break
+            deficit = min_words - cur_words
+            needed_scenes = max(4, min(10, (deficit // max(80, words_per_scene)) + 2))
+            start_num = len(expanded) + 1
+            print(
+                f"[WARN] Script too short ({cur_words} < {min_words} words). "
+                f"Auto-expanding +{needed_scenes} deep chapters (pass {pass_idx}/{max_passes})..."
+            )
+            exp_prompt = f"""
+You are expanding a "{BRAND_NAME}" documentary on "{core_subject}" so it reaches full documentary depth.
+Write {needed_scenes} brand-new, detailed documentary scenes (Scenes {start_num} to {start_num + needed_scenes - 1})
+exploring deeper scientific evidence, historical measurements, cosmic scale comparisons, and physical implications
+that have NOT been covered yet.
+RULES:
+- Each scene's `narration` MUST be {words_per_scene} to {words_per_scene + 35} words of vivid storytelling.
+- Keep `visual_keywords` strictly inanimate (NO humans, faces, animals).
+- Include "{NO_HUMAN_PROMPT_CLAUSE}" in `flux_prompt`.
+Return ONLY valid JSON:
+{{
+  "scenes": [
+    {{
+      "scene_number": {start_num},
+      "chapter_title": "Deep Analysis",
+      "narration": "{words_per_scene}+ words...",
+      "visual_keywords": "deep space galaxies cosmos nebula",
+      "flux_prompt": "8k documentary observatory photograph, zero text, zero logos, {NO_HUMAN_PROMPT_CLAUSE}",
+      "sfx_theme": "space"
+    }}
+  ]
+}}
+"""
+            try:
+                res = self._call_gemini(exp_prompt, max_tokens=8192)
+                extra = _normalize_scenes(res.get("scenes"), start_num=start_num, default_chapter="Deep Analysis")
+                if extra:
+                    # Insert new expansion chapters right before the final closing scene so end teaser stays at the end
+                    if len(expanded) >= 2:
+                        expanded = expanded[:-1] + extra + [expanded[-1]]
+                    else:
+                        expanded.extend(extra)
+                    for idx_s, sc in enumerate(expanded, start=1):
+                        sc["scene_number"] = idx_s
+            except Exception as ex:
+                print(f"[WARN] Chapter auto-expand pass {pass_idx} failed: {ex}")
+                break
+        return expanded
+
     def generate_deep_dive_script(self, custom_topic: Optional[str] = None, _retry: int = 0, lang: str = "en") -> Dict[str, Any]:
         """
-        Generates a 16:9 30-40 minute Deep-Dive Documentary script (4,500-5,000 words across 30 scenes).
+        Generates a 16:9 30-40 minute Deep-Dive Documentary script (4,500-6,000 words across 30+ scenes).
         Uses Multi-Act Sequential Generation (6 distinct Acts ~5 mins each, with explicit 4-5 minute curiosity re-hooks).
         """
         used_topics = db.get_used_topics()
@@ -891,9 +969,19 @@ Return valid JSON:
             all_scenes.extend(act_scenes)
             scene_counter += len(act_scenes)
 
-        # Step 3: Verify scene count and total word count
+        # Step 3: Verify scene count and enforce >= 4,000 words (27-40 min) via chapter auto-expand
         full_narration = " ".join([s.get("narration", "") for s in all_scenes if isinstance(s, dict)])
         total_words = len(full_narration.split())
+        if total_words < 4000:
+            all_scenes = self._expand_long_chapters_if_short(
+                all_scenes,
+                core_subject=core_subject,
+                min_words=4400,
+                words_per_scene=165,
+                max_passes=3,
+            )
+            full_narration = " ".join([s.get("narration", "") for s in all_scenes if isinstance(s, dict)])
+            total_words = len(full_narration.split())
         print(f"  [✓] Deep-Dive Multi-Act Generation Complete: {len(all_scenes)} scenes | {total_words} words!")
 
         script_hash = hashlib.sha256(full_narration.encode("utf-8")).hexdigest()
