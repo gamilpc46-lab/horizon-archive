@@ -208,14 +208,35 @@ def _calibrate_voice(
 
     desired_target = target_match_dur or ((min_dur + max_dur) / 2.0)
 
-    if dur < min_dur or dur > max_dur or (target_match_dur and dur > target_match_dur + 2.5):
+    if dur < min_dur or dur > max_dur:
         ratio = ((dur - desired_target) / max(1.0, desired_target)) * 100.0
-        rate_adj = max(-18, min(22, int(round(ratio))))
+        rate_adj = max(-12, min(8, int(round(ratio))))
         if abs(rate_adj) >= 3:
             rate_str = f"+{rate_adj}%" if rate_adj > 0 else f"{rate_adj}%"
             print(f"  [*] Calibrating speech rate to {rate_str} (measured {dur:.1f}s -> target ~{desired_target:.1f}s)...")
             bounds = voice_engine.synthesize(text, voice_path, rate=rate_str, voice=voice_name)
             dur = bounds[-1]["end"] if bounds else dur
+
+    # Only if audio STILL exceeds max_dur (e.g. >80s Shorts), gently atempo down to 75s without clipping
+    if max_dur <= 90.0 and dur > max_dur and os.path.exists(voice_path):
+        import subprocess
+        from engine.config import FFMPEG_EXE
+        target_cap = min(75.0, max_dur - 5.0)
+        tempo = max(1.01, min(1.5, dur / target_cap))
+        tmp_atempo = f"{voice_path}.atempo.mp3"
+        proc = subprocess.run(
+            [FFMPEG_EXE, "-y", "-i", voice_path, "-af", f"atempo={tempo:.4f}", "-c:a", "libmp3lame", tmp_atempo],
+            capture_output=True, text=True,
+        )
+        if proc.returncode == 0 and os.path.exists(tmp_atempo) and os.path.getsize(tmp_atempo) > 1000:
+            os.replace(tmp_atempo, voice_path)
+            scale = 1.0 / tempo
+            for b in bounds:
+                b["start"] *= scale
+                b["end"] *= scale
+                b["duration"] *= scale
+            dur = bounds[-1]["end"] if bounds else target_cap
+            print(f"  [*] Applied gentle atempo={tempo:.3f} -> {dur:.1f}s (subtitles re-synced cleanly).")
 
     return bounds, dur
 
@@ -389,7 +410,7 @@ class VideoPipeline:
             rendered_clips = []
             for i, scene in enumerate(scenes):
                 dur = scene_durations[i]
-                pad = 8.0 if i == len(scenes) - 1 else 0.0
+                pad = max(12.0, min(28.0, SHORTS_MAX_DUR - en_dur)) if i == len(scenes) - 1 else 0.0
                 media_path, media_type, _ = media_fetcher.fetch_scene_visual(
                     i + 1,
                     scene.get("visual_keywords", "deep space nebula"),
@@ -431,8 +452,8 @@ class VideoPipeline:
                         l_voice,
                         chan_prof.get("voice"),
                         SHORTS_MIN_DUR,
-                        min(SHORTS_MAX_DUR, max(SHORTS_MIN_DUR + 2.0, en_dur + 3.0)),
-                        target_match_dur=max(42.0, min(en_dur, 55.0)),
+                        SHORTS_MAX_DUR,
+                        target_match_dur=max(45.0, min(en_dur + 4.0, 72.0)),
                     )
 
                 l_dur = max(SHORTS_MIN_DUR, min(SHORTS_MAX_DUR, l_dur))
