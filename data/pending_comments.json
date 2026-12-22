@@ -135,6 +135,132 @@
       "comment_text": "Pergunta rápida: o que mais te surpreendeu em Muralha de Hidrogênio na Heliopausa? Siga a página para não perder a continuação!",
       "retry_count": 0,
       "post_id": "122116027875554752"
+    },
+    {
+      "id": "youtube_en_gUBQNSiKE7w",
+      "platform": "youtube",
+      "lang": "en",
+      "video_id": "gUBQNSiKE7w",
+      "publish_at_utc": "2026-12-23T00:30:00Z",
+      "comment_text": "If you could ask scientists one question about Coronal Rain Thermal Collapse, what would it be?\n\nWatch the complete series: https://www.youtube.com/playlist?list=PLZD0J4LFUuDI",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_en_2333071630849986",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "2333071630849986",
+      "publish_at_utc": "2026-12-23T00:30:00Z",
+      "comment_text": "Do you think Coronal Rain Thermal Collapse can be explained with today's physics, or are we missing something huge? Follow for part two!",
+      "retry_count": 0
+    },
+    {
+      "id": "youtube_es_3tkRinoX0wM",
+      "platform": "youtube",
+      "lang": "es",
+      "video_id": "3tkRinoX0wM",
+      "publish_at_utc": "2026-12-23T01:00:00Z",
+      "comment_text": "Si pudieras resolver un solo enigma sobre Colapso térmico de lluvia coronal, ¿cuál elegirías?\n\nTodos los documentales completos: https://www.youtube.com/playlist?list=PLRSC8dwczJfY",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_es_1506221594988748",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "1506221594988748",
+      "publish_at_utc": "2026-12-23T01:00:00Z",
+      "comment_text": "¿Crees que la física actual basta para explicar Colapso térmico de lluvia coronal, o falta algo enorme? ¡Cuéntanos tu teoría!",
+      "retry_count": 0
+    },
+    {
+      "id": "youtube_de_fhr8hOP0CbI",
+      "platform": "youtube",
+      "lang": "de",
+      "video_id": "fhr8hOP0CbI",
+      "publish_at_utc": "2026-12-22T18:30:00Z",
+      "comment_text": "Welches Detail zu Wenn Millionen Grad heißes Plasma plötzlich eiskalt abstürzt hat dich hier am meisten überrascht?\n\nMehr vollständige Dokumentationen: https://www.youtube.com/playlist?list=PLNdGql0R-XeI",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_de_1723205949200197",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "1723205949200197",
+      "publish_at_utc": "2026-12-22T18:30:00Z",
+      "comment_text": "Das Verrückteste an Wenn Millionen Grad heißes Plasma plötzlich eiskalt abstürzt ist noch völlig ungelöst — was ist deine Vermutung?",
+      "retry_count": 0
+    },
+    {
+      "id": "youtube_fr_zzWjqYKeBGo",
+      "platform": "youtube",
+      "lang": "fr",
+      "video_id": "zzWjqYKeBGo",
+      "publish_at_utc": "2026-12-22T19:00:00Z",
+      "comment_text": "Question franche : qu'est-ce qui vous semble le plus inexplicable dans Le plasma solaire gèle instantanément : l'énigme de la pluie stellaire ?\n\nVoir toute la série documentaire : https://www.youtube.com/playlist?list=PLDZhOzwiaUQk",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_fr_1580392973867054",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "1580392973867054",
+      "publish_at_utc": "2026-12-22T19:00:00Z",
+      "comment_text": "Petite question : qu'est-ce qui vous a le plus étonné dans Le plasma solaire gèle instantanément : l'énigme de la pluie stellaire ? Abonnez-vous pour la suite de l'enquête !",
+      "retry_count": 0
+    },
+    {
+      "id": "youtube_pt_QDzLRk1kwEQ",
+      "platform": "youtube",
+      "lang": "pt",
+      "video_id": "QDzLRk1kwEQ",
+      "publish_at_utc": "2026-12-22T22:30:00Z",
+      "comment_text": "Você acha que a ciência já está perto de decifrar Colapso Térmico da Chuva Coronal ou falta algo enorme?\n\nTodos os documentários aqui: https://www.youtube.com/playlist?list=PLAWWIHKb-OXQ",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_pt_1511285057100274",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "1511285057100274",
+      "publish_at_utc": "2026-12-22T22:30:00Z",
+      "comment_text": "O mais impressionante sobre Colapso Térmico da Chuva Coronal ainda está sem resposta — o que você acha que realmente aconteceu?",
+      "retry_count": 0
+    },
+    {
+      "id": "youtube_ja_KPxkVLM_Eek",
+      "platform": "youtube",
+      "lang": "ja",
+      "video_id": "KPxkVLM_Eek",
+      "publish_at_utc": "2026-12-22T10:30:00Z",
+      "comment_text": "率直に聞きたいのですが、コロナ雨と熱的不安定性の中で一番「ありえない」と感じたのはどの点ですか？\n\n完全版ドキュメンタリー一覧: https://www.youtube.com/playlist?list=PLDtFYo9tsBH8",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ja_1706871511141885",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1706871511141885",
+      "publish_at_utc": "2026-12-22T10:30:00Z",
+      "comment_text": "ちょっとした質問ですが、コロナ雨と熱的不安定性で一番驚いたのはどこですか？次回の謎も見逃さないようフォローしてください！",
+      "retry_count": 0
+    },
+    {
+      "id": "youtube_ko_DNQ29fA3hqw",
+      "platform": "youtube",
+      "lang": "ko",
+      "video_id": "DNQ29fA3hqw",
+      "publish_at_utc": "2026-12-22T11:00:00Z",
+      "comment_text": "코로나 비 열적 붕괴의 진짜 원인은 우리가 아직 모르는 새로운 법칙일까요? 여러분의 생각을 들려주세요.\n\n다큐멘터리 전체 목록: https://www.youtube.com/playlist?list=PLXY4nmxWc5jE",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ko_1152493737563210",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "1152493737563210",
+      "publish_at_utc": "2026-12-22T11:00:00Z",
+      "comment_text": "현대 물리학으로 코로나 비 열적 붕괴을 설명할 수 있을까요, 아니면 전혀 새로운 비밀이 숨어 있을까요?",
+      "retry_count": 0
     }
   ]
 }
