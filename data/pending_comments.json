@@ -53,6 +53,76 @@
       "publish_at_utc": "2026-12-22T22:30:00Z",
       "comment_text": "O mais impressionante sobre Colapso Térmico da Chuva Coronal ainda está sem resposta — o que você acha que realmente aconteceu?",
       "retry_count": 0
+    },
+    {
+      "id": "facebook_en_2164101320957353",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "2164101320957353",
+      "publish_at_utc": "2026-12-23T14:00:00Z",
+      "comment_text": "Quick question — what surprised you most about Oort Cloud Cometary Sublimation Paradox? Follow Horizon Archive so you catch tomorrow's mystery!",
+      "retry_count": 0,
+      "post_id": "122112113313568246"
+    },
+    {
+      "id": "facebook_es_30152939104313362",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "30152939104313362",
+      "publish_at_utc": "2026-12-23T14:30:00Z",
+      "comment_text": "¿Crees que la física actual basta para explicar Paradoja de la sublimación cometaria en la Nube de Oort, o falta algo enorme? ¡Cuéntanos tu teoría!",
+      "retry_count": 0,
+      "post_id": "122118140529551592"
+    },
+    {
+      "id": "facebook_de_1199261649208572",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "1199261649208572",
+      "publish_at_utc": "2026-12-23T08:00:00Z",
+      "comment_text": "Kurze Frage: Was hat dich an 500 Millionen Tonnen Eis verschwinden: Das Rätsel am meisten überrascht? Folge der Seite für den nächsten Teil!",
+      "retry_count": 0,
+      "post_id": "122119167477554203"
+    },
+    {
+      "id": "facebook_fr_1495726065389766",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "1495726065389766",
+      "publish_at_utc": "2026-12-23T08:30:00Z",
+      "comment_text": "Le plus fou avec Paradoxe de la sublimation cométaire dans le nuage d'Oort, c'est ce qu'on ignore encore — quelle est votre théorie ?",
+      "retry_count": 0,
+      "post_id": "122117757159560238"
+    },
+    {
+      "id": "facebook_pt_29602874322713214",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "29602874322713214",
+      "publish_at_utc": "2026-12-23T12:00:00Z",
+      "comment_text": "Você acha que a física atual explica Paradoxo da Sublimação Cometária na Nuvem de Oort ou ainda falta algo gigante? Qual é o seu palpite?",
+      "retry_count": 0,
+      "post_id": "122116273743554752"
+    },
+    {
+      "id": "facebook_ja_1153498247426648",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1153498247426648",
+      "publish_at_utc": "2026-12-22T23:30:00Z",
+      "comment_text": "オールトの雲における彗星核の昇華パラドックスは今の物理学で説明できると思いますか？それとも未知の現象でしょうか？",
+      "retry_count": 0,
+      "post_id": "122117007207570875"
+    },
+    {
+      "id": "facebook_ko_1404581008281955",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "1404581008281955",
+      "publish_at_utc": "2026-12-23T00:00:00Z",
+      "comment_text": "짧은 질문 하나! 오르트 구름 혜성 승화 역설에서 가장 놀라웠던 점은 무엇인가요? 다음 편도 놓치지 않게 팔로우해 주세요!",
+      "retry_count": 0,
+      "post_id": "122112908043570305"
     }
   ]
 }
