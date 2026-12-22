@@ -1,16 +1,6 @@
 {
   "comments": [
     {
-      "id": "facebook_en_1900351137945125",
-      "platform": "facebook",
-      "lang": "en",
-      "video_id": "1900351137945125",
-      "publish_at_utc": "2026-12-22T19:00:00Z",
-      "comment_text": "Wait till you see what scientists still can't explain about The Hydrogen Wall at the Heliopause — what's your best guess?",
-      "retry_count": 0,
-      "post_id": "122111826843568246"
-    },
-    {
       "id": "facebook_es_1476159824096939",
       "platform": "facebook",
       "lang": "es",
@@ -54,24 +44,6 @@
       "video_id": "1506221594988748",
       "publish_at_utc": "2026-12-23T01:00:00Z",
       "comment_text": "¿Crees que la física actual basta para explicar Colapso térmico de lluvia coronal, o falta algo enorme? ¡Cuéntanos tu teoría!",
-      "retry_count": 0
-    },
-    {
-      "id": "youtube_fr_zzWjqYKeBGo",
-      "platform": "youtube",
-      "lang": "fr",
-      "video_id": "zzWjqYKeBGo",
-      "publish_at_utc": "2026-12-22T19:00:00Z",
-      "comment_text": "Question franche : qu'est-ce qui vous semble le plus inexplicable dans Le plasma solaire gèle instantanément : l'énigme de la pluie stellaire ?\n\nVoir toute la série documentaire : https://www.youtube.com/playlist?list=PLDZhOzwiaUQk",
-      "retry_count": 0
-    },
-    {
-      "id": "facebook_fr_1580392973867054",
-      "platform": "facebook",
-      "lang": "fr",
-      "video_id": "1580392973867054",
-      "publish_at_utc": "2026-12-22T19:00:00Z",
-      "comment_text": "Petite question : qu'est-ce qui vous a le plus étonné dans Le plasma solaire gèle instantanément : l'énigme de la pluie stellaire ? Abonnez-vous pour la suite de l'enquête !",
       "retry_count": 0
     },
     {
