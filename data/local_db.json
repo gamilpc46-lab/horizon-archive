@@ -1645,6 +1645,62 @@
       "script_hash": "5a54f6f30534d54e247e8be40aaec85fbf00573d0cdfffe7740a834b1b551950",
       "video_type": "short",
       "created_at": "2026-12-21T19:20:42.912350+00:00"
+    },
+    {
+      "topic_slug": "solar-hydrogen-wall-anomaly",
+      "core_subject": "The Hydrogen Wall at the Heliopause",
+      "title": "The 40,000°C Barrier Encasing Earth (Part 3/5)",
+      "script_hash": "5696be7413f2ac2c08b22ce05811f9fddf874f42e2f852e60762102d0d8cccfc",
+      "video_type": "short",
+      "created_at": "2026-12-22T00:12:59.002418+00:00"
+    },
+    {
+      "topic_slug": "solar-hydrogen-wall-anomaly",
+      "core_subject": "The Hydrogen Wall at the Heliopause",
+      "title": "El muro de fuego de 40.000°C que nos rodea (Parte 3/5)",
+      "script_hash": "5696be7413f2ac2c08b22ce05811f9fddf874f42e2f852e60762102d0d8cccfc",
+      "video_type": "short",
+      "created_at": "2026-12-22T00:12:59.042447+00:00"
+    },
+    {
+      "topic_slug": "solar-hydrogen-wall-anomaly",
+      "core_subject": "The Hydrogen Wall at the Heliopause",
+      "title": "Die 40.000°C Feuerwand um unser Sonnensystem – Teil 3/5",
+      "script_hash": "5696be7413f2ac2c08b22ce05811f9fddf874f42e2f852e60762102d0d8cccfc",
+      "video_type": "short",
+      "created_at": "2026-12-22T00:12:59.085158+00:00"
+    },
+    {
+      "topic_slug": "solar-hydrogen-wall-anomaly",
+      "core_subject": "The Hydrogen Wall at the Heliopause",
+      "title": "Ce mur de feu entoure la Terre : Partie 3/5",
+      "script_hash": "5696be7413f2ac2c08b22ce05811f9fddf874f42e2f852e60762102d0d8cccfc",
+      "video_type": "short",
+      "created_at": "2026-12-22T00:12:59.133552+00:00"
+    },
+    {
+      "topic_slug": "solar-hydrogen-wall-anomaly",
+      "core_subject": "The Hydrogen Wall at the Heliopause",
+      "title": "A Barreira de Fogo de 40.000°C que nos protege (Parte 3/5)",
+      "script_hash": "5696be7413f2ac2c08b22ce05811f9fddf874f42e2f852e60762102d0d8cccfc",
+      "video_type": "short",
+      "created_at": "2026-12-22T00:12:59.179832+00:00"
+    },
+    {
+      "topic_slug": "solar-hydrogen-wall-anomaly",
+      "core_subject": "The Hydrogen Wall at the Heliopause",
+      "title": "太陽系を包む「4万度の火の壁」の正体とは？【第3/5話】",
+      "script_hash": "5696be7413f2ac2c08b22ce05811f9fddf874f42e2f852e60762102d0d8cccfc",
+      "video_type": "short",
+      "created_at": "2026-12-22T00:12:59.205520+00:00"
+    },
+    {
+      "topic_slug": "solar-hydrogen-wall-anomaly",
+      "core_subject": "The Hydrogen Wall at the Heliopause",
+      "title": "태양계를 감싼 4만 도의 불벽: 지구의 방어막이 얇아진다 (파트 3/5)",
+      "script_hash": "5696be7413f2ac2c08b22ce05811f9fddf874f42e2f852e60762102d0d8cccfc",
+      "video_type": "short",
+      "created_at": "2026-12-22T00:12:59.247271+00:00"
     }
   ],
   "used_media_ids": [
@@ -19143,6 +19199,67 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "solar-hydrogen-wall-anomaly",
+      "title": "The 40,000°C Barrier Encasing Earth (Part 3/5)",
+      "script_hash": "5696be7413f2ac2c08b22ce05811f9fddf874f42e2f852e60762102d0d8cccfc",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_solar-hydrogen-wall-anomaly.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "slot": "short2",
+        "duration": 46.75,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Our solar system is encased in a massive wall of glowing hydrogen burning at 40,000 degrees Celsius. This invisible thermal shield protects the inner planets from lethal interstellar radiation, but new data suggests the wall is beginning to thin.",
+          "hashtags": [
+            "#HydrogenWall",
+            "#Heliopause",
+            "#SpaceAnomaly",
+            "#Astrophysics",
+            "#Voyager"
+          ],
+          "tags": [
+            "solar system edge",
+            "hydrogen wall mystery",
+            "voyager 1 discoveries",
+            "interstellar boundary",
+            "heliosphere",
+            "cosmic radiation shield",
+            "new horizons data",
+            "space science",
+            "astronomy",
+            "astrophysics",
+            "deep space anomaly",
+            "thermal barrier",
+            "solar wind",
+            "interstellar medium",
+            "plasma physics",
+            "horizon archive",
+            "science documentary",
+            "outer space mysteries"
+          ]
+        },
+        "facebook": {
+          "caption": "Space isn't a cold vacuum; it's a high-stakes thermal trap.\nScientists just confirmed a 40,000-degree wall of fire is surrounding our entire solar system."
+        }
+      },
+      "id": "2292c0ff641d786936f79388f15fd21c",
+      "created_at": "2026-12-22T00:12:59.283032+00:00",
+      "updated_at": "2026-12-22T01:49:07.313469+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -23083,45 +23200,45 @@
   "series_state": {
     "de": {
       "series_number": 3,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-21T21:05:54.106915+00:00"
+      "updated_at": "2026-12-22T01:49:07.118037+00:00"
     },
     "es": {
       "series_number": 3,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-21T21:05:54.050662+00:00"
+      "updated_at": "2026-12-22T01:49:07.073925+00:00"
     },
     "en": {
       "series_number": 3,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-21T21:05:53.993355+00:00"
+      "updated_at": "2026-12-22T01:49:07.029550+00:00"
     },
     "ja": {
       "series_number": 3,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-21T21:05:54.235679+00:00"
+      "updated_at": "2026-12-22T01:49:07.250521+00:00"
     },
     "ko": {
       "series_number": 3,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-21T21:05:54.276175+00:00"
+      "updated_at": "2026-12-22T01:49:07.294728+00:00"
     },
     "pt": {
       "series_number": 3,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-21T21:05:54.195443+00:00"
+      "updated_at": "2026-12-22T01:49:07.206505+00:00"
     },
     "fr": {
       "series_number": 3,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-21T21:05:54.154544+00:00"
+      "updated_at": "2026-12-22T01:49:07.162454+00:00"
     }
   },
   "published_slots": {},

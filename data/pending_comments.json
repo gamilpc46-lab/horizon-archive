@@ -85,6 +85,76 @@
       "comment_text": "Pergunta rápida: o que mais te surpreendeu em Anomalia de destruição estelar do isótopo de Lítio-6? Siga a página para não perder a continuação!",
       "retry_count": 0,
       "post_id": "122115991641554752"
+    },
+    {
+      "id": "facebook_en_1900351137945125",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "1900351137945125",
+      "publish_at_utc": "2026-12-22T19:00:00Z",
+      "comment_text": "Wait till you see what scientists still can't explain about The Hydrogen Wall at the Heliopause — what's your best guess?",
+      "retry_count": 0,
+      "post_id": "122111826843568246"
+    },
+    {
+      "id": "facebook_es_1476159824096939",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "1476159824096939",
+      "publish_at_utc": "2026-12-22T19:30:00Z",
+      "comment_text": "Lo más loco de La Pared de Hidrógeno en la Heliopausa es lo que aún nadie puede explicar — ¿tú qué opinas?",
+      "retry_count": 0,
+      "post_id": "122117932479551592"
+    },
+    {
+      "id": "facebook_de_1829089741499038",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "1829089741499038",
+      "publish_at_utc": "2026-12-22T13:00:00Z",
+      "comment_text": "Reicht unsere heutige Physik für Die 40.000°C Feuerwand um unser Sonnensystem – Teil 3/5 aus oder übersehen wir etwas Großes? Was denkst du?",
+      "retry_count": 0,
+      "post_id": "122118903717554203"
+    },
+    {
+      "id": "facebook_fr_1325179219796681",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "1325179219796681",
+      "publish_at_utc": "2026-12-22T13:30:00Z",
+      "comment_text": "Petite question : qu'est-ce qui vous a le plus étonné dans Le mur d'hydrogène à l'héliopause ? Abonnez-vous pour la suite de l'enquête !",
+      "retry_count": 0,
+      "post_id": "122117442051560238"
+    },
+    {
+      "id": "facebook_pt_3054023324996193",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "3054023324996193",
+      "publish_at_utc": "2026-12-22T17:00:00Z",
+      "comment_text": "Pergunta rápida: o que mais te surpreendeu em Muralha de Hidrogênio na Heliopausa? Siga a página para não perder a continuação!",
+      "retry_count": 0,
+      "post_id": "122116027875554752"
+    },
+    {
+      "id": "facebook_ja_3121773664840856",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "3121773664840856",
+      "publish_at_utc": "2026-12-22T04:30:00Z",
+      "comment_text": "ヘリオポーズの水素の壁にはまだ誰も説明できない謎が残っています。あなたの予想はどれですか？",
+      "retry_count": 0,
+      "post_id": "122116704867570875"
+    },
+    {
+      "id": "facebook_ko_1213047584984222",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "1213047584984222",
+      "publish_at_utc": "2026-12-22T05:00:00Z",
+      "comment_text": "짧은 질문 하나! 태양권 계면의 수소벽에서 가장 놀라웠던 점은 무엇인가요? 다음 편도 놓치지 않게 팔로우해 주세요!",
+      "retry_count": 0,
+      "post_id": "122112592587570305"
     }
   ]
 }
