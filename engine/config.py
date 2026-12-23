@@ -185,6 +185,9 @@ DEEP_DIVE_MAX_DUR = 2400.0  # 40 minutes
 LONG_MIN_DUR = MEDIUM_MIN_DUR
 LONG_MAX_DUR = MEDIUM_MAX_DUR
 
+# Auto-Comment Feature Flags
+ENABLE_YOUTUBE_AUTO_COMMENT = False
+
 # Audio & Voice Settings
 VOICE_DEFAULT = "en-US-ChristopherNeural"
 VOICE_ALT = "en-GB-RyanNeural"

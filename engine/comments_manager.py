@@ -22,6 +22,7 @@ from engine.config import (
     YOUTUBE_CLIENT_SECRET,
     TELEGRAM_BOT_TOKEN,
     TELEGRAM_CHAT_ID,
+    ENABLE_YOUTUBE_AUTO_COMMENT,
     get_youtube_refresh_token,
     get_facebook_credentials,
 )
@@ -479,6 +480,10 @@ def enqueue_pending_comment(
         clean_platform = platform.lower()
         clean_lang = (lang or "en").lower()
 
+        if clean_platform == "youtube" and not ENABLE_YOUTUBE_AUTO_COMMENT:
+            print(f"[INFO] Skipping YT comment queue [{clean_lang.upper()}]: ENABLE_YOUTUBE_AUTO_COMMENT=False.")
+            return False
+
         if clean_platform == "youtube" and not _has_youtube_comment_scope(clean_lang):
             print(f"[INFO] Skipping YT comment queue [{clean_lang.upper()}]: token lacks youtube.force-ssl scope.")
             return False
@@ -720,6 +725,12 @@ def process_pending_comments(now_utc: Optional[datetime] = None) -> Dict[str, in
                 comment_text = str(item.get("comment_text") or "").strip()
                 retry_count = int(item.get("retry_count") or 0)
                 pub_dt = _parse_iso_utc(str(item.get("publish_at_utc") or ""))
+
+                if platform == "youtube" and not ENABLE_YOUTUBE_AUTO_COMMENT:
+                    print(f"[INFO] Skipping disabled YT auto-comment [{lang.upper()} | {video_id}].")
+                    stats["dropped"] += 1
+                    changed = True
+                    continue
 
                 if item_id and item_id in posted_ids:
                     print(f"[✓] Already recorded in DB (zero-duplicate lock): {item_id}")

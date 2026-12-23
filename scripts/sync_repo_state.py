@@ -19,6 +19,7 @@ DATA_DIR = PROJECT_ROOT / "data"
 PENDING_PATH = DATA_DIR / "pending_comments.json"
 PLAYLISTS_PATH = DATA_DIR / "playlists_cache.json"
 LOCAL_DB_PATH = DATA_DIR / "local_db.json"
+RECENT_THUMBS_PATH = DATA_DIR / "recent_thumbnails.json"
 
 
 def _read_json(path: Path, default: Dict[str, Any]) -> Dict[str, Any]:
@@ -185,6 +186,18 @@ def _merge_local_db(remote: Dict[str, Any], local: Dict[str, Any]) -> Dict[str, 
     return merged
 
 
+def _merge_recent_thumbnails(remote: Dict[str, Any], local: Dict[str, Any]) -> Dict[str, Any]:
+    r_items = [x for x in (remote.get("recent") or []) if isinstance(x, dict)]
+    l_items = [x for x in (local.get("recent") or []) if isinstance(x, dict)]
+    seen = {(x.get("lang", ""), x.get("hook_text_norm", ""), x.get("timestamp_utc", "")) for x in r_items}
+    for x in l_items:
+        key = (x.get("lang", ""), x.get("hook_text_norm", ""), x.get("timestamp_utc", ""))
+        if key not in seen:
+            r_items.append(x)
+            seen.add(key)
+    return {"recent": r_items[-100:]}
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Semantic conflict-free sync for Horizon JSON state")
     parser.add_argument("--mode", choices=["append", "consume"], default="append")
@@ -192,7 +205,7 @@ def main() -> int:
     args = parser.parse_args()
 
     # Check if any tracked data file actually changed locally
-    diff_res = _run(["git", "status", "--porcelain", "data/pending_comments.json", "data/playlists_cache.json", "data/local_db.json"], check=False)
+    diff_res = _run(["git", "status", "--porcelain", "data/pending_comments.json", "data/playlists_cache.json", "data/local_db.json", "data/recent_thumbnails.json"], check=False)
     if not diff_res.stdout.strip():
         print("[*] No local state changes to sync.")
         return 0
@@ -202,6 +215,7 @@ def main() -> int:
     local_pending = _read_json(PENDING_PATH, {"comments": []})
     local_playlists = _read_json(PLAYLISTS_PATH, {"playlists": {}})
     local_db = _read_json(LOCAL_DB_PATH, {})
+    local_thumbs = _read_json(RECENT_THUMBS_PATH, {"recent": []})
 
     _run(["git", "config", "user.name", "Horizon Archive Bot"])
     _run(["git", "config", "user.email", "bot@horizonarchive.local"])
@@ -214,16 +228,19 @@ def main() -> int:
         remote_pending = _read_json(PENDING_PATH, {"comments": []})
         remote_playlists = _read_json(PLAYLISTS_PATH, {"playlists": {}})
         remote_db = _read_json(LOCAL_DB_PATH, {})
+        remote_thumbs = _read_json(RECENT_THUMBS_PATH, {"recent": []})
 
         merged_pending = _merge_pending_comments(args.mode, remote_pending, base_pending, local_pending)
         merged_playlists = _merge_playlists(remote_playlists, local_playlists)
         merged_db = _merge_local_db(remote_db, local_db)
+        merged_thumbs = _merge_recent_thumbnails(remote_thumbs, local_thumbs)
         _write_json(LOCAL_DB_PATH, merged_db)
+        _write_json(RECENT_THUMBS_PATH, merged_thumbs)
 
         _write_json(PENDING_PATH, merged_pending)
         _write_json(PLAYLISTS_PATH, merged_playlists)
 
-        _run(["git", "add", "data/pending_comments.json", "data/playlists_cache.json", "data/local_db.json"])
+        _run(["git", "add", "data/pending_comments.json", "data/playlists_cache.json", "data/local_db.json", "data/recent_thumbnails.json"])
         staged = _run(["git", "diff", "--staged", "--quiet"], check=False)
         if staged.returncode == 0:
             print("[*] State already up-to-date on origin/main after semantic merge.")

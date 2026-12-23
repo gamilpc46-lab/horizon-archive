@@ -24,6 +24,7 @@ from engine.config import (
     TIKTOK_CLIENT_SECRET,
     TIKTOK_ACCESS_TOKEN,
     TIKTOK_REFRESH_TOKEN,
+    ENABLE_YOUTUBE_AUTO_COMMENT,
     get_youtube_refresh_token,
     get_facebook_credentials,
     get_channel_profile,
@@ -281,18 +282,21 @@ class SocialPublisher:
                         playlist_id = add_video_to_youtube_master_playlist(lang, video_id, access_token=token)
                     except Exception as pe:
                         print(f"[WARN] Master playlist error [{lang.upper()}]: {pe}")
-                    try:
-                        eff_pub_utc = schedule_time_utc if (should_schedule and schedule_time_utc) else datetime.now(timezone.utc)
-                        c_text = build_first_comment(
-                            "youtube",
-                            lang,
-                            core_subject or final_title,
-                            title=final_title,
-                            playlist_id=playlist_id,
-                        )
-                        enqueue_pending_comment("youtube", lang, str(video_id), eff_pub_utc, c_text)
-                    except Exception as ce:
-                        print(f"[WARN] YouTube comment queue skipped [{lang.upper()}]: {ce}")
+                    if ENABLE_YOUTUBE_AUTO_COMMENT:
+                        try:
+                            eff_pub_utc = schedule_time_utc if (should_schedule and schedule_time_utc) else datetime.now(timezone.utc)
+                            c_text = build_first_comment(
+                                "youtube",
+                                lang,
+                                core_subject or final_title,
+                                title=final_title,
+                                playlist_id=playlist_id,
+                            )
+                            enqueue_pending_comment("youtube", lang, str(video_id), eff_pub_utc, c_text)
+                        except Exception as ce:
+                            print(f"[WARN] YouTube comment queue skipped [{lang.upper()}]: {ce}")
+                    else:
+                        print(f"[INFO] YouTube auto-comment disabled by config (ENABLE_YOUTUBE_AUTO_COMMENT=False) [{lang.upper()}].")
 
                 yt_link = (
                     f"https://www.youtube.com/shorts/{video_id}"
