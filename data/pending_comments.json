@@ -1,16 +1,6 @@
 {
   "comments": [
     {
-      "id": "facebook_en_1538258561525373",
-      "platform": "facebook",
-      "lang": "en",
-      "video_id": "1538258561525373",
-      "publish_at_utc": "2026-12-23T19:00:00Z",
-      "comment_text": "Do you think Neutron Star Superfluid Vortex Unpinning can be explained with today's physics, or are we missing something huge? Follow for part two!",
-      "retry_count": 0,
-      "post_id": "122112168309568246"
-    },
-    {
       "id": "facebook_es_1819685789872952",
       "platform": "facebook",
       "lang": "es",
@@ -36,15 +26,6 @@
       "video_id": "3073283649688605",
       "publish_at_utc": "2026-12-24T01:00:00Z",
       "comment_text": "Pregunta rápida: ¿qué fue lo que más te sorprendió de Pulsación estelar en nubes moleculares aisladas? ¡Sigue la página para el próximo misterio!",
-      "retry_count": 0
-    },
-    {
-      "id": "facebook_fr_1516678970566353",
-      "platform": "facebook",
-      "lang": "fr",
-      "video_id": "1516678970566353",
-      "publish_at_utc": "2026-12-23T19:00:00Z",
-      "comment_text": "Le plus fou avec Pulsations stellaires dans les nuages moléculaires isolés, c'est ce qu'on ignore encore — quelle est votre théorie ?",
       "retry_count": 0
     },
     {
