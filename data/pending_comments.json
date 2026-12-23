@@ -1,24 +1,6 @@
 {
   "comments": [
     {
-      "id": "youtube_es_3tkRinoX0wM",
-      "platform": "youtube",
-      "lang": "es",
-      "video_id": "3tkRinoX0wM",
-      "publish_at_utc": "2026-12-23T01:00:00Z",
-      "comment_text": "Si pudieras resolver un solo enigma sobre Colapso térmico de lluvia coronal, ¿cuál elegirías?\n\nTodos los documentales completos: https://www.youtube.com/playlist?list=PLRSC8dwczJfY",
-      "retry_count": 0
-    },
-    {
-      "id": "facebook_es_1506221594988748",
-      "platform": "facebook",
-      "lang": "es",
-      "video_id": "1506221594988748",
-      "publish_at_utc": "2026-12-23T01:00:00Z",
-      "comment_text": "¿Crees que la física actual basta para explicar Colapso térmico de lluvia coronal, o falta algo enorme? ¡Cuéntanos tu teoría!",
-      "retry_count": 0
-    },
-    {
       "id": "facebook_en_2164101320957353",
       "platform": "facebook",
       "lang": "en",
