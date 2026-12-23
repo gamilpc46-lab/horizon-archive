@@ -265,6 +265,7 @@ def _format_telegram_report(
         if (r.get("youtube", {}).get("link") or r.get("facebook", {}).get("link"))
     )
     lines = []
+    errors = []
     for l_code, l_res in pub_results.items():
         yt = l_res.get("youtube", {})
         fb = l_res.get("facebook", {})
@@ -272,13 +273,18 @@ def _format_telegram_report(
         fb_link = fb.get("link")
         yt_part = f'<a href="{html.escape(yt_link, quote=True)}">YT</a>' if yt_link else "YT ❌"
         fb_part = f'<a href="{html.escape(fb_link, quote=True)}">FB</a>' if fb_link else "FB ❌"
+        if not yt_link and yt.get("status") not in ("skipped", None):
+            errors.append(f"{l_code.upper()} YT: {str(yt.get('error', yt.get('status', 'failed')))[:80]}")
+        if not fb_link and fb.get("status") not in ("skipped", None):
+            errors.append(f"{l_code.upper()} FB: {str(fb.get('error', fb.get('status', 'failed')))[:80]}")
         sched_dt = (schedule_map or {}).get(l_code.lower())
         bd_time = format_publish_time_label(l_code, sched_dt)
         lines.append(f"🌐 {l_code.upper()} — {bd_time} | {yt_part} • {fb_part}")
 
     hdr = f"<b>Horizon Archive — {html.escape(batch_label)} ({html.escape(duration_label)}) • {ok_count}/{total} OK</b>"
     topic_ln = f"📌 {html.escape(core_subject)}"
-    return f"{hdr}\n{topic_ln}\n\n" + "\n".join(lines)
+    err_block = ("\n\n⚠️ <b>Errors:</b>\n" + "\n".join(html.escape(e) for e in errors[:6])) if errors else ""
+    return f"{hdr}\n{topic_ln}\n\n" + "\n".join(lines) + err_block
 
 
 def _cleanup_workspace_artifacts():

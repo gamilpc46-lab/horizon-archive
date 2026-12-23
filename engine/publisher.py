@@ -222,7 +222,7 @@ class SocialPublisher:
                 "title": final_title[:100],
                 "description": clean_desc[:5000],
                 "tags": clean_seo_tags[:20],
-                "categoryId": "27",
+                "categoryId": "28",
                 "defaultLanguage": yt_lang,
                 "defaultAudioLanguage": yt_lang,
             },
