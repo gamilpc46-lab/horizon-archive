@@ -1869,6 +1869,62 @@
       "script_hash": "5ff9764e03609c15e8a876618ab1e1180ac922458df4d637234a6ab6530b0209",
       "video_type": "short",
       "created_at": "2026-12-23T00:21:00.453680+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-nebula-vibration",
+      "core_subject": "Stellar Pulsation in Isolated Molecular Clouds",
+      "title": "A 100-Light-Year Cloud Is Beating Like A Human Heart",
+      "script_hash": "b51c18910d67f47894c41f929aff7ea45804f89328691b98136ef55cde2f17d4",
+      "video_type": "long",
+      "created_at": "2026-12-23T04:26:19.985296+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-nebula-vibration",
+      "core_subject": "Stellar Pulsation in Isolated Molecular Clouds",
+      "title": "Una nube de 100 años luz late como un corazón",
+      "script_hash": "b51c18910d67f47894c41f929aff7ea45804f89328691b98136ef55cde2f17d4",
+      "video_type": "long",
+      "created_at": "2026-12-23T04:26:20.039516+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-nebula-vibration",
+      "core_subject": "Stellar Pulsation in Isolated Molecular Clouds",
+      "title": "Rätselhafte Pulsation: Diese 100 Lichtjahre große Wolke lebt",
+      "script_hash": "b51c18910d67f47894c41f929aff7ea45804f89328691b98136ef55cde2f17d4",
+      "video_type": "long",
+      "created_at": "2026-12-23T04:26:20.075005+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-nebula-vibration",
+      "core_subject": "Stellar Pulsation in Isolated Molecular Clouds",
+      "title": "Ce nuage de 100 années-lumière bat comme un cœur humain",
+      "script_hash": "b51c18910d67f47894c41f929aff7ea45804f89328691b98136ef55cde2f17d4",
+      "video_type": "long",
+      "created_at": "2026-12-23T04:26:20.139780+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-nebula-vibration",
+      "core_subject": "Stellar Pulsation in Isolated Molecular Clouds",
+      "title": "A Nuvem de 100 Anos-Luz que Pulsa Como um Coração Humano",
+      "script_hash": "b51c18910d67f47894c41f929aff7ea45804f89328691b98136ef55cde2f17d4",
+      "video_type": "long",
+      "created_at": "2026-12-23T04:26:20.175596+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-nebula-vibration",
+      "core_subject": "Stellar Pulsation in Isolated Molecular Clouds",
+      "title": "100光年の巨大ガス雲が「心臓のように鼓動している」未知の現象",
+      "script_hash": "b51c18910d67f47894c41f929aff7ea45804f89328691b98136ef55cde2f17d4",
+      "video_type": "long",
+      "created_at": "2026-12-23T04:26:20.205071+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-nebula-vibration",
+      "core_subject": "Stellar Pulsation in Isolated Molecular Clouds",
+      "title": "100광년 크기의 거대한 성간 가스가 심장처럼 뛰고 있다",
+      "script_hash": "b51c18910d67f47894c41f929aff7ea45804f89328691b98136ef55cde2f17d4",
+      "video_type": "long",
+      "created_at": "2026-12-23T04:26:20.247376+00:00"
     }
   ],
   "used_media_ids": [
@@ -19617,6 +19673,70 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-rogue-nebula-vibration",
+      "title": "A 100-Light-Year Cloud Is Beating Like A Human Heart",
+      "script_hash": "b51c18910d67f47894c41f929aff7ea45804f89328691b98136ef55cde2f17d4",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_the-rogue-nebula-vibration.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_the-rogue-nebula-vibration_en.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "medium",
+        "region": "all",
+        "duration": 532.282208,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Deep within the silence of the interstellar medium, a molecular cloud spanning over 100 light-years is exhibiting a rhythmic, synchronized oscillation that defies current gravitational models. This isn't the chaotic collapse of star formation; it is a coherent, low-frequency pulse that suggests an unknown structural resonance at play in the vacuum.\n\nAs we analyze the data from deep-space arrays, the evidence points toward a phenomenon that shouldn't exist in cold, static gas clouds. We are looking at a rhythmic expansion and contraction cycle that repeats with mathematical precision, forcing us to rethink the mechanical stability of the largest structures in our galaxy.\n\nJoin the archive as we peel back the layers of this cosmic heartbeat. This investigation maps the impossible physics governing the largest structures in existence, revealing why the void is far more active than we ever dared to imagine.\n\nKey discoveries:\n1. Synchronized pulsation across 100 light-years of cold gas.\n2. Inconsistency between observed mass and gravitational contraction rates.\n3. Discovery of standing wave patterns in non-conductive interstellar dust.\n4. The absence of internal heat sources capable of driving the rhythm.\n5. Evidence of periodic density shifts that contradict standard fluid dynamics.",
+          "hashtags": [
+            "#CosmicPulse",
+            "#InterstellarMystery",
+            "#Astrophysics",
+            "#DeepSpace",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "science documentary",
+            "horizon archive",
+            "nebula",
+            "molecular cloud",
+            "interstellar medium",
+            "cosmic mystery",
+            "physics anomaly",
+            "deep space",
+            "astronomy",
+            "galactic structure",
+            "stellar evolution",
+            "space exploration",
+            "dark matter",
+            "gravitational waves",
+            "scientific discovery",
+            "space research",
+            "vacuum dynamics"
+          ]
+        },
+        "facebook": {
+          "caption": "Deep in the dark reaches of space, a massive cloud is pulsing like a living organism. It defies the laws of gravity, expanding and contracting with a rhythm that has no business existing in the freezing void. What force could possibly synchronize 100 light-years of gas into a single, heartbeat-like motion? The mystery of the stellar pulse continues. #CosmicPulse #InterstellarMystery #Astrophysics"
+        }
+      },
+      "id": "5da5b65b92dc36940e371fa1ecad80a1",
+      "created_at": "2026-12-23T04:26:20.285296+00:00",
+      "updated_at": "2026-12-23T06:05:40.966611+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
