@@ -26,6 +26,76 @@
       "publish_at_utc": "2026-12-23T22:30:00Z",
       "comment_text": "Você acha que a física atual explica Pulsação Estelar em Nuvens Moleculares Isoladas ou ainda falta algo gigante? Qual é o seu palpite?",
       "retry_count": 0
+    },
+    {
+      "id": "facebook_en_1666473604481815",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "1666473604481815",
+      "publish_at_utc": "2026-12-24T14:00:00Z",
+      "comment_text": "Quick question — what surprised you most about Large Low-Shear-Velocity Provinces (LLVPs)? Follow Horizon Archive so you catch tomorrow's mystery!",
+      "retry_count": 0,
+      "post_id": "122112428301568246"
+    },
+    {
+      "id": "facebook_es_29927526323525997",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "29927526323525997",
+      "publish_at_utc": "2026-12-24T14:30:00Z",
+      "comment_text": "Pregunta rápida: ¿qué fue lo que más te sorprendió de Dos masas alienígenas ocultas bajo la Tierra? ¡Sigue la página para el próximo misterio!",
+      "retry_count": 0,
+      "post_id": "122118502407551592"
+    },
+    {
+      "id": "facebook_de_1177933471598479",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "1177933471598479",
+      "publish_at_utc": "2026-12-24T08:00:00Z",
+      "comment_text": "Das Verrückteste an Gigantische Fremdkörper im Erdkern entdeckt ist noch völlig ungelöst — was ist deine Vermutung?",
+      "retry_count": 0,
+      "post_id": "122119470159554203"
+    },
+    {
+      "id": "facebook_fr_1638709174237439",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "1638709174237439",
+      "publish_at_utc": "2026-12-24T08:30:00Z",
+      "comment_text": "Petite question : qu'est-ce qui vous a le plus étonné dans Grandes provinces à faible vitesse de cisaillement (LLVP) ? Abonnez-vous pour la suite de l'enquête !",
+      "retry_count": 0,
+      "post_id": "122118084723560238"
+    },
+    {
+      "id": "facebook_pt_2247613219505086",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "2247613219505086",
+      "publish_at_utc": "2026-12-24T12:00:00Z",
+      "comment_text": "Você acha que a física atual explica Grandes Províncias de Baixa Velocidade de Cisalhamento (LLVPs) ou ainda falta algo gigante? Qual é o seu palpite?",
+      "retry_count": 0,
+      "post_id": "122116552083554752"
+    },
+    {
+      "id": "facebook_ja_1139685522221239",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1139685522221239",
+      "publish_at_utc": "2026-12-23T23:30:00Z",
+      "comment_text": "ちょっとした質問ですが、大規模低せん断速度領域（LLVPs）で一番驚いたのはどこですか？次回の謎も見逃さないようフォローしてください！",
+      "retry_count": 0,
+      "post_id": "122117375841570875"
+    },
+    {
+      "id": "facebook_ko_1032250036622106",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "1032250036622106",
+      "publish_at_utc": "2026-12-24T00:00:00Z",
+      "comment_text": "거대 저전단 속도 지역 (LLVP)에는 아직도 풀리지 않은 부분이 남아 있습니다. 여러분의 생각은 어떤가요?",
+      "retry_count": 0,
+      "post_id": "122113222479570305"
     }
   ]
 }

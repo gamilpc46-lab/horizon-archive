@@ -1925,6 +1925,62 @@
       "script_hash": "b51c18910d67f47894c41f929aff7ea45804f89328691b98136ef55cde2f17d4",
       "video_type": "long",
       "created_at": "2026-12-23T04:26:20.247376+00:00"
+    },
+    {
+      "topic_slug": "alien-blobs-inside-earth",
+      "core_subject": "Large Low-Shear-Velocity Provinces (LLVPs)",
+      "title": "Two 1,000-Mile Blobs Hidden Inside Earth (Part 1/5)",
+      "script_hash": "9f2e91cd388166d24979e3fd7ee7f0519e76ceb6ad1d9d369bf501c8c70bff56",
+      "video_type": "short",
+      "created_at": "2026-12-23T19:22:41.560092+00:00"
+    },
+    {
+      "topic_slug": "alien-blobs-inside-earth",
+      "core_subject": "Large Low-Shear-Velocity Provinces (LLVPs)",
+      "title": "Dos masas alienígenas ocultas bajo la Tierra (Parte 1/5)",
+      "script_hash": "9f2e91cd388166d24979e3fd7ee7f0519e76ceb6ad1d9d369bf501c8c70bff56",
+      "video_type": "short",
+      "created_at": "2026-12-23T19:22:41.596549+00:00"
+    },
+    {
+      "topic_slug": "alien-blobs-inside-earth",
+      "core_subject": "Large Low-Shear-Velocity Provinces (LLVPs)",
+      "title": "Gigantische Fremdkörper im Erdkern entdeckt (Teil 1/5)",
+      "script_hash": "9f2e91cd388166d24979e3fd7ee7f0519e76ceb6ad1d9d369bf501c8c70bff56",
+      "video_type": "short",
+      "created_at": "2026-12-23T19:22:41.633186+00:00"
+    },
+    {
+      "topic_slug": "alien-blobs-inside-earth",
+      "core_subject": "Large Low-Shear-Velocity Provinces (LLVPs)",
+      "title": "Deux blobs géants cachés sous nos pieds (Partie 1/5)",
+      "script_hash": "9f2e91cd388166d24979e3fd7ee7f0519e76ceb6ad1d9d369bf501c8c70bff56",
+      "video_type": "short",
+      "created_at": "2026-12-23T19:22:41.671411+00:00"
+    },
+    {
+      "topic_slug": "alien-blobs-inside-earth",
+      "core_subject": "Large Low-Shear-Velocity Provinces (LLVPs)",
+      "title": "Dois 'blobs' gigantes ocultos sob a Terra (Parte 1/5)",
+      "script_hash": "9f2e91cd388166d24979e3fd7ee7f0519e76ceb6ad1d9d369bf501c8c70bff56",
+      "video_type": "short",
+      "created_at": "2026-12-23T19:22:41.710764+00:00"
+    },
+    {
+      "topic_slug": "alien-blobs-inside-earth",
+      "core_subject": "Large Low-Shear-Velocity Provinces (LLVPs)",
+      "title": "地球内部に眠る「謎の巨大塊」の正体とは？（第1/5話）",
+      "script_hash": "9f2e91cd388166d24979e3fd7ee7f0519e76ceb6ad1d9d369bf501c8c70bff56",
+      "video_type": "short",
+      "created_at": "2026-12-23T19:22:41.745817+00:00"
+    },
+    {
+      "topic_slug": "alien-blobs-inside-earth",
+      "core_subject": "Large Low-Shear-Velocity Provinces (LLVPs)",
+      "title": "지구 속 거대 외계 물질의 정체 (파트 1/5)",
+      "script_hash": "9f2e91cd388166d24979e3fd7ee7f0519e76ceb6ad1d9d369bf501c8c70bff56",
+      "video_type": "short",
+      "created_at": "2026-12-23T19:22:41.782208+00:00"
     }
   ],
   "used_media_ids": [
@@ -19737,6 +19793,64 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "alien-blobs-inside-earth",
+      "title": "Two 1,000-Mile Blobs Hidden Inside Earth (Part 1/5)",
+      "script_hash": "9f2e91cd388166d24979e3fd7ee7f0519e76ceb6ad1d9d369bf501c8c70bff56",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_alien-blobs-inside-earth.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "slot": "short1",
+        "duration": 51.98,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Buried 1,800 miles beneath Africa and the Pacific Ocean lie two massive structures that shouldn't exist. These 'blobs' are denser than the surrounding mantle and may be the remains of a lost planet named Theia.\n\n- LLVPs are approximately 1,000 miles tall and twice the size of the Moon.\n- Seismic waves slow by 30% when passing through these mysterious regions.\n- New evidence suggests these structures are remnants of the protoplanet collision that formed our Moon.",
+          "hashtags": [
+            "#EarthCore",
+            "#GeologyMystery",
+            "#TheiaPlanet",
+            "#DeepEarth",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "Large Low-Shear-Velocity Provinces",
+            "LLVP",
+            "Earth's mantle",
+            "Theia collision",
+            "geology",
+            "seismic tomography",
+            "planetary science",
+            "Earth's core",
+            "Moon formation",
+            "geophysics",
+            "deep earth mysteries",
+            "tectonic plates",
+            "scientific anomaly",
+            "Earth interior",
+            "mantle plumes"
+          ]
+        },
+        "facebook": {
+          "caption": "There are two continent-sized 'blobs' buried inside Earth that defy every law of geology.\nAre we living on top of the remains of an alien world?"
+        }
+      },
+      "id": "65e720204280ae7df4b7990e5573b405",
+      "created_at": "2026-12-23T19:22:41.812192+00:00",
+      "updated_at": "2026-12-23T20:54:39.258405+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -23677,45 +23791,45 @@
   "series_state": {
     "de": {
       "series_number": 4,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-23T01:48:27.347531+00:00"
+      "updated_at": "2026-12-23T20:54:39.025839+00:00"
     },
     "es": {
       "series_number": 4,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-23T01:48:27.301209+00:00"
+      "updated_at": "2026-12-23T20:54:38.973284+00:00"
     },
     "en": {
       "series_number": 4,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-23T01:48:27.255119+00:00"
+      "updated_at": "2026-12-23T20:54:38.921588+00:00"
     },
     "ja": {
       "series_number": 4,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-23T01:48:27.486429+00:00"
+      "updated_at": "2026-12-23T20:54:39.183451+00:00"
     },
     "ko": {
       "series_number": 4,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-23T01:48:27.533235+00:00"
+      "updated_at": "2026-12-23T20:54:39.235966+00:00"
     },
     "pt": {
       "series_number": 4,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-23T01:48:27.440043+00:00"
+      "updated_at": "2026-12-23T20:54:39.131890+00:00"
     },
     "fr": {
       "series_number": 4,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-23T01:48:27.393760+00:00"
+      "updated_at": "2026-12-23T20:54:39.079170+00:00"
     }
   },
   "published_slots": {},
