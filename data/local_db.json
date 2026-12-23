@@ -1813,6 +1813,62 @@
       "script_hash": "5036719fbd3fe613731dd80842ebc7ffc79e9336c71e213b3b93cf1e6e63726c",
       "video_type": "short",
       "created_at": "2026-12-22T19:17:34.931739+00:00"
+    },
+    {
+      "topic_slug": "neutron-star-glitch-recovery",
+      "core_subject": "Neutron Star Superfluid Vortex Unpinning",
+      "title": "Dead Stars That Suddenly Speed Up (Case #05)",
+      "script_hash": "5ff9764e03609c15e8a876618ab1e1180ac922458df4d637234a6ab6530b0209",
+      "video_type": "short",
+      "created_at": "2026-12-23T00:21:00.196540+00:00"
+    },
+    {
+      "topic_slug": "neutron-star-glitch-recovery",
+      "core_subject": "Neutron Star Superfluid Vortex Unpinning",
+      "title": "Estrellas muertas que aceleran de repente (Parte 5/5)",
+      "script_hash": "5ff9764e03609c15e8a876618ab1e1180ac922458df4d637234a6ab6530b0209",
+      "video_type": "short",
+      "created_at": "2026-12-23T00:21:00.260132+00:00"
+    },
+    {
+      "topic_slug": "neutron-star-glitch-recovery",
+      "core_subject": "Neutron Star Superfluid Vortex Unpinning",
+      "title": "Tote Sterne drehen durch: Das Neutronenstern-Rätsel (Teil 5/5)",
+      "script_hash": "5ff9764e03609c15e8a876618ab1e1180ac922458df4d637234a6ab6530b0209",
+      "video_type": "short",
+      "created_at": "2026-12-23T00:21:00.296851+00:00"
+    },
+    {
+      "topic_slug": "neutron-star-glitch-recovery",
+      "core_subject": "Neutron Star Superfluid Vortex Unpinning",
+      "title": "L'accélération fatale de l'étoile morte Partie 5/5",
+      "script_hash": "5ff9764e03609c15e8a876618ab1e1180ac922458df4d637234a6ab6530b0209",
+      "video_type": "short",
+      "created_at": "2026-12-23T00:21:00.332697+00:00"
+    },
+    {
+      "topic_slug": "neutron-star-glitch-recovery",
+      "core_subject": "Neutron Star Superfluid Vortex Unpinning",
+      "title": "Estrelas mortas que aceleram do nada (Parte 5/5)",
+      "script_hash": "5ff9764e03609c15e8a876618ab1e1180ac922458df4d637234a6ab6530b0209",
+      "video_type": "short",
+      "created_at": "2026-12-23T00:21:00.379015+00:00"
+    },
+    {
+      "topic_slug": "neutron-star-glitch-recovery",
+      "core_subject": "Neutron Star Superfluid Vortex Unpinning",
+      "title": "死んだはずの星が突然猛加速？物理法則を壊す中性子星の謎【第5/5話】",
+      "script_hash": "5ff9764e03609c15e8a876618ab1e1180ac922458df4d637234a6ab6530b0209",
+      "video_type": "short",
+      "created_at": "2026-12-23T00:21:00.417654+00:00"
+    },
+    {
+      "topic_slug": "neutron-star-glitch-recovery",
+      "core_subject": "Neutron Star Superfluid Vortex Unpinning",
+      "title": "죽은 별이 갑자기 미친 듯이 질주하기 시작했다 파트 5/5",
+      "script_hash": "5ff9764e03609c15e8a876618ab1e1180ac922458df4d637234a6ab6530b0209",
+      "video_type": "short",
+      "created_at": "2026-12-23T00:21:00.453680+00:00"
     }
   ],
   "used_media_ids": [
@@ -19498,6 +19554,69 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "neutron-star-glitch-recovery",
+      "title": "Dead Stars That Suddenly Speed Up (Case #05)",
+      "script_hash": "5ff9764e03609c15e8a876618ab1e1180ac922458df4d637234a6ab6530b0209",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_neutron-star-glitch-recovery.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "slot": "short2",
+        "duration": 54.34,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Neutron stars possess a hidden, internal superfluid that defies conventional rotational physics. When the crust fractures, the core's momentum forces an impossible acceleration spike.\n- Internal cores rotate faster than the visible crust.\n- Superfluid vortices lock onto crystal lattice sites.\n- Sudden unpinning releases years of energy in seconds.",
+          "hashtags": [
+            "#NeutronStar",
+            "#Superfluidity",
+            "#CosmicPhysics",
+            "#PulsarMystery",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "neutron star",
+            "pulsar",
+            "superfluid",
+            "astrophysics",
+            "space mystery",
+            "stellar core",
+            "quantum fluid",
+            "rotational dynamics",
+            "starquake",
+            "physics paradox",
+            "horizon archive",
+            "deep space",
+            "cosmic phenomenon",
+            "dead star",
+            "angular momentum",
+            "quantum vortex",
+            "stellar crust",
+            "astronomy",
+            "scientific discovery",
+            "extreme physics"
+          ]
+        },
+        "facebook": {
+          "caption": "A dead star just suddenly accelerated, breaking every rule of orbital mechanics.\nCan a liquid core actually force a solid crust to speed up?"
+        }
+      },
+      "id": "e741b01e123ce63a725675a8b8718afd",
+      "created_at": "2026-12-23T00:21:00.490975+00:00",
+      "updated_at": "2026-12-23T01:48:27.552717+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -23437,46 +23556,46 @@
   },
   "series_state": {
     "de": {
-      "series_number": 3,
-      "next_part": 5,
+      "series_number": 4,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-22T21:18:09.830792+00:00"
+      "updated_at": "2026-12-23T01:48:27.347531+00:00"
     },
     "es": {
-      "series_number": 3,
-      "next_part": 5,
+      "series_number": 4,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-22T21:18:09.795068+00:00"
+      "updated_at": "2026-12-23T01:48:27.301209+00:00"
     },
     "en": {
-      "series_number": 3,
-      "next_part": 5,
+      "series_number": 4,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-22T21:18:09.753807+00:00"
+      "updated_at": "2026-12-23T01:48:27.255119+00:00"
     },
     "ja": {
-      "series_number": 3,
-      "next_part": 5,
+      "series_number": 4,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-22T21:18:09.942780+00:00"
+      "updated_at": "2026-12-23T01:48:27.486429+00:00"
     },
     "ko": {
-      "series_number": 3,
-      "next_part": 5,
+      "series_number": 4,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-22T21:18:09.978097+00:00"
+      "updated_at": "2026-12-23T01:48:27.533235+00:00"
     },
     "pt": {
-      "series_number": 3,
-      "next_part": 5,
+      "series_number": 4,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-22T21:18:09.902989+00:00"
+      "updated_at": "2026-12-23T01:48:27.440043+00:00"
     },
     "fr": {
-      "series_number": 3,
-      "next_part": 5,
+      "series_number": 4,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-22T21:18:09.867517+00:00"
+      "updated_at": "2026-12-23T01:48:27.393760+00:00"
     }
   },
   "published_slots": {},

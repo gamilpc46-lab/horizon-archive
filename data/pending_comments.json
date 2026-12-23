@@ -49,6 +49,76 @@
       "comment_text": "Você acha que a física atual explica Paradoxo da Sublimação Cometária na Nuvem de Oort ou ainda falta algo gigante? Qual é o seu palpite?",
       "retry_count": 0,
       "post_id": "122116273743554752"
+    },
+    {
+      "id": "facebook_en_1538258561525373",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "1538258561525373",
+      "publish_at_utc": "2026-12-23T19:00:00Z",
+      "comment_text": "Do you think Neutron Star Superfluid Vortex Unpinning can be explained with today's physics, or are we missing something huge? Follow for part two!",
+      "retry_count": 0,
+      "post_id": "122112168309568246"
+    },
+    {
+      "id": "facebook_es_1819685789872952",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "1819685789872952",
+      "publish_at_utc": "2026-12-23T19:30:00Z",
+      "comment_text": "¿Crees que la física actual basta para explicar Desanclaje de vórtices superfluidos en estrellas de neutrones, o falta algo enorme? ¡Cuéntanos tu teoría!",
+      "retry_count": 0,
+      "post_id": "122118178137551592"
+    },
+    {
+      "id": "facebook_de_1146462158219696",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "1146462158219696",
+      "publish_at_utc": "2026-12-23T13:00:00Z",
+      "comment_text": "Kurze Frage: Was hat dich an Tote Sterne drehen durch: Das Neutronenstern-Rätsel am meisten überrascht? Folge der Seite für den nächsten Teil!",
+      "retry_count": 0,
+      "post_id": "122119211505554203"
+    },
+    {
+      "id": "facebook_fr_2246516369299393",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "2246516369299393",
+      "publish_at_utc": "2026-12-23T13:30:00Z",
+      "comment_text": "Petite question : qu'est-ce qui vous a le plus étonné dans Déblocage des vortex superfluides dans les étoiles à neutrons ? Abonnez-vous pour la suite de l'enquête !",
+      "retry_count": 0,
+      "post_id": "122117819295560238"
+    },
+    {
+      "id": "facebook_pt_1846151226644327",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "1846151226644327",
+      "publish_at_utc": "2026-12-23T17:00:00Z",
+      "comment_text": "O mais impressionante sobre Despinçamento de vórtices em superfluido de estrelas de nêutrons ainda está sem resposta — o que você acha que realmente aconteceu?",
+      "retry_count": 0,
+      "post_id": "122116312341554752"
+    },
+    {
+      "id": "facebook_ja_1932968234814850",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1932968234814850",
+      "publish_at_utc": "2026-12-23T04:30:00Z",
+      "comment_text": "中性子星の超流動渦糸ピン止め解除（グリッチ現象）は今の物理学で説明できると思いますか？それとも未知の現象でしょうか？",
+      "retry_count": 0,
+      "post_id": "122117054733570875"
+    },
+    {
+      "id": "facebook_ko_1245548904465238",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "1245548904465238",
+      "publish_at_utc": "2026-12-23T05:00:00Z",
+      "comment_text": "중성자별 초유체 소용돌이 고정 해제에는 아직도 풀리지 않은 부분이 남아 있습니다. 여러분의 생각은 어떤가요?",
+      "retry_count": 0,
+      "post_id": "122112959613570305"
     }
   ]
 }
