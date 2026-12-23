@@ -21,16 +21,6 @@
       "post_id": "122118140529551592"
     },
     {
-      "id": "facebook_de_1199261649208572",
-      "platform": "facebook",
-      "lang": "de",
-      "video_id": "1199261649208572",
-      "publish_at_utc": "2026-12-23T08:00:00Z",
-      "comment_text": "Kurze Frage: Was hat dich an 500 Millionen Tonnen Eis verschwinden: Das Rätsel am meisten überrascht? Folge der Seite für den nächsten Teil!",
-      "retry_count": 0,
-      "post_id": "122119167477554203"
-    },
-    {
       "id": "facebook_fr_1495726065389766",
       "platform": "facebook",
       "lang": "fr",
@@ -101,30 +91,12 @@
       "post_id": "122116312341554752"
     },
     {
-      "id": "youtube_en_DIDL0qMGMWc",
-      "platform": "youtube",
-      "lang": "en",
-      "video_id": "DIDL0qMGMWc",
-      "publish_at_utc": "2026-12-24T00:30:00Z",
-      "comment_text": "If you could ask scientists one question about Stellar Pulsation in Isolated Molecular Clouds, what would it be?\n\nWatch the complete series: https://www.youtube.com/playlist?list=PLZD0J4LFUuDI",
-      "retry_count": 0
-    },
-    {
       "id": "facebook_en_1172392698509391",
       "platform": "facebook",
       "lang": "en",
       "video_id": "1172392698509391",
       "publish_at_utc": "2026-12-24T00:30:00Z",
       "comment_text": "Do you think Stellar Pulsation in Isolated Molecular Clouds can be explained with today's physics, or are we missing something huge? Follow for part two!",
-      "retry_count": 0
-    },
-    {
-      "id": "youtube_es_yaHmkUNaJjM",
-      "platform": "youtube",
-      "lang": "es",
-      "video_id": "yaHmkUNaJjM",
-      "publish_at_utc": "2026-12-24T01:00:00Z",
-      "comment_text": "Pregunta seria: ¿qué parte de Pulsación estelar en nubes moleculares aisladas te parece más difícil de creer?\n\nMira la serie completa aquí: https://www.youtube.com/playlist?list=PLRSC8dwczJfY",
       "retry_count": 0
     },
     {
@@ -137,30 +109,12 @@
       "retry_count": 0
     },
     {
-      "id": "youtube_de_F-hoY5nyvuc",
-      "platform": "youtube",
-      "lang": "de",
-      "video_id": "F-hoY5nyvuc",
-      "publish_at_utc": "2026-12-23T18:30:00Z",
-      "comment_text": "Was glaubst du – steckt hinter Rätselhafte Pulsation: Diese 100 Lichtjahre große Wolke lebt bekannte Physik oder etwas völlig Neues?\n\nKomplette Reihe ansehen: https://www.youtube.com/playlist?list=PLNdGql0R-XeI",
-      "retry_count": 0
-    },
-    {
       "id": "facebook_de_2456803838186610",
       "platform": "facebook",
       "lang": "de",
       "video_id": "2456803838186610",
       "publish_at_utc": "2026-12-23T18:30:00Z",
       "comment_text": "Reicht unsere heutige Physik für Rätselhafte Pulsation: Diese 100 Lichtjahre große Wolke lebt aus oder übersehen wir etwas Großes? Was denkst du?",
-      "retry_count": 0
-    },
-    {
-      "id": "youtube_fr_oPFViNoC6AQ",
-      "platform": "youtube",
-      "lang": "fr",
-      "video_id": "oPFViNoC6AQ",
-      "publish_at_utc": "2026-12-23T19:00:00Z",
-      "comment_text": "Si vous deviez parier sur l'origine de Pulsations stellaires dans les nuages moléculaires isolés, quelle serait votre hypothèse ?\n\nTous nos documentaires longs : https://www.youtube.com/playlist?list=PLDZhOzwiaUQk",
       "retry_count": 0
     },
     {
@@ -173,15 +127,6 @@
       "retry_count": 0
     },
     {
-      "id": "youtube_pt_Y49kpBurERE",
-      "platform": "youtube",
-      "lang": "pt",
-      "video_id": "Y49kpBurERE",
-      "publish_at_utc": "2026-12-23T22:30:00Z",
-      "comment_text": "Na sua opinião, qual é o detalhe mais estranho sobre Pulsação Estelar em Nuvens Moleculares Isoladas?\n\nAssista ao arquivo completo: https://www.youtube.com/playlist?list=PLAWWIHKb-OXQ",
-      "retry_count": 0
-    },
-    {
       "id": "facebook_pt_1805738067934653",
       "platform": "facebook",
       "lang": "pt",
@@ -191,30 +136,12 @@
       "retry_count": 0
     },
     {
-      "id": "youtube_ja_xGdgxHJolxk",
-      "platform": "youtube",
-      "lang": "ja",
-      "video_id": "xGdgxHJolxk",
-      "publish_at_utc": "2026-12-23T10:30:00Z",
-      "comment_text": "もし孤立分子雲における恒星脈動の正体が一つだけ判明するとしたら、何を知りたいですか？\n\n他の完全版作品はこちら: https://www.youtube.com/playlist?list=PLDtFYo9tsBH8",
-      "retry_count": 0
-    },
-    {
       "id": "facebook_ja_1706729407752445",
       "platform": "facebook",
       "lang": "ja",
       "video_id": "1706729407752445",
       "publish_at_utc": "2026-12-23T10:30:00Z",
       "comment_text": "孤立分子雲における恒星脈動にはまだ誰も説明できない謎が残っています。あなたの予想はどれですか？",
-      "retry_count": 0
-    },
-    {
-      "id": "youtube_ko_ZW4soLI10ZY",
-      "platform": "youtube",
-      "lang": "ko",
-      "video_id": "ZW4soLI10ZY",
-      "publish_at_utc": "2026-12-23T11:00:00Z",
-      "comment_text": "과학이 고립된 성분자운의 항성 맥동 현상의 수수께끼를 완전히 푸는 날이 올까요?\n\n전체 시리즈 바로가기: https://www.youtube.com/playlist?list=PLXY4nmxWc5jE",
       "retry_count": 0
     },
     {
