@@ -2037,6 +2037,62 @@
       "script_hash": "c8f79a81bdcc043d373fb6b0d033743f14927a8bef9905bc9b344924d3a03385",
       "video_type": "short",
       "created_at": "2026-12-24T00:12:18.437182+00:00"
+    },
+    {
+      "topic_slug": "the-bootes-void-great-emptiness",
+      "core_subject": "The Boötes Void: The Great Nothingness",
+      "title": "A 330 Million Light-Year Gap Where 10,000 Galaxies Should Be",
+      "script_hash": "35b79ee08f44968a60a00345790ff39dd6e1e0438a9e186d842d86e70b1e15dd",
+      "video_type": "long",
+      "created_at": "2026-12-24T06:02:01.586138+00:00"
+    },
+    {
+      "topic_slug": "the-bootes-void-great-emptiness",
+      "core_subject": "The Boötes Void: The Great Nothingness",
+      "title": "El Enorme Vacío Donde Deberían Existir 10.000 Galaxias",
+      "script_hash": "35b79ee08f44968a60a00345790ff39dd6e1e0438a9e186d842d86e70b1e15dd",
+      "video_type": "long",
+      "created_at": "2026-12-24T06:02:01.622619+00:00"
+    },
+    {
+      "topic_slug": "the-bootes-void-great-emptiness",
+      "core_subject": "The Boötes Void: The Great Nothingness",
+      "title": "Das 330 Millionen Lichtjahre große Nichts im All",
+      "script_hash": "35b79ee08f44968a60a00345790ff39dd6e1e0438a9e186d842d86e70b1e15dd",
+      "video_type": "long",
+      "created_at": "2026-12-24T06:02:01.687561+00:00"
+    },
+    {
+      "topic_slug": "the-bootes-void-great-emptiness",
+      "core_subject": "The Boötes Void: The Great Nothingness",
+      "title": "Le vide cosmique où 10 000 galaxies ont disparu",
+      "script_hash": "35b79ee08f44968a60a00345790ff39dd6e1e0438a9e186d842d86e70b1e15dd",
+      "video_type": "long",
+      "created_at": "2026-12-24T06:02:01.729711+00:00"
+    },
+    {
+      "topic_slug": "the-bootes-void-great-emptiness",
+      "core_subject": "The Boötes Void: The Great Nothingness",
+      "title": "O Mistério do Vazio Onde 10 Mil Galáxias Sumiram",
+      "script_hash": "35b79ee08f44968a60a00345790ff39dd6e1e0438a9e186d842d86e70b1e15dd",
+      "video_type": "long",
+      "created_at": "2026-12-24T06:02:01.870911+00:00"
+    },
+    {
+      "topic_slug": "the-bootes-void-great-emptiness",
+      "core_subject": "The Boötes Void: The Great Nothingness",
+      "title": "宇宙最大の「虚無」：銀河が1万個も消えた謎の巨大空間",
+      "script_hash": "35b79ee08f44968a60a00345790ff39dd6e1e0438a9e186d842d86e70b1e15dd",
+      "video_type": "long",
+      "created_at": "2026-12-24T06:02:01.903331+00:00"
+    },
+    {
+      "topic_slug": "the-bootes-void-great-emptiness",
+      "core_subject": "The Boötes Void: The Great Nothingness",
+      "title": "우주에 뚫린 3억 3천만 광년의 구멍, 왜 이곳은 비어있을까?",
+      "script_hash": "35b79ee08f44968a60a00345790ff39dd6e1e0438a9e186d842d86e70b1e15dd",
+      "video_type": "long",
+      "created_at": "2026-12-24T06:02:01.966461+00:00"
     }
   ],
   "used_media_ids": [
@@ -19966,6 +20022,69 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-bootes-void-great-emptiness",
+      "title": "A 330 Million Light-Year Gap Where 10,000 Galaxies Should Be",
+      "script_hash": "35b79ee08f44968a60a00345790ff39dd6e1e0438a9e186d842d86e70b1e15dd",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_the-bootes-void-great-emptiness.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_the-bootes-void-great-emptiness_en.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "deep_dive",
+        "region": "all",
+        "duration": 1840.3525,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Deep within the northern sky lies an expanse so vast and devoid of matter that it defies every standard model of galactic distribution. Spanning 330 million light-years in diameter, this supervoid represents a colossal absence in the tapestry of the cosmos. If the universe were a crowded metropolis, this region would be an empty desert of unfathomable proportions.\n\nAstronomers have calculated that this region should contain approximately 2,000 galaxies based on average density distributions, yet only a handful have ever been detected. This massive discrepancy forces a re-evaluation of how cosmic structures evolve over billions of years. The sheer scale of the Boötes Void challenges our understanding of dark matter, cosmic inflation, and the fundamental architecture of the observable universe.\n\nThis documentary investigates the observational data provided by deep-field surveys and infrared mapping. We analyze the spectral signatures of the few foreground objects that exist within the void and examine the gravitational anomalies that might have cleared this space. By looking into the emptiness, we gain a clearer understanding of the forces that hold the rest of the cosmos together.\n\nAs we peel back the layers of this celestial enigma, we encounter the limits of modern cosmology. From the influence of dark energy to the potential for localized vacuum instability, the Boötes Void stands as a testament to the mysteries that remain in the deep dark. Explore the mathematical impossibility of this region and the theories that attempt to fill the silence.",
+          "hashtags": [
+            "#BootesVoid",
+            "#CosmicSupervoid",
+            "#GalacticDistribution",
+            "#DeepSpaceAnomalies"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "deep dive documentary",
+            "horizon archive",
+            "Boötes Void",
+            "supervoid",
+            "cosmology",
+            "galactic formation",
+            "dark matter",
+            "astronomy",
+            "deep space",
+            "cosmic web",
+            "void dynamics",
+            "galaxy cluster",
+            "observable universe",
+            "space exploration",
+            "scientific mystery",
+            "astrophysical phenomena",
+            "cosmic scale"
+          ]
+        },
+        "facebook": {
+          "caption": "A 330-million-light-year hole in the universe. Where did all the galaxies go? Explore the silent mystery of the Boötes Void. #BootesVoid #CosmicSupervoid #DeepSpaceAnomalies"
+        }
+      },
+      "id": "b3b5aba8c1ce2d6d76e300fe432d3d12",
+      "created_at": "2026-12-24T06:02:02.004533+00:00",
+      "updated_at": "2026-12-24T07:45:22.751253+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],

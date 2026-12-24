@@ -99,6 +99,69 @@
       "comment_text": "Pergunta rápida: o que mais te surpreendeu em Trajetória do Objeto Interestelar Oumuamua? Siga a página para não perder a continuação!",
       "retry_count": 0,
       "post_id": "122116609161554752"
+    },
+    {
+      "id": "facebook_en_1187669217045037",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "1187669217045037",
+      "publish_at_utc": "2026-12-25T00:30:00Z",
+      "comment_text": "Quick question — what surprised you most about The Boötes Void: The Great Nothingness? Follow Horizon Archive so you catch tomorrow's mystery!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_es_29499485186409932",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "29499485186409932",
+      "publish_at_utc": "2026-12-25T01:00:00Z",
+      "comment_text": "Lo más loco de El Vacío de Bootes: La Gran Nada es lo que aún nadie puede explicar — ¿tú qué opinas?",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_de_4741459559420315",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "4741459559420315",
+      "publish_at_utc": "2026-12-24T18:30:00Z",
+      "comment_text": "Kurze Frage: Was hat dich an Das Boötes-Vakuum: Die Große Leere am meisten überrascht? Folge der Seite für den nächsten Teil!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_fr_1173161269054111",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "1173161269054111",
+      "publish_at_utc": "2026-12-24T19:00:00Z",
+      "comment_text": "Le plus fou avec Le vide cosmique où 10 000 galaxies ont disparu, c'est ce qu'on ignore encore — quelle est votre théorie ?",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_pt_3903715949782192",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "3903715949782192",
+      "publish_at_utc": "2026-12-24T22:30:00Z",
+      "comment_text": "O mais impressionante sobre O Vazio de Boötes: O Grande Nada ainda está sem resposta — o que você acha que realmente aconteceu?",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ja_1907196897295069",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1907196897295069",
+      "publish_at_utc": "2026-12-24T10:30:00Z",
+      "comment_text": "うしかい座ボイドは今の物理学で説明できると思いますか？それとも未知の現象でしょうか？",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ko_1650814150121669",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "1650814150121669",
+      "publish_at_utc": "2026-12-24T11:00:00Z",
+      "comment_text": "목동자리 공동 (Boötes Void)에는 아직도 풀리지 않은 부분이 남아 있습니다. 여러분의 생각은 어떤가요?",
+      "retry_count": 0
     }
   ]
 }
