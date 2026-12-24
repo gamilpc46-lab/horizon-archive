@@ -26,6 +26,76 @@
       "publish_at_utc": "2026-12-24T22:30:00Z",
       "comment_text": "O mais impressionante sobre O Vazio de Boötes: O Grande Nada ainda está sem resposta — o que você acha que realmente aconteceu?",
       "retry_count": 0
+    },
+    {
+      "id": "facebook_en_1218593647497572",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "1218593647497572",
+      "publish_at_utc": "2026-12-25T14:00:00Z",
+      "comment_text": "Do you think BPM 37093 (Crystallized White Dwarf) can be explained with today's physics, or are we missing something huge? Follow for part two!",
+      "retry_count": 0,
+      "post_id": "122112761847568246"
+    },
+    {
+      "id": "facebook_es_1196465726621663",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "1196465726621663",
+      "publish_at_utc": "2026-12-25T14:30:00Z",
+      "comment_text": "Pregunta rápida: ¿qué fue lo que más te sorprendió de Hallan estrella de diamante de 10 decillones de quilates? ¡Sigue la página para el próximo misterio!",
+      "retry_count": 0,
+      "post_id": "122118823407551592"
+    },
+    {
+      "id": "facebook_de_2216111455642095",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "2216111455642095",
+      "publish_at_utc": "2026-12-25T08:00:00Z",
+      "comment_text": "Das Verrückteste an BPM 37093 (Kristallisierter Weißer Zwerg) ist noch völlig ungelöst — was ist deine Vermutung?",
+      "retry_count": 0,
+      "post_id": "122119779345554203"
+    },
+    {
+      "id": "facebook_fr_1909182883413417",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "1909182883413417",
+      "publish_at_utc": "2026-12-25T08:30:00Z",
+      "comment_text": "Le plus fou avec BPM 37093 (Naine blanche cristallisée), c'est ce qu'on ignore encore — quelle est votre théorie ?",
+      "retry_count": 0,
+      "post_id": "122118437115560238"
+    },
+    {
+      "id": "facebook_pt_1537953674939013",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "1537953674939013",
+      "publish_at_utc": "2026-12-25T12:00:00Z",
+      "comment_text": "Você acha que a física atual explica BPM 37093 (Anã Branca Cristalizada) ou ainda falta algo gigante? Qual é o seu palpite?",
+      "retry_count": 0,
+      "post_id": "122116852209554752"
+    },
+    {
+      "id": "facebook_ja_1165366896194828",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1165366896194828",
+      "publish_at_utc": "2026-12-24T23:30:00Z",
+      "comment_text": "BPM 37093（結晶化した白色矮星）にはまだ誰も説明できない謎が残っています。あなたの予想はどれですか？",
+      "retry_count": 0,
+      "post_id": "122117747301570875"
+    },
+    {
+      "id": "facebook_ko_1173518605504292",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "1173518605504292",
+      "publish_at_utc": "2026-12-25T00:00:00Z",
+      "comment_text": "BPM 37093 (결정화된 백색왜성)에는 아직도 풀리지 않은 부분이 남아 있습니다. 여러분의 생각은 어떤가요?",
+      "retry_count": 0,
+      "post_id": "122113597551570305"
     }
   ]
 }

@@ -2093,6 +2093,62 @@
       "script_hash": "35b79ee08f44968a60a00345790ff39dd6e1e0438a9e186d842d86e70b1e15dd",
       "video_type": "long",
       "created_at": "2026-12-24T06:02:01.966461+00:00"
+    },
+    {
+      "topic_slug": "diamond-star-bpm-37093",
+      "core_subject": "BPM 37093 (Crystallized White Dwarf)",
+      "title": "10 Decillion Carat Diamond Star Found (Part 3/5)",
+      "script_hash": "19722b9c279ed822a709db9bc8c01af69f159925986f6ce436b8b0ba01906b37",
+      "video_type": "short",
+      "created_at": "2026-12-24T19:10:52.297535+00:00"
+    },
+    {
+      "topic_slug": "diamond-star-bpm-37093",
+      "core_subject": "BPM 37093 (Crystallized White Dwarf)",
+      "title": "Hallan estrella de diamante de 10 decillones de quilates (Parte 3/5)",
+      "script_hash": "19722b9c279ed822a709db9bc8c01af69f159925986f6ce436b8b0ba01906b37",
+      "video_type": "short",
+      "created_at": "2026-12-24T19:10:52.348723+00:00"
+    },
+    {
+      "topic_slug": "diamond-star-bpm-37093",
+      "core_subject": "BPM 37093 (Crystallized White Dwarf)",
+      "title": "Dieser Stern besteht komplett aus Diamant! Teil 3/5",
+      "script_hash": "19722b9c279ed822a709db9bc8c01af69f159925986f6ce436b8b0ba01906b37",
+      "video_type": "short",
+      "created_at": "2026-12-24T19:10:52.388912+00:00"
+    },
+    {
+      "topic_slug": "diamond-star-bpm-37093",
+      "core_subject": "BPM 37093 (Crystallized White Dwarf)",
+      "title": "Une étoile en diamant pur découverte ! (Partie 3/5)",
+      "script_hash": "19722b9c279ed822a709db9bc8c01af69f159925986f6ce436b8b0ba01906b37",
+      "video_type": "short",
+      "created_at": "2026-12-24T19:10:52.444417+00:00"
+    },
+    {
+      "topic_slug": "diamond-star-bpm-37093",
+      "core_subject": "BPM 37093 (Crystallized White Dwarf)",
+      "title": "A Estrela que Virou um Diamante Gigante (Parte 3/5)",
+      "script_hash": "19722b9c279ed822a709db9bc8c01af69f159925986f6ce436b8b0ba01906b37",
+      "video_type": "short",
+      "created_at": "2026-12-24T19:10:52.496281+00:00"
+    },
+    {
+      "topic_slug": "diamond-star-bpm-37093",
+      "core_subject": "BPM 37093 (Crystallized White Dwarf)",
+      "title": "宇宙に眠る巨大ダイヤ：1000穣カラットの星の正体【第3/5話】",
+      "script_hash": "19722b9c279ed822a709db9bc8c01af69f159925986f6ce436b8b0ba01906b37",
+      "video_type": "short",
+      "created_at": "2026-12-24T19:10:52.552850+00:00"
+    },
+    {
+      "topic_slug": "diamond-star-bpm-37093",
+      "core_subject": "BPM 37093 (Crystallized White Dwarf)",
+      "title": "죽은 별이 다이아몬드로? 1경 캐럿 보석 별의 탄생 파트 3/5",
+      "script_hash": "19722b9c279ed822a709db9bc8c01af69f159925986f6ce436b8b0ba01906b37",
+      "video_type": "short",
+      "created_at": "2026-12-24T19:10:52.583068+00:00"
     }
   ],
   "used_media_ids": [
@@ -20085,6 +20141,68 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "diamond-star-bpm-37093",
+      "title": "10 Decillion Carat Diamond Star Found (Part 3/5)",
+      "script_hash": "19722b9c279ed822a709db9bc8c01af69f159925986f6ce436b8b0ba01906b37",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_diamond-star-bpm-37093.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "slot": "short1",
+        "duration": 27.58,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Astronomers have discovered a dead star that transformed into a 10-decillion-carat diamond. Located 50 light-years away, BPM 37093 is a crystallized white dwarf with a core of solid carbon.\n\n- The diamond core is 2,500 miles wide.\n- It vibrates with internal acoustic pulses like a massive gong.\n- The internal pressure is 100 million times greater than Earth's core.",
+          "hashtags": [
+            "#SpaceDiamond",
+            "#WhiteDwarf",
+            "#BPM37093",
+            "#CosmicAnomalies",
+            "#Astrophysics"
+          ],
+          "tags": [
+            "diamond star",
+            "BPM 37093",
+            "white dwarf",
+            "crystallized star",
+            "space mystery",
+            "cosmic diamond",
+            "Centaurus constellation",
+            "stellar evolution",
+            "carbon core",
+            "astronomy documentary",
+            "horizon archive",
+            "deep space",
+            "astrophysics",
+            "v-886 centauri",
+            "lucy star",
+            "space facts",
+            "science shorts",
+            "quantum lattice",
+            "stellar death"
+          ]
+        },
+        "facebook": {
+          "caption": "Most stars end in fire, but this one became a 10-decillion-carat diamond.\nA crystallized cosmic relic that defies the laws of stellar death."
+        }
+      },
+      "id": "d2b9c02e8edcba190b773b5cb746ac7b",
+      "created_at": "2026-12-24T19:10:52.623137+00:00",
+      "updated_at": "2026-12-24T20:56:09.729375+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -24025,45 +24143,45 @@
   "series_state": {
     "de": {
       "series_number": 4,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-24T01:49:58.169909+00:00"
+      "updated_at": "2026-12-24T20:56:09.548089+00:00"
     },
     "es": {
       "series_number": 4,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-24T01:49:58.128246+00:00"
+      "updated_at": "2026-12-24T20:56:09.508378+00:00"
     },
     "en": {
       "series_number": 4,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-24T01:49:58.086179+00:00"
+      "updated_at": "2026-12-24T20:56:09.469016+00:00"
     },
     "ja": {
       "series_number": 4,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-24T01:49:58.278069+00:00"
+      "updated_at": "2026-12-24T20:56:09.669923+00:00"
     },
     "ko": {
       "series_number": 4,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-24T01:49:58.312865+00:00"
+      "updated_at": "2026-12-24T20:56:09.711922+00:00"
     },
     "pt": {
       "series_number": 4,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-24T01:49:58.243294+00:00"
+      "updated_at": "2026-12-24T20:56:09.628237+00:00"
     },
     "fr": {
       "series_number": 4,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-24T01:49:58.208373+00:00"
+      "updated_at": "2026-12-24T20:56:09.587942+00:00"
     }
   },
   "published_slots": {},
