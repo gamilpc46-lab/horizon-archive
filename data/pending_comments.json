@@ -1,16 +1,6 @@
 {
   "comments": [
     {
-      "id": "facebook_en_4362779330519317",
-      "platform": "facebook",
-      "lang": "en",
-      "video_id": "4362779330519317",
-      "publish_at_utc": "2026-12-24T19:00:00Z",
-      "comment_text": "Do you think Interstellar Object Oumuamua Trajectory can be explained with today's physics, or are we missing something huge? Follow for part two!",
-      "retry_count": 0,
-      "post_id": "122112481839568246"
-    },
-    {
       "id": "facebook_es_1535351985127786",
       "platform": "facebook",
       "lang": "es",
@@ -36,15 +26,6 @@
       "video_id": "29499485186409932",
       "publish_at_utc": "2026-12-25T01:00:00Z",
       "comment_text": "Lo más loco de El Vacío de Bootes: La Gran Nada es lo que aún nadie puede explicar — ¿tú qué opinas?",
-      "retry_count": 0
-    },
-    {
-      "id": "facebook_fr_1173161269054111",
-      "platform": "facebook",
-      "lang": "fr",
-      "video_id": "1173161269054111",
-      "publish_at_utc": "2026-12-24T19:00:00Z",
-      "comment_text": "Le plus fou avec Le vide cosmique où 10 000 galaxies ont disparu, c'est ce qu'on ignore encore — quelle est votre théorie ?",
       "retry_count": 0
     },
     {
