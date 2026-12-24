@@ -49,6 +49,76 @@
       "comment_text": "Você acha que a física atual explica Grandes Províncias de Baixa Velocidade de Cisalhamento (LLVPs) ou ainda falta algo gigante? Qual é o seu palpite?",
       "retry_count": 0,
       "post_id": "122116552083554752"
+    },
+    {
+      "id": "facebook_en_4362779330519317",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "4362779330519317",
+      "publish_at_utc": "2026-12-24T19:00:00Z",
+      "comment_text": "Do you think Interstellar Object Oumuamua Trajectory can be explained with today's physics, or are we missing something huge? Follow for part two!",
+      "retry_count": 0,
+      "post_id": "122112481839568246"
+    },
+    {
+      "id": "facebook_es_1535351985127786",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "1535351985127786",
+      "publish_at_utc": "2026-12-24T19:30:00Z",
+      "comment_text": "¿Crees que la física actual basta para explicar La anomalía interestelar Oumuamua, o falta algo enorme? ¡Cuéntanos tu teoría!",
+      "retry_count": 0,
+      "post_id": "122118537321551592"
+    },
+    {
+      "id": "facebook_de_1563112235636378",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "1563112235636378",
+      "publish_at_utc": "2026-12-24T13:00:00Z",
+      "comment_text": "Kurze Frage: Was hat dich an Dieses 140.000 km/h Objekt änderte den Kurs am meisten überrascht? Folge der Seite für den nächsten Teil!",
+      "retry_count": 0,
+      "post_id": "122119514763554203"
+    },
+    {
+      "id": "facebook_fr_1852995945911048",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "1852995945911048",
+      "publish_at_utc": "2026-12-24T13:30:00Z",
+      "comment_text": "Petite question : qu'est-ce qui vous a le plus étonné dans Cet objet à 140 000 km/h a changé de trajectoire ? Abonnez-vous pour la suite de l'enquête !",
+      "retry_count": 0,
+      "post_id": "122118138447560238"
+    },
+    {
+      "id": "facebook_pt_2589915058173446",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "2589915058173446",
+      "publish_at_utc": "2026-12-24T17:00:00Z",
+      "comment_text": "Pergunta rápida: o que mais te surpreendeu em Trajetória do Objeto Interestelar Oumuamua? Siga a página para não perder a continuação!",
+      "retry_count": 0,
+      "post_id": "122116609161554752"
+    },
+    {
+      "id": "facebook_ja_1688730456062050",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1688730456062050",
+      "publish_at_utc": "2026-12-24T04:30:00Z",
+      "comment_text": "星間天体オウムアムアの異常加速現象にはまだ誰も説明できない謎が残っています。あなたの予想はどれですか？",
+      "retry_count": 0,
+      "post_id": "122117431569570875"
+    },
+    {
+      "id": "facebook_ko_1689386912724054",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "1689386912724054",
+      "publish_at_utc": "2026-12-24T05:00:00Z",
+      "comment_text": "성간 천체 오무아무아의 기이한 궤적에는 아직도 풀리지 않은 부분이 남아 있습니다. 여러분의 생각은 어떤가요?",
+      "retry_count": 0,
+      "post_id": "122113305777570305"
     }
   ]
 }
