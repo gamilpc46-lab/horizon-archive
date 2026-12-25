@@ -1,16 +1,6 @@
 {
   "comments": [
     {
-      "id": "facebook_en_3328512040833707",
-      "platform": "facebook",
-      "lang": "en",
-      "video_id": "3328512040833707",
-      "publish_at_utc": "2026-12-25T19:00:00Z",
-      "comment_text": "Quick question — what surprised you most about Triton Cryovolcanism? Follow Horizon Archive so you catch tomorrow's mystery!",
-      "retry_count": 0,
-      "post_id": "122112815457568246"
-    },
-    {
       "id": "facebook_es_1001495679415786",
       "platform": "facebook",
       "lang": "es",
@@ -36,15 +26,6 @@
       "video_id": "2408697496627559",
       "publish_at_utc": "2026-12-26T01:00:00Z",
       "comment_text": "Lo más loco de Anomalías térmicas y láminas de fusión del cráter Chicxulub es lo que aún nadie puede explicar — ¿tú qué opinas?",
-      "retry_count": 0
-    },
-    {
-      "id": "facebook_fr_1185969157252410",
-      "platform": "facebook",
-      "lang": "fr",
-      "video_id": "1185969157252410",
-      "publish_at_utc": "2026-12-25T19:00:00Z",
-      "comment_text": "Pensez-vous que la physique actuelle suffit à expliquer Anomalies thermiques et cristallisation du cratère de Chicxulub ? Donnez votre avis !",
       "retry_count": 0
     },
     {
