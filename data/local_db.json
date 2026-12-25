@@ -2149,6 +2149,62 @@
       "script_hash": "19722b9c279ed822a709db9bc8c01af69f159925986f6ce436b8b0ba01906b37",
       "video_type": "short",
       "created_at": "2026-12-24T19:10:52.583068+00:00"
+    },
+    {
+      "topic_slug": "triton-subsurface-ocean-cryovolcanism",
+      "core_subject": "Triton Cryovolcanism",
+      "title": "Triton’s -235°C Geysers Explode In Vacuum (Part 4/5)",
+      "script_hash": "aaf1ede21dda0ca4c423681c190a930e2b85908676862ecaa649beab42146103",
+      "video_type": "short",
+      "created_at": "2026-12-25T00:16:44.305310+00:00"
+    },
+    {
+      "topic_slug": "triton-subsurface-ocean-cryovolcanism",
+      "core_subject": "Triton Cryovolcanism",
+      "title": "Géiseres a -235°C en Tritón Parte 4/5",
+      "script_hash": "aaf1ede21dda0ca4c423681c190a930e2b85908676862ecaa649beab42146103",
+      "video_type": "short",
+      "created_at": "2026-12-25T00:16:44.363814+00:00"
+    },
+    {
+      "topic_slug": "triton-subsurface-ocean-cryovolcanism",
+      "core_subject": "Triton Cryovolcanism",
+      "title": "Tritons Eis-Vulkane: Rätselhafte Fontänen (Teil 4/5)",
+      "script_hash": "aaf1ede21dda0ca4c423681c190a930e2b85908676862ecaa649beab42146103",
+      "video_type": "short",
+      "created_at": "2026-12-25T00:16:44.412483+00:00"
+    },
+    {
+      "topic_slug": "triton-subsurface-ocean-cryovolcanism",
+      "core_subject": "Triton Cryovolcanism",
+      "title": "Triton : Les geysers glacés de l'enfer (Partie 4/5)",
+      "script_hash": "aaf1ede21dda0ca4c423681c190a930e2b85908676862ecaa649beab42146103",
+      "video_type": "short",
+      "created_at": "2026-12-25T00:16:44.463183+00:00"
+    },
+    {
+      "topic_slug": "triton-subsurface-ocean-cryovolcanism",
+      "core_subject": "Triton Cryovolcanism",
+      "title": "O Mistério dos Gêiseres de Triton: Erupções Impossíveis (Parte 4/5)",
+      "script_hash": "aaf1ede21dda0ca4c423681c190a930e2b85908676862ecaa649beab42146103",
+      "video_type": "short",
+      "created_at": "2026-12-25T00:16:44.507517+00:00"
+    },
+    {
+      "topic_slug": "triton-subsurface-ocean-cryovolcanism",
+      "core_subject": "Triton Cryovolcanism",
+      "title": "絶対零度の氷の月：トリトンの謎の噴火現象（第4/5話）",
+      "script_hash": "aaf1ede21dda0ca4c423681c190a930e2b85908676862ecaa649beab42146103",
+      "video_type": "short",
+      "created_at": "2026-12-25T00:16:44.557820+00:00"
+    },
+    {
+      "topic_slug": "triton-subsurface-ocean-cryovolcanism",
+      "core_subject": "Triton Cryovolcanism",
+      "title": "절대영도의 분출: 해왕성 위성 트리톤의 비밀 파트 4/5",
+      "script_hash": "aaf1ede21dda0ca4c423681c190a930e2b85908676862ecaa649beab42146103",
+      "video_type": "short",
+      "created_at": "2026-12-25T00:16:44.607054+00:00"
     }
   ],
   "used_media_ids": [
@@ -20203,6 +20259,69 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "triton-subsurface-ocean-cryovolcanism",
+      "title": "Triton’s -235°C Geysers Explode In Vacuum (Part 4/5)",
+      "script_hash": "aaf1ede21dda0ca4c423681c190a930e2b85908676862ecaa649beab42146103",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_triton-subsurface-ocean-cryovolcanism.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "slot": "short2",
+        "duration": 54.38,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Triton defies the laws of thermodynamics with massive nitrogen plumes erupting from a frozen wasteland. We investigate the hidden heat source keeping this moon alive.\n* Nitrogen plumes reach 8 kilometers high.\n* Surface temperatures hover near absolute zero.\n* Subsurface liquid oceans remain a distinct possibility.",
+          "hashtags": [
+            "#TritonMoon",
+            "#Cryovolcanism",
+            "#NeptuneSystem",
+            "#PlanetaryScience",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "Triton",
+            "Neptune moon",
+            "cryovolcano",
+            "subsurface ocean",
+            "space exploration",
+            "planetary geology",
+            "astrophysics",
+            "cold moon",
+            "nitrogen geyser",
+            "solar system mysteries",
+            "deep space",
+            "space documentary",
+            "Horizon Archive",
+            "icy moons",
+            "astronomy",
+            "outer solar system",
+            "frozen world",
+            "geological anomaly",
+            "extreme environments",
+            "science education"
+          ]
+        },
+        "facebook": {
+          "caption": "Triton shoots massive nitrogen jets into deep space despite being colder than liquid nitrogen.\nWhat hidden power source is churning beneath the ice to fuel these impossible eruptions?"
+        }
+      },
+      "id": "9dafe5e5651e427e444688fd4df5f878",
+      "created_at": "2026-12-25T00:16:44.652483+00:00",
+      "updated_at": "2026-12-25T01:57:13.592566+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -24143,45 +24262,45 @@
   "series_state": {
     "de": {
       "series_number": 4,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-24T20:56:09.548089+00:00"
+      "updated_at": "2026-12-25T01:57:13.379051+00:00"
     },
     "es": {
       "series_number": 4,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-24T20:56:09.508378+00:00"
+      "updated_at": "2026-12-25T01:57:13.330516+00:00"
     },
     "en": {
       "series_number": 4,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-24T20:56:09.469016+00:00"
+      "updated_at": "2026-12-25T01:57:13.281562+00:00"
     },
     "ja": {
       "series_number": 4,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-24T20:56:09.669923+00:00"
+      "updated_at": "2026-12-25T01:57:13.524138+00:00"
     },
     "ko": {
       "series_number": 4,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-24T20:56:09.711922+00:00"
+      "updated_at": "2026-12-25T01:57:13.572713+00:00"
     },
     "pt": {
       "series_number": 4,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-24T20:56:09.628237+00:00"
+      "updated_at": "2026-12-25T01:57:13.475464+00:00"
     },
     "fr": {
       "series_number": 4,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-24T20:56:09.587942+00:00"
+      "updated_at": "2026-12-25T01:57:13.427460+00:00"
     }
   },
   "published_slots": {},
