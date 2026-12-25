@@ -2261,6 +2261,62 @@
       "script_hash": "b4afec51847ff0ec2fadf1e52485b6d2d2ac49c1505316ab8e5407c78bb8d116",
       "video_type": "long",
       "created_at": "2026-12-25T04:30:34.400667+00:00"
+    },
+    {
+      "topic_slug": "venus-volcanic-resurfacing-paradox",
+      "core_subject": "Venusian Volcanic Resurfacing",
+      "title": "1,000,000 Volcanos Just Woke Up? (Part 5/5)",
+      "script_hash": "3d20ee806c2ca3739c4d1c8e381f695884de71f7c048f7d60a1ceb6c0b3c9e77",
+      "video_type": "short",
+      "created_at": "2026-12-25T19:12:34.303174+00:00"
+    },
+    {
+      "topic_slug": "venus-volcanic-resurfacing-paradox",
+      "core_subject": "Venusian Volcanic Resurfacing",
+      "title": "¿Un millón de volcanes despertaron? (Parte 5/5)",
+      "script_hash": "3d20ee806c2ca3739c4d1c8e381f695884de71f7c048f7d60a1ceb6c0b3c9e77",
+      "video_type": "short",
+      "created_at": "2026-12-25T19:12:34.327463+00:00"
+    },
+    {
+      "topic_slug": "venus-volcanic-resurfacing-paradox",
+      "core_subject": "Venusian Volcanic Resurfacing",
+      "title": "Venus: Das Ende der Welt? (Teil 5/5)",
+      "script_hash": "3d20ee806c2ca3739c4d1c8e381f695884de71f7c048f7d60a1ceb6c0b3c9e77",
+      "video_type": "short",
+      "created_at": "2026-12-25T19:12:34.345230+00:00"
+    },
+    {
+      "topic_slug": "venus-volcanic-resurfacing-paradox",
+      "core_subject": "Venusian Volcanic Resurfacing",
+      "title": "La Terreur Cachée De Vénus Partie 5/5",
+      "script_hash": "3d20ee806c2ca3739c4d1c8e381f695884de71f7c048f7d60a1ceb6c0b3c9e77",
+      "video_type": "short",
+      "created_at": "2026-12-25T19:12:34.362745+00:00"
+    },
+    {
+      "topic_slug": "venus-volcanic-resurfacing-paradox",
+      "core_subject": "Venusian Volcanic Resurfacing",
+      "title": "1 Milhão de Vulcões Despertaram? O Reset de Vênus (Parte 5/5)",
+      "script_hash": "3d20ee806c2ca3739c4d1c8e381f695884de71f7c048f7d60a1ceb6c0b3c9e77",
+      "video_type": "short",
+      "created_at": "2026-12-25T19:12:34.380364+00:00"
+    },
+    {
+      "topic_slug": "venus-volcanic-resurfacing-paradox",
+      "core_subject": "Venusian Volcanic Resurfacing",
+      "title": "100万の火山が同時噴火？金星の地表が「完全消去」された理由 第5/5話",
+      "script_hash": "3d20ee806c2ca3739c4d1c8e381f695884de71f7c048f7d60a1ceb6c0b3c9e77",
+      "video_type": "short",
+      "created_at": "2026-12-25T19:12:34.397952+00:00"
+    },
+    {
+      "topic_slug": "venus-volcanic-resurfacing-paradox",
+      "core_subject": "Venusian Volcanic Resurfacing",
+      "title": "금성 지표면이 통째로 리셋되었다? 미스터리한 대격변 (파트 5/5)",
+      "script_hash": "3d20ee806c2ca3739c4d1c8e381f695884de71f7c048f7d60a1ceb6c0b3c9e77",
+      "video_type": "short",
+      "created_at": "2026-12-25T19:12:34.415689+00:00"
     }
   ],
   "used_media_ids": [
@@ -20442,6 +20498,69 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "venus-volcanic-resurfacing-paradox",
+      "title": "1,000,000 Volcanos Just Woke Up? (Part 5/5)",
+      "script_hash": "3d20ee806c2ca3739c4d1c8e381f695884de71f7c048f7d60a1ceb6c0b3c9e77",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_venus-volcanic-resurfacing-paradox.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "slot": "short1",
+        "duration": 52.9,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "An entire planet's surface was wiped clean by a singular, violent geologic event. Scientists have finally decoded the mechanism behind Venus's mysterious global reset.\n- Over 85% of the Venusian surface consists of solidified volcanic basalt flows.\n- Gravity data suggests the crust is far thinner than previously calculated.\n- The planet-wide resurfacing event likely lasted less than 100 million years.",
+          "hashtags": [
+            "#VenusMystery",
+            "#PlanetaryScience",
+            "#VolcanicAnomaly",
+            "#DeepSpaceGeology",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "Venus",
+            "volcanism",
+            "planetary geology",
+            "space mystery",
+            "Horizon Archive",
+            "astrophysics",
+            "geologic paradox",
+            "solar system",
+            "lava flows",
+            "crustal recycling",
+            "Venus surface",
+            "space exploration",
+            "planetary science",
+            "lava plains",
+            "geoscience",
+            "tectonic shift",
+            "magma chambers",
+            "Venus atmosphere",
+            "scientific discovery",
+            "space documentary"
+          ]
+        },
+        "facebook": {
+          "caption": "Venus isn't just hot; it's a planet-wide graveyard of ancient, buried volcanoes.\nWhat triggered the total surface erasure that happened only yesterday in geologic time?"
+        }
+      },
+      "id": "eb96a07bdfe27032e120e9c3835d98d8",
+      "created_at": "2026-12-25T19:12:34.433903+00:00",
+      "updated_at": "2026-12-25T20:51:25.327435+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -24381,46 +24500,46 @@
   },
   "series_state": {
     "de": {
-      "series_number": 4,
-      "next_part": 5,
+      "series_number": 5,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-25T01:57:13.379051+00:00"
+      "updated_at": "2026-12-25T20:51:25.182346+00:00"
     },
     "es": {
-      "series_number": 4,
-      "next_part": 5,
+      "series_number": 5,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-25T01:57:13.330516+00:00"
+      "updated_at": "2026-12-25T20:51:25.149708+00:00"
     },
     "en": {
-      "series_number": 4,
-      "next_part": 5,
+      "series_number": 5,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-25T01:57:13.281562+00:00"
+      "updated_at": "2026-12-25T20:51:25.116987+00:00"
     },
     "ja": {
-      "series_number": 4,
-      "next_part": 5,
+      "series_number": 5,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-25T01:57:13.524138+00:00"
+      "updated_at": "2026-12-25T20:51:25.280972+00:00"
     },
     "ko": {
-      "series_number": 4,
-      "next_part": 5,
+      "series_number": 5,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-25T01:57:13.572713+00:00"
+      "updated_at": "2026-12-25T20:51:25.313709+00:00"
     },
     "pt": {
-      "series_number": 4,
-      "next_part": 5,
+      "series_number": 5,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-25T01:57:13.475464+00:00"
+      "updated_at": "2026-12-25T20:51:25.247755+00:00"
     },
     "fr": {
-      "series_number": 4,
-      "next_part": 5,
+      "series_number": 5,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-25T01:57:13.427460+00:00"
+      "updated_at": "2026-12-25T20:51:25.214858+00:00"
     }
   },
   "published_slots": {},

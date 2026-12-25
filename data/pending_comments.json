@@ -26,6 +26,76 @@
       "publish_at_utc": "2026-12-25T22:30:00Z",
       "comment_text": "O mais impressionante sobre Anomalias térmicas e solidificação do manto na cratera de Chicxulub ainda está sem resposta — o que você acha que realmente aconteceu?",
       "retry_count": 0
+    },
+    {
+      "id": "facebook_en_2104683480193164",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "2104683480193164",
+      "publish_at_utc": "2026-12-26T14:00:00Z",
+      "comment_text": "Wait till you see what scientists still can't explain about Venusian Volcanic Resurfacing — what's your best guess?",
+      "retry_count": 0,
+      "post_id": "122113077255568246"
+    },
+    {
+      "id": "facebook_es_1036688138890618",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "1036688138890618",
+      "publish_at_utc": "2026-12-26T14:30:00Z",
+      "comment_text": "Pregunta rápida: ¿qué fue lo que más te sorprendió de Resurgimiento volcánico de Venus? ¡Sigue la página para el próximo misterio!",
+      "retry_count": 0,
+      "post_id": "122119187577551592"
+    },
+    {
+      "id": "facebook_de_1185497237299377",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "1185497237299377",
+      "publish_at_utc": "2026-12-26T08:00:00Z",
+      "comment_text": "Reicht unsere heutige Physik für Venusianische vulkanische Oberflächenerneuerung aus oder übersehen wir etwas Großes? Was denkst du?",
+      "retry_count": 0,
+      "post_id": "122120088903554203"
+    },
+    {
+      "id": "facebook_fr_1458817589574943",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "1458817589574943",
+      "publish_at_utc": "2026-12-26T08:30:00Z",
+      "comment_text": "Le plus fou avec Resurfacement volcanique global de Vénus, c'est ce qu'on ignore encore — quelle est votre théorie ?",
+      "retry_count": 0,
+      "post_id": "122118836109560238"
+    },
+    {
+      "id": "facebook_pt_1167604392927694",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "1167604392927694",
+      "publish_at_utc": "2026-12-26T12:00:00Z",
+      "comment_text": "Você acha que a física atual explica Ressurgimento vulcânico global de Vênus ou ainda falta algo gigante? Qual é o seu palpite?",
+      "retry_count": 0,
+      "post_id": "122117149521554752"
+    },
+    {
+      "id": "facebook_ja_1815183342875098",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1815183342875098",
+      "publish_at_utc": "2026-12-25T23:30:00Z",
+      "comment_text": "金星の地表更新と巨大火山活動は今の物理学で説明できると思いますか？それとも未知の現象でしょうか？",
+      "retry_count": 0,
+      "post_id": "122118096777570875"
+    },
+    {
+      "id": "facebook_ko_2117933185567596",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "2117933185567596",
+      "publish_at_utc": "2026-12-26T00:00:00Z",
+      "comment_text": "현대 물리학으로 금성의 화산 활동과 지질학적 대격변을 설명할 수 있을까요, 아니면 전혀 새로운 비밀이 숨어 있을까요?",
+      "retry_count": 0,
+      "post_id": "122113939167570305"
     }
   ]
 }
