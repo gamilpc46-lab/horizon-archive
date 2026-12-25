@@ -48,6 +48,55 @@
       "bg_hash": "02668b8434e2d93e",
       "pixabay_id": "",
       "timestamp_utc": "2026-12-24T05:47:36Z"
+    },
+    {
+      "lang": "en",
+      "hook_text_norm": "still melting deep",
+      "bg_hash": "3bc2795ad214c908",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-25T04:03:36Z"
+    },
+    {
+      "lang": "es",
+      "hook_text_norm": "fuego ancestral",
+      "bg_hash": "3bc2795ad214c908",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-25T04:09:42Z"
+    },
+    {
+      "lang": "de",
+      "hook_text_norm": "immerschmelzender krater",
+      "bg_hash": "3bc2795ad214c908",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-25T04:12:07Z"
+    },
+    {
+      "lang": "fr",
+      "hook_text_norm": "magma toujours liquide",
+      "bg_hash": "3bc2795ad214c908",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-25T04:15:51Z"
+    },
+    {
+      "lang": "pt",
+      "hook_text_norm": "magma eterno escondido",
+      "bg_hash": "3bc2795ad214c908",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-25T04:18:16Z"
+    },
+    {
+      "lang": "ja",
+      "hook_text_norm": "冷却不能の謎",
+      "bg_hash": "3bc2795ad214c908",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-25T04:22:51Z"
+    },
+    {
+      "lang": "ko",
+      "hook_text_norm": "지하 솥단지",
+      "bg_hash": "3bc2795ad214c908",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-25T04:24:28Z"
     }
   ]
 }

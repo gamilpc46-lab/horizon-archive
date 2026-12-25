@@ -99,6 +99,69 @@
       "comment_text": "Você acha que a física atual explica O Mistério dos Gêiseres de Triton: Erupções Impossíveis ou ainda falta algo gigante? Qual é o seu palpite?",
       "retry_count": 0,
       "post_id": "122116905315554752"
+    },
+    {
+      "id": "facebook_en_1181338334263871",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "1181338334263871",
+      "publish_at_utc": "2026-12-26T00:30:00Z",
+      "comment_text": "Do you think Chixulub Impact Crater Subsurface Melt Sheet Cooling Anomalies can be explained with today's physics, or are we missing something huge? Follow for part two!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_es_2408697496627559",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "2408697496627559",
+      "publish_at_utc": "2026-12-26T01:00:00Z",
+      "comment_text": "Lo más loco de Anomalías térmicas y láminas de fusión del cráter Chicxulub es lo que aún nadie puede explicar — ¿tú qué opinas?",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_de_1477263990705333",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "1477263990705333",
+      "publish_at_utc": "2026-12-25T18:30:00Z",
+      "comment_text": "Kurze Frage: Was hat dich an 300 Milliarden Tonnen geschmolzenes Gestein im Krater am meisten überrascht? Folge der Seite für den nächsten Teil!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_fr_1185969157252410",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "1185969157252410",
+      "publish_at_utc": "2026-12-25T19:00:00Z",
+      "comment_text": "Pensez-vous que la physique actuelle suffit à expliquer Anomalies thermiques et cristallisation du cratère de Chicxulub ? Donnez votre avis !",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_pt_1203164652230634",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "1203164652230634",
+      "publish_at_utc": "2026-12-25T22:30:00Z",
+      "comment_text": "O mais impressionante sobre Anomalias térmicas e solidificação do manto na cratera de Chicxulub ainda está sem resposta — o que você acha que realmente aconteceu?",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ja_1695974451980430",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1695974451980430",
+      "publish_at_utc": "2026-12-25T10:30:00Z",
+      "comment_text": "ちょっとした質問ですが、チクシュルーブ・クレーター地下の熱異常と溶融岩石層の冷却パラドックスで一番驚いたのはどこですか？次回の謎も見逃さないようフォローしてください！",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ko_2208756029729725",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "2208756029729725",
+      "publish_at_utc": "2026-12-25T11:00:00Z",
+      "comment_text": "짧은 질문 하나! 칙슈루브 충돌구 지하 용융암 냉각 이상 현상에서 가장 놀라웠던 점은 무엇인가요? 다음 편도 놓치지 않게 팔로우해 주세요!",
+      "retry_count": 0
     }
   ]
 }
