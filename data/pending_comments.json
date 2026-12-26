@@ -1,16 +1,6 @@
 {
   "comments": [
     {
-      "id": "facebook_en_1236525159325445",
-      "platform": "facebook",
-      "lang": "en",
-      "video_id": "1236525159325445",
-      "publish_at_utc": "2026-12-26T19:00:00Z",
-      "comment_text": "Quick question — what surprised you most about Magnetar rotational energy decay? Follow Horizon Archive so you catch tomorrow's mystery!",
-      "retry_count": 0,
-      "post_id": "122113130187568246"
-    },
-    {
       "id": "facebook_es_2497282607467936",
       "platform": "facebook",
       "lang": "es",
@@ -36,15 +26,6 @@
       "video_id": "3508179946030315",
       "publish_at_utc": "2026-12-27T01:00:00Z",
       "comment_text": "Lo más loco de Nebulosa Vórtice-X1 es lo que aún nadie puede explicar — ¿tú qué opinas?",
-      "retry_count": 0
-    },
-    {
-      "id": "facebook_fr_1970479763667429",
-      "platform": "facebook",
-      "lang": "fr",
-      "video_id": "1970479763667429",
-      "publish_at_utc": "2026-12-26T19:00:00Z",
-      "comment_text": "Le plus fou avec L'expansion de la nébuleuse X1-Vortex, c'est ce qu'on ignore encore — quelle est votre théorie ?",
       "retry_count": 0
     },
     {
