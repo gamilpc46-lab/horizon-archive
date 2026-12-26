@@ -2429,6 +2429,62 @@
       "script_hash": "37269cf0830f9c2d067cef96697b9af30681af9d71886a192608b390466492f3",
       "video_type": "long",
       "created_at": "2026-12-26T06:04:05.806157+00:00"
+    },
+    {
+      "topic_slug": "rogue-planet-kinetic-energy",
+      "core_subject": "Rogue Planet Kinetic Energy",
+      "title": "A Rogue Planet Moving at 2 Million MPH (Part 2/5)",
+      "script_hash": "5d41ffdfb9f6e31c388c5be478f0b0db543d21d46a33f7b72e9b355dab8385ff",
+      "video_type": "short",
+      "created_at": "2026-12-26T19:14:16.870543+00:00"
+    },
+    {
+      "topic_slug": "rogue-planet-kinetic-energy",
+      "core_subject": "Rogue Planet Kinetic Energy",
+      "title": "Un planeta errante a velocidad récord (Parte 2/5)",
+      "script_hash": "5d41ffdfb9f6e31c388c5be478f0b0db543d21d46a33f7b72e9b355dab8385ff",
+      "video_type": "short",
+      "created_at": "2026-12-26T19:14:16.935913+00:00"
+    },
+    {
+      "topic_slug": "rogue-planet-kinetic-energy",
+      "core_subject": "Rogue Planet Kinetic Energy",
+      "title": "Irrer Riesenplanet rast durchs All (Teil 2/5)",
+      "script_hash": "5d41ffdfb9f6e31c388c5be478f0b0db543d21d46a33f7b72e9b355dab8385ff",
+      "video_type": "short",
+      "created_at": "2026-12-26T19:14:16.985442+00:00"
+    },
+    {
+      "topic_slug": "rogue-planet-kinetic-energy",
+      "core_subject": "Rogue Planet Kinetic Energy",
+      "title": "Une planète errante à 3 millions de km/h (Partie 2/5)",
+      "script_hash": "5d41ffdfb9f6e31c388c5be478f0b0db543d21d46a33f7b72e9b355dab8385ff",
+      "video_type": "short",
+      "created_at": "2026-12-26T19:14:17.044317+00:00"
+    },
+    {
+      "topic_slug": "rogue-planet-kinetic-energy",
+      "core_subject": "Rogue Planet Kinetic Energy",
+      "title": "Planeta Errante a 3 Milhões de Km/h: Mistério Cósmico (Parte 2/5)",
+      "script_hash": "5d41ffdfb9f6e31c388c5be478f0b0db543d21d46a33f7b72e9b355dab8385ff",
+      "video_type": "short",
+      "created_at": "2026-12-26T19:14:17.103366+00:00"
+    },
+    {
+      "topic_slug": "rogue-planet-kinetic-energy",
+      "core_subject": "Rogue Planet Kinetic Energy",
+      "title": "時速320万kmの暴走惑星：銀河を突き抜ける謎の天体（第2/5話）",
+      "script_hash": "5d41ffdfb9f6e31c388c5be478f0b0db543d21d46a33f7b72e9b355dab8385ff",
+      "video_type": "short",
+      "created_at": "2026-12-26T19:14:17.165852+00:00"
+    },
+    {
+      "topic_slug": "rogue-planet-kinetic-energy",
+      "core_subject": "Rogue Planet Kinetic Energy",
+      "title": "초속 900km로 질주하는 미지의 행성: 파트 2/5",
+      "script_hash": "5d41ffdfb9f6e31c388c5be478f0b0db543d21d46a33f7b72e9b355dab8385ff",
+      "video_type": "short",
+      "created_at": "2026-12-26T19:14:17.214587+00:00"
     }
   ],
   "used_media_ids": [
@@ -20799,6 +20855,69 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "rogue-planet-kinetic-energy",
+      "title": "A Rogue Planet Moving at 2 Million MPH (Part 2/5)",
+      "script_hash": "5d41ffdfb9f6e31c388c5be478f0b0db543d21d46a33f7b72e9b355dab8385ff",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_rogue-planet-kinetic-energy.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "slot": "short1",
+        "duration": 45.43,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Deep within the galactic halo, massive rogue worlds are accelerating to speeds that defy standard orbital mechanics. This anomaly challenges our understanding of gravitational slingshots and interstellar migration.\n- Hyper-velocity objects exceed 900 km/s.\n- No host star found in 50 light-year radius.\n- Kinetic energy output rivals small supernova events.",
+          "hashtags": [
+            "#RoguePlanet",
+            "#InterstellarAnomaly",
+            "#HyperVelocity",
+            "#GalacticPhysics",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "rogue planet",
+            "interstellar object",
+            "galactic dynamics",
+            "deep space mystery",
+            "astrophysics",
+            "horizon archive",
+            "hypervelocity star",
+            "dark matter",
+            "gravitational slingshot",
+            "cosmic anomaly",
+            "space documentary",
+            "physics paradox",
+            "stellar kinematics",
+            "void exploration",
+            "unidentified space object",
+            "high energy physics",
+            "galactic halo",
+            "astronomy",
+            "scientific discovery",
+            "space exploration"
+          ]
+        },
+        "facebook": {
+          "caption": "A rogue planet is tearing through the void at two million miles per hour without a home star.\nWhat force is powerful enough to eject a world from the galactic center? The answer lies in the silence of the next sector."
+        }
+      },
+      "id": "714e252991c5e061ca0fe7cffe477d5a",
+      "created_at": "2026-12-26T19:14:17.268280+00:00",
+      "updated_at": "2026-12-26T20:44:08.975590+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -24739,45 +24858,45 @@
   "series_state": {
     "de": {
       "series_number": 5,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-26T01:47:16.959519+00:00"
+      "updated_at": "2026-12-26T20:44:08.783640+00:00"
     },
     "es": {
       "series_number": 5,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-26T01:47:16.920073+00:00"
+      "updated_at": "2026-12-26T20:44:08.739695+00:00"
     },
     "en": {
       "series_number": 5,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-26T01:47:16.880679+00:00"
+      "updated_at": "2026-12-26T20:44:08.695470+00:00"
     },
     "ja": {
       "series_number": 5,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-26T01:47:17.097707+00:00"
+      "updated_at": "2026-12-26T20:44:08.914181+00:00"
     },
     "ko": {
       "series_number": 5,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-26T01:47:17.137357+00:00"
+      "updated_at": "2026-12-26T20:44:08.957498+00:00"
     },
     "pt": {
       "series_number": 5,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-26T01:47:17.058106+00:00"
+      "updated_at": "2026-12-26T20:44:08.870369+00:00"
     },
     "fr": {
       "series_number": 5,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-26T01:47:17.018373+00:00"
+      "updated_at": "2026-12-26T20:44:08.827098+00:00"
     }
   },
   "published_slots": {},

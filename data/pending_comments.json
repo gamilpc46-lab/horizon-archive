@@ -26,6 +26,76 @@
       "publish_at_utc": "2026-12-26T22:30:00Z",
       "comment_text": "Pergunta rápida: o que mais te surpreendeu em Expansão da Nebulosa X1-Vortex? Siga a página para não perder a continuação!",
       "retry_count": 0
+    },
+    {
+      "id": "facebook_en_1491236319120399",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "1491236319120399",
+      "publish_at_utc": "2026-12-27T14:00:00Z",
+      "comment_text": "Quick question — what surprised you most about Rogue Planet Kinetic Energy? Follow Horizon Archive so you catch tomorrow's mystery!",
+      "retry_count": 0,
+      "post_id": "122113389183568246"
+    },
+    {
+      "id": "facebook_es_1516824147040677",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "1516824147040677",
+      "publish_at_utc": "2026-12-27T14:30:00Z",
+      "comment_text": "¿Crees que la física actual basta para explicar Energía cinética de planetas errantes, o falta algo enorme? ¡Cuéntanos tu teoría!",
+      "retry_count": 0,
+      "post_id": "122119498287551592"
+    },
+    {
+      "id": "facebook_de_1481925737444876",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "1481925737444876",
+      "publish_at_utc": "2026-12-27T08:00:00Z",
+      "comment_text": "Kurze Frage: Was hat dich an Irrer Riesenplanet rast durchs All am meisten überrascht? Folge der Seite für den nächsten Teil!",
+      "retry_count": 0,
+      "post_id": "122120382369554203"
+    },
+    {
+      "id": "facebook_fr_1753979333110046",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "1753979333110046",
+      "publish_at_utc": "2026-12-27T08:30:00Z",
+      "comment_text": "Petite question : qu'est-ce qui vous a le plus étonné dans Énergie cinétique des planètes orphelines ? Abonnez-vous pour la suite de l'enquête !",
+      "retry_count": 0,
+      "post_id": "122119175877560238"
+    },
+    {
+      "id": "facebook_pt_1505919258337658",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "1505919258337658",
+      "publish_at_utc": "2026-12-27T12:00:00Z",
+      "comment_text": "Você acha que a física atual explica Energia cinética de planetas errantes ou ainda falta algo gigante? Qual é o seu palpite?",
+      "retry_count": 0,
+      "post_id": "122117443065554752"
+    },
+    {
+      "id": "facebook_ja_1533900773139543",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1533900773139543",
+      "publish_at_utc": "2026-12-26T23:30:00Z",
+      "comment_text": "超高速放浪惑星の運動エネルギーにはまだ誰も説明できない謎が残っています。あなたの予想はどれですか？",
+      "retry_count": 0,
+      "post_id": "122118407919570875"
+    },
+    {
+      "id": "facebook_ko_1202596588866918",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "1202596588866918",
+      "publish_at_utc": "2026-12-27T00:00:00Z",
+      "comment_text": "유랑 행성의 운동 에너지와 성간 이동에는 아직도 풀리지 않은 부분이 남아 있습니다. 여러분의 생각은 어떤가요?",
+      "retry_count": 0,
+      "post_id": "122114353029570305"
     }
   ]
 }
