@@ -2317,6 +2317,62 @@
       "script_hash": "3d20ee806c2ca3739c4d1c8e381f695884de71f7c048f7d60a1ceb6c0b3c9e77",
       "video_type": "short",
       "created_at": "2026-12-25T19:12:34.415689+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-magnetar-spin-down",
+      "core_subject": "Magnetar rotational energy decay",
+      "title": "A Star Lost 90% of Its Energy in Seconds (Part 1/5)",
+      "script_hash": "56001f939e46f31cafd6bbdabac9fd4564580bd69c82867b71e105986feb888c",
+      "video_type": "short",
+      "created_at": "2026-12-26T00:18:23.470923+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-magnetar-spin-down",
+      "core_subject": "Magnetar rotational energy decay",
+      "title": "Esta estrella perdió toda su energía en un segundo (Parte 1/5)",
+      "script_hash": "56001f939e46f31cafd6bbdabac9fd4564580bd69c82867b71e105986feb888c",
+      "video_type": "short",
+      "created_at": "2026-12-26T00:18:23.510317+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-magnetar-spin-down",
+      "core_subject": "Magnetar rotational energy decay",
+      "title": "Toter Stern verliert 90% Energie in Sekunden (Teil 1/5)",
+      "script_hash": "56001f939e46f31cafd6bbdabac9fd4564580bd69c82867b71e105986feb888c",
+      "video_type": "short",
+      "created_at": "2026-12-26T00:18:23.544549+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-magnetar-spin-down",
+      "core_subject": "Magnetar rotational energy decay",
+      "title": "Une étoile a perdu 90% de son énergie en un clin d’œil (Partie 1/5)",
+      "script_hash": "56001f939e46f31cafd6bbdabac9fd4564580bd69c82867b71e105986feb888c",
+      "video_type": "short",
+      "created_at": "2026-12-26T00:18:23.579631+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-magnetar-spin-down",
+      "core_subject": "Magnetar rotational energy decay",
+      "title": "Uma estrela perdeu 90% da sua energia num piscar (Parte 1/5)",
+      "script_hash": "56001f939e46f31cafd6bbdabac9fd4564580bd69c82867b71e105986feb888c",
+      "video_type": "short",
+      "created_at": "2026-12-26T00:18:23.609644+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-magnetar-spin-down",
+      "core_subject": "Magnetar rotational energy decay",
+      "title": "物理法則の崩壊。一瞬で全エネルギーの90%を失った死んだ星 第1/5話",
+      "script_hash": "56001f939e46f31cafd6bbdabac9fd4564580bd69c82867b71e105986feb888c",
+      "video_type": "short",
+      "created_at": "2026-12-26T00:18:23.645533+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-magnetar-spin-down",
+      "core_subject": "Magnetar rotational energy decay",
+      "title": "단 몇 초 만에 소멸한 별, 불가능한 에너지 방출 (파트 1/5)",
+      "script_hash": "56001f939e46f31cafd6bbdabac9fd4564580bd69c82867b71e105986feb888c",
+      "video_type": "short",
+      "created_at": "2026-12-26T00:18:23.681734+00:00"
     }
   ],
   "used_media_ids": [
@@ -20561,6 +20617,69 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-rogue-magnetar-spin-down",
+      "title": "A Star Lost 90% of Its Energy in Seconds (Part 1/5)",
+      "script_hash": "56001f939e46f31cafd6bbdabac9fd4564580bd69c82867b71e105986feb888c",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_the-rogue-magnetar-spin-down.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "slot": "short2",
+        "duration": 53.5,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "A dead star just defied the known laws of thermodynamics by bleeding nearly all its rotational energy in a single heartbeat. This anomaly forces physicists to rethink the absolute limits of magnetic field strength in the vacuum of deep space.\n- Magnetar magnetic fields are 1 quadrillion times stronger than Earth's.\n- Rotational decay usually takes millions of years, not milliseconds.\n- The energy release matches the entire output of our Sun over a millennium.",
+          "hashtags": [
+            "#MagnetarMystery",
+            "#DeepSpaceAnomaly",
+            "#HorizonArchive",
+            "#CosmicPhysics",
+            "#DeadStar"
+          ],
+          "tags": [
+            "magnetar",
+            "neutron star",
+            "astrophysics",
+            "deep space",
+            "space mystery",
+            "stellar evolution",
+            "cosmic energy",
+            "scientific anomaly",
+            "horizon archive",
+            "high energy physics",
+            "pulsar decay",
+            "astronomy",
+            "space documentary",
+            "quantum magnetism",
+            "stellar explosion",
+            "physics paradox",
+            "unknown phenomenon",
+            "galaxy science",
+            "dark energy",
+            "space research"
+          ]
+        },
+        "facebook": {
+          "caption": "A dead star released a millennium of energy in the blink of an eye.\nPhysics says this transition is impossible, yet the data confirms it happened. What force could drain a magnetar's rotation that fast?"
+        }
+      },
+      "id": "7d5decc5fecbf65fb2abc2b2d728671a",
+      "created_at": "2026-12-26T00:18:23.720050+00:00",
+      "updated_at": "2026-12-26T01:47:17.154195+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -24501,45 +24620,45 @@
   "series_state": {
     "de": {
       "series_number": 5,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-25T20:51:25.182346+00:00"
+      "updated_at": "2026-12-26T01:47:16.959519+00:00"
     },
     "es": {
       "series_number": 5,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-25T20:51:25.149708+00:00"
+      "updated_at": "2026-12-26T01:47:16.920073+00:00"
     },
     "en": {
       "series_number": 5,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-25T20:51:25.116987+00:00"
+      "updated_at": "2026-12-26T01:47:16.880679+00:00"
     },
     "ja": {
       "series_number": 5,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-25T20:51:25.280972+00:00"
+      "updated_at": "2026-12-26T01:47:17.097707+00:00"
     },
     "ko": {
       "series_number": 5,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-25T20:51:25.313709+00:00"
+      "updated_at": "2026-12-26T01:47:17.137357+00:00"
     },
     "pt": {
       "series_number": 5,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-25T20:51:25.247755+00:00"
+      "updated_at": "2026-12-26T01:47:17.058106+00:00"
     },
     "fr": {
       "series_number": 5,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-25T20:51:25.214858+00:00"
+      "updated_at": "2026-12-26T01:47:17.018373+00:00"
     }
   },
   "published_slots": {},

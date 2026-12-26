@@ -49,6 +49,76 @@
       "comment_text": "Você acha que a física atual explica Ressurgimento vulcânico global de Vênus ou ainda falta algo gigante? Qual é o seu palpite?",
       "retry_count": 0,
       "post_id": "122117149521554752"
+    },
+    {
+      "id": "facebook_en_1236525159325445",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "1236525159325445",
+      "publish_at_utc": "2026-12-26T19:00:00Z",
+      "comment_text": "Quick question — what surprised you most about Magnetar rotational energy decay? Follow Horizon Archive so you catch tomorrow's mystery!",
+      "retry_count": 0,
+      "post_id": "122113130187568246"
+    },
+    {
+      "id": "facebook_es_2497282607467936",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "2497282607467936",
+      "publish_at_utc": "2026-12-26T19:30:00Z",
+      "comment_text": "Lo más loco de Decaimiento de energía rotacional de un magnetar es lo que aún nadie puede explicar — ¿tú qué opinas?",
+      "retry_count": 0,
+      "post_id": "122119227741551592"
+    },
+    {
+      "id": "facebook_de_1467670378416936",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "1467670378416936",
+      "publish_at_utc": "2026-12-26T13:00:00Z",
+      "comment_text": "Kurze Frage: Was hat dich an Toter Stern verliert 90% Energie in Sekunden am meisten überrascht? Folge der Seite für den nächsten Teil!",
+      "retry_count": 0,
+      "post_id": "122120142705554203"
+    },
+    {
+      "id": "facebook_fr_1842161440411120",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "1842161440411120",
+      "publish_at_utc": "2026-12-26T13:30:00Z",
+      "comment_text": "Pensez-vous que la physique actuelle suffit à expliquer Désintégration de l'énergie rotationnelle d'un magnétar ? Donnez votre avis !",
+      "retry_count": 0,
+      "post_id": "122118893475560238"
+    },
+    {
+      "id": "facebook_pt_1880435092996911",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "1880435092996911",
+      "publish_at_utc": "2026-12-26T17:00:00Z",
+      "comment_text": "Você acha que a física atual explica Uma estrela perdeu 90% da sua energia num piscar ou ainda falta algo gigante? Qual é o seu palpite?",
+      "retry_count": 0,
+      "post_id": "122117194497554752"
+    },
+    {
+      "id": "facebook_ja_1575002051124701",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1575002051124701",
+      "publish_at_utc": "2026-12-26T04:30:00Z",
+      "comment_text": "マグネターの回転エネルギー減衰にはまだ誰も説明できない謎が残っています。あなたの予想はどれですか？",
+      "retry_count": 0,
+      "post_id": "122118142857570875"
+    },
+    {
+      "id": "facebook_ko_1539020461446353",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "1539020461446353",
+      "publish_at_utc": "2026-12-26T05:00:00Z",
+      "comment_text": "마그네타 회전 에너지 급감 현상에는 아직도 풀리지 않은 부분이 남아 있습니다. 여러분의 생각은 어떤가요?",
+      "retry_count": 0,
+      "post_id": "122113991685570305"
     }
   ]
 }
