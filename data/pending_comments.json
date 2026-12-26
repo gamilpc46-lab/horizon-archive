@@ -99,6 +99,69 @@
       "comment_text": "Você acha que a física atual explica Uma estrela perdeu 90% da sua energia num piscar ou ainda falta algo gigante? Qual é o seu palpite?",
       "retry_count": 0,
       "post_id": "122117194497554752"
+    },
+    {
+      "id": "facebook_en_1215688770792422",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "1215688770792422",
+      "publish_at_utc": "2026-12-27T00:30:00Z",
+      "comment_text": "Wait till you see what scientists still can't explain about The X1-Vortex Nebula Expansion — what's your best guess?",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_es_3508179946030315",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "3508179946030315",
+      "publish_at_utc": "2026-12-27T01:00:00Z",
+      "comment_text": "Lo más loco de Nebulosa Vórtice-X1 es lo que aún nadie puede explicar — ¿tú qué opinas?",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_de_1591625586127344",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "1591625586127344",
+      "publish_at_utc": "2026-12-26T18:30:00Z",
+      "comment_text": "Kurze Frage: Was hat dich an Kosmische Leere rast mit Lichtgeschwindigkeit voran am meisten überrascht? Folge der Seite für den nächsten Teil!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_fr_1970479763667429",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "1970479763667429",
+      "publish_at_utc": "2026-12-26T19:00:00Z",
+      "comment_text": "Le plus fou avec L'expansion de la nébuleuse X1-Vortex, c'est ce qu'on ignore encore — quelle est votre théorie ?",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_pt_3029401074082470",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "3029401074082470",
+      "publish_at_utc": "2026-12-26T22:30:00Z",
+      "comment_text": "Pergunta rápida: o que mais te surpreendeu em Expansão da Nebulosa X1-Vortex? Siga a página para não perder a continuação!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ja_30346077351748853",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "30346077351748853",
+      "publish_at_utc": "2026-12-26T10:30:00Z",
+      "comment_text": "X1-Vortex星雲の異常膨張は今の物理学で説明できると思いますか？それとも未知の現象でしょうか？",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ko_1855254532289682",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "1855254532289682",
+      "publish_at_utc": "2026-12-26T11:00:00Z",
+      "comment_text": "짧은 질문 하나! X1-볼텍스 성운에서 가장 놀라웠던 점은 무엇인가요? 다음 편도 놓치지 않게 팔로우해 주세요!",
+      "retry_count": 0
     }
   ]
 }

@@ -97,6 +97,55 @@
       "bg_hash": "3bc2795ad214c908",
       "pixabay_id": "",
       "timestamp_utc": "2026-12-25T04:24:28Z"
+    },
+    {
+      "lang": "en",
+      "hook_text_norm": "void expanding fast",
+      "bg_hash": "420bcc765ae4155c",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-26T04:13:22Z"
+    },
+    {
+      "lang": "es",
+      "hook_text_norm": "devorando el espacio",
+      "bg_hash": "420bcc765ae4155c",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-26T04:35:00Z"
+    },
+    {
+      "lang": "de",
+      "hook_text_norm": "schwarze leere",
+      "bg_hash": "420bcc765ae4155c",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-26T04:51:52Z"
+    },
+    {
+      "lang": "fr",
+      "hook_text_norm": "vide expansion",
+      "bg_hash": "420bcc765ae4155c",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-26T05:04:23Z"
+    },
+    {
+      "lang": "pt",
+      "hook_text_norm": "vácuo impossível",
+      "bg_hash": "420bcc765ae4155c",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-26T05:18:44Z"
+    },
+    {
+      "lang": "ja",
+      "hook_text_norm": "消える銀河",
+      "bg_hash": "420bcc765ae4155c",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-26T05:38:54Z"
+    },
+    {
+      "lang": "ko",
+      "hook_text_norm": "멈추지 않는 공허",
+      "bg_hash": "420bcc765ae4155c",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-26T05:53:20Z"
     }
   ]
 }
