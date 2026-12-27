@@ -1,16 +1,6 @@
 {
   "comments": [
     {
-      "id": "facebook_en_1745939790876402",
-      "platform": "facebook",
-      "lang": "en",
-      "video_id": "1745939790876402",
-      "publish_at_utc": "2026-12-27T19:00:00Z",
-      "comment_text": "Quick question — what surprised you most about SDSS J1011+5442 Quasar Shutdown? Follow Horizon Archive so you catch tomorrow's mystery!",
-      "retry_count": 0,
-      "post_id": "122113451745568246"
-    },
-    {
       "id": "facebook_es_2434239590657371",
       "platform": "facebook",
       "lang": "es",
@@ -36,15 +26,6 @@
       "video_id": "1848307769790594",
       "publish_at_utc": "2026-12-28T01:00:00Z",
       "comment_text": "Pregunta rápida: ¿qué fue lo que más te sorprendió de La anomalía de masa gravitatoria bajo la cuenca Aitken? ¡Sigue la página para el próximo misterio!",
-      "retry_count": 0
-    },
-    {
-      "id": "facebook_fr_1175657575071457",
-      "platform": "facebook",
-      "lang": "fr",
-      "video_id": "1175657575071457",
-      "publish_at_utc": "2026-12-27T19:00:00Z",
-      "comment_text": "Petite question : qu'est-ce qui vous a le plus étonné dans Anomalie gravitationnelle cachée sous la surface de la Lune ? Abonnez-vous pour la suite de l'enquête !",
       "retry_count": 0
     },
     {
