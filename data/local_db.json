@@ -2485,6 +2485,62 @@
       "script_hash": "5d41ffdfb9f6e31c388c5be478f0b0db543d21d46a33f7b72e9b355dab8385ff",
       "video_type": "short",
       "created_at": "2026-12-26T19:14:17.214587+00:00"
+    },
+    {
+      "topic_slug": "quasars-shutdown-anomaly",
+      "core_subject": "SDSS J1011+5442 Quasar Shutdown",
+      "title": "100,000 Years of Fuel Vanished in 10 (Part 3/5)",
+      "script_hash": "1f1a9cab1eaff625eab0b7ed23656cf18632a5a62f398fa7429de454603b4f14",
+      "video_type": "short",
+      "created_at": "2026-12-27T00:30:09.894639+00:00"
+    },
+    {
+      "topic_slug": "quasars-shutdown-anomaly",
+      "core_subject": "SDSS J1011+5442 Quasar Shutdown",
+      "title": "El apagón galáctico imposible: SDSS J1011+5442 (Parte 3/5)",
+      "script_hash": "1f1a9cab1eaff625eab0b7ed23656cf18632a5a62f398fa7429de454603b4f14",
+      "video_type": "short",
+      "created_at": "2026-12-27T00:30:09.950518+00:00"
+    },
+    {
+      "topic_slug": "quasars-shutdown-anomaly",
+      "core_subject": "SDSS J1011+5442 Quasar Shutdown",
+      "title": "Kosmisches Rätsel: Galaxie plötzlich dunkel (Teil 3/5)",
+      "script_hash": "1f1a9cab1eaff625eab0b7ed23656cf18632a5a62f398fa7429de454603b4f14",
+      "video_type": "short",
+      "created_at": "2026-12-27T00:30:10.011614+00:00"
+    },
+    {
+      "topic_slug": "quasars-shutdown-anomaly",
+      "core_subject": "SDSS J1011+5442 Quasar Shutdown",
+      "title": "Ce quasar a défié les lois de la physique (Partie 3/5)",
+      "script_hash": "1f1a9cab1eaff625eab0b7ed23656cf18632a5a62f398fa7429de454603b4f14",
+      "video_type": "short",
+      "created_at": "2026-12-27T00:30:10.065838+00:00"
+    },
+    {
+      "topic_slug": "quasars-shutdown-anomaly",
+      "core_subject": "SDSS J1011+5442 Quasar Shutdown",
+      "title": "O Quasar que apagou: 100 mil anos em 10 anos (Parte 3/5)",
+      "script_hash": "1f1a9cab1eaff625eab0b7ed23656cf18632a5a62f398fa7429de454603b4f14",
+      "video_type": "short",
+      "created_at": "2026-12-27T00:30:10.122105+00:00"
+    },
+    {
+      "topic_slug": "quasars-shutdown-anomaly",
+      "core_subject": "SDSS J1011+5442 Quasar Shutdown",
+      "title": "10万年の燃料が10年で消失？宇宙の常識を覆す謎【第3/5話】",
+      "script_hash": "1f1a9cab1eaff625eab0b7ed23656cf18632a5a62f398fa7429de454603b4f14",
+      "video_type": "short",
+      "created_at": "2026-12-27T00:30:10.178030+00:00"
+    },
+    {
+      "topic_slug": "quasars-shutdown-anomaly",
+      "core_subject": "SDSS J1011+5442 Quasar Shutdown",
+      "title": "10만 년의 빛이 10년 만에 소멸? 블랙홀의 미스터리 (파트 3/5)",
+      "script_hash": "1f1a9cab1eaff625eab0b7ed23656cf18632a5a62f398fa7429de454603b4f14",
+      "video_type": "short",
+      "created_at": "2026-12-27T00:30:10.231075+00:00"
     }
   ],
   "used_media_ids": [
@@ -20918,6 +20974,64 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "quasars-shutdown-anomaly",
+      "title": "100,000 Years of Fuel Vanished in 10 (Part 3/5)",
+      "script_hash": "1f1a9cab1eaff625eab0b7ed23656cf18632a5a62f398fa7429de454603b4f14",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_quasars-shutdown-anomaly.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "slot": "short2",
+        "duration": 46.7,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "The supermassive black hole at the heart of SDSS J1011+5442 defied all laws of astrophysics by shutting down its engine. Its massive radiation output vanished in a single decade, a process physics predicts should take 100,000 years.",
+          "hashtags": [
+            "#Quasar",
+            "#BlackHole",
+            "#SDSSJ10115442",
+            "#Astrophysics",
+            "#CosmicMystery"
+          ],
+          "tags": [
+            "quasar shutdown",
+            "black hole mystery",
+            "SDSS J1011+5442",
+            "changing look quasar",
+            "supermassive black hole",
+            "deep space documentary",
+            "horizon archive",
+            "astronomy",
+            "space anomaly",
+            "galactic core",
+            "accretion disk",
+            "astrophysics mystery",
+            "cosmic evolution",
+            "telescope data",
+            "void"
+          ]
+        },
+        "facebook": {
+          "caption": "A galactic engine that should burn for eons just flickered out in a decade.\nPhysics says this is impossible, yet the data is undeniable."
+        }
+      },
+      "id": "625aea1c6339f2869112c677687dd59e",
+      "created_at": "2026-12-27T00:30:10.295622+00:00",
+      "updated_at": "2026-12-27T01:58:53.383585+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -24858,45 +24972,45 @@
   "series_state": {
     "de": {
       "series_number": 5,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-26T20:44:08.783640+00:00"
+      "updated_at": "2026-12-27T01:58:53.169540+00:00"
     },
     "es": {
       "series_number": 5,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-26T20:44:08.739695+00:00"
+      "updated_at": "2026-12-27T01:58:53.120669+00:00"
     },
     "en": {
       "series_number": 5,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-26T20:44:08.695470+00:00"
+      "updated_at": "2026-12-27T01:58:53.072462+00:00"
     },
     "ja": {
       "series_number": 5,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-26T20:44:08.914181+00:00"
+      "updated_at": "2026-12-27T01:58:53.314071+00:00"
     },
     "ko": {
       "series_number": 5,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-26T20:44:08.957498+00:00"
+      "updated_at": "2026-12-27T01:58:53.363106+00:00"
     },
     "pt": {
       "series_number": 5,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-26T20:44:08.870369+00:00"
+      "updated_at": "2026-12-27T01:58:53.265877+00:00"
     },
     "fr": {
       "series_number": 5,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-26T20:44:08.827098+00:00"
+      "updated_at": "2026-12-27T01:58:53.217557+00:00"
     }
   },
   "published_slots": {},
