@@ -2597,6 +2597,62 @@
       "script_hash": "db91f29cfac57d8f3aee0420a5f0da80b57c622828115f21223484c0b7924d45",
       "video_type": "long",
       "created_at": "2026-12-27T04:27:28.535196+00:00"
+    },
+    {
+      "topic_slug": "solar-flicker-anomaly",
+      "core_subject": "Solar Luminosity Fluctuations",
+      "title": "Sun Dimmed By 1% In Seconds (Part 4/5)",
+      "script_hash": "f619240ff1f4dd19edf5b383e1f83e17137bd4481a6b07230040944e786aa768",
+      "video_type": "short",
+      "created_at": "2026-12-27T19:15:36.501660+00:00"
+    },
+    {
+      "topic_slug": "solar-flicker-anomaly",
+      "core_subject": "Solar Luminosity Fluctuations",
+      "title": "El Sol perdió su brillo en segundos (Parte 4/5)",
+      "script_hash": "f619240ff1f4dd19edf5b383e1f83e17137bd4481a6b07230040944e786aa768",
+      "video_type": "short",
+      "created_at": "2026-12-27T19:15:36.526674+00:00"
+    },
+    {
+      "topic_slug": "solar-flicker-anomaly",
+      "core_subject": "Solar Luminosity Fluctuations",
+      "title": "Sonne wird plötzlich dunkel: Rätselhafter Einbruch (Teil 4/5)",
+      "script_hash": "f619240ff1f4dd19edf5b383e1f83e17137bd4481a6b07230040944e786aa768",
+      "video_type": "short",
+      "created_at": "2026-12-27T19:15:36.544904+00:00"
+    },
+    {
+      "topic_slug": "solar-flicker-anomaly",
+      "core_subject": "Solar Luminosity Fluctuations",
+      "title": "Le Soleil s'éteint soudainement ? (Partie 4/5)",
+      "script_hash": "f619240ff1f4dd19edf5b383e1f83e17137bd4481a6b07230040944e786aa768",
+      "video_type": "short",
+      "created_at": "2026-12-27T19:15:36.562878+00:00"
+    },
+    {
+      "topic_slug": "solar-flicker-anomaly",
+      "core_subject": "Solar Luminosity Fluctuations",
+      "title": "O Sol apagou? Queda de 1% em segundos (Parte 4/5)",
+      "script_hash": "f619240ff1f4dd19edf5b383e1f83e17137bd4481a6b07230040944e786aa768",
+      "video_type": "short",
+      "created_at": "2026-12-27T19:15:36.580583+00:00"
+    },
+    {
+      "topic_slug": "solar-flicker-anomaly",
+      "core_subject": "Solar Luminosity Fluctuations",
+      "title": "太陽が数秒で暗転？光量1%低下の謎 第4/5話",
+      "script_hash": "f619240ff1f4dd19edf5b383e1f83e17137bd4481a6b07230040944e786aa768",
+      "video_type": "short",
+      "created_at": "2026-12-27T19:15:36.598106+00:00"
+    },
+    {
+      "topic_slug": "solar-flicker-anomaly",
+      "core_subject": "Solar Luminosity Fluctuations",
+      "title": "태양 밝기가 순식간에 1% 줄었다? 미스터리한 암전 현상 (파트 4/5)",
+      "script_hash": "f619240ff1f4dd19edf5b383e1f83e17137bd4481a6b07230040944e786aa768",
+      "video_type": "short",
+      "created_at": "2026-12-27T19:15:36.615740+00:00"
     }
   ],
   "used_media_ids": [
@@ -21152,6 +21208,69 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "solar-flicker-anomaly",
+      "title": "Sun Dimmed By 1% In Seconds (Part 4/5)",
+      "script_hash": "f619240ff1f4dd19edf5b383e1f83e17137bd4481a6b07230040944e786aa768",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_solar-flicker-anomaly.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "slot": "short1",
+        "duration": 51.65,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "The Sun is not a constant engine of light; it undergoes inexplicable rapid dimming events that defy standard solar physics models. These sudden drops in total irradiance remain one of the most guarded mysteries in heliophysics.",
+          "hashtags": [
+            "#SolarMystery",
+            "#Heliophysics",
+            "#SunAnomaly",
+            "#HorizonArchive",
+            "#StellarPhysics"
+          ],
+          "tags": [
+            "solar luminosity",
+            "sun dimming",
+            "heliophysics",
+            "stellar mystery",
+            "space documentary",
+            "solar irradiance",
+            "astrophysics",
+            "star behavior",
+            "horizon archive",
+            "deep space",
+            "space science",
+            "solar cycle",
+            "photon flux",
+            "scientific mystery",
+            "astronomy",
+            "cosmic anomalies",
+            "stellar research",
+            "sun surface",
+            "plasma physics",
+            "space exploration"
+          ]
+        },
+        "facebook": {
+          "caption": "Our Sun just flickered, losing 1% of its total output in mere seconds.\nWhat massive force is capable of choking a star's light in an instant?"
+        }
+      },
+      "id": "ca158c9cd5946950ea597bb571c55f60",
+      "created_at": "2026-12-27T19:15:36.633950+00:00",
+      "updated_at": "2026-12-27T21:10:41.030455+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -25092,45 +25211,45 @@
   "series_state": {
     "de": {
       "series_number": 5,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-27T01:58:53.169540+00:00"
+      "updated_at": "2026-12-27T21:10:40.882802+00:00"
     },
     "es": {
       "series_number": 5,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-27T01:58:53.120669+00:00"
+      "updated_at": "2026-12-27T21:10:40.849546+00:00"
     },
     "en": {
       "series_number": 5,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-27T01:58:53.072462+00:00"
+      "updated_at": "2026-12-27T21:10:40.816318+00:00"
     },
     "ja": {
       "series_number": 5,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-27T01:58:53.314071+00:00"
+      "updated_at": "2026-12-27T21:10:40.983033+00:00"
     },
     "ko": {
       "series_number": 5,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-27T01:58:53.363106+00:00"
+      "updated_at": "2026-12-27T21:10:41.016372+00:00"
     },
     "pt": {
       "series_number": 5,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-27T01:58:53.265877+00:00"
+      "updated_at": "2026-12-27T21:10:40.949856+00:00"
     },
     "fr": {
       "series_number": 5,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-27T01:58:53.217557+00:00"
+      "updated_at": "2026-12-27T21:10:40.916158+00:00"
     }
   },
   "published_slots": {},

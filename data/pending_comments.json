@@ -26,6 +26,76 @@
       "publish_at_utc": "2026-12-27T22:30:00Z",
       "comment_text": "O mais impressionante sobre Massa de 3 bilhões de toneladas escondida dentro da Lua ainda está sem resposta — o que você acha que realmente aconteceu?",
       "retry_count": 0
+    },
+    {
+      "id": "facebook_en_1661516842328754",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "1661516842328754",
+      "publish_at_utc": "2026-12-28T14:00:00Z",
+      "comment_text": "Quick question — what surprised you most about Solar Luminosity Fluctuations? Follow Horizon Archive so you catch tomorrow's mystery!",
+      "retry_count": 0,
+      "post_id": "122113710783568246"
+    },
+    {
+      "id": "facebook_es_1174900608852232",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "1174900608852232",
+      "publish_at_utc": "2026-12-28T14:30:00Z",
+      "comment_text": "Lo más loco de El Sol perdió su brillo en segundos es lo que aún nadie puede explicar — ¿tú qué opinas?",
+      "retry_count": 0,
+      "post_id": "122119731951551592"
+    },
+    {
+      "id": "facebook_de_1708777107625392",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "1708777107625392",
+      "publish_at_utc": "2026-12-28T08:00:00Z",
+      "comment_text": "Das Verrückteste an Sonne wird plötzlich dunkel: Rätselhafter Einbruch ist noch völlig ungelöst — was ist deine Vermutung?",
+      "retry_count": 0,
+      "post_id": "122120666361554203"
+    },
+    {
+      "id": "facebook_fr_2611771059299813",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "2611771059299813",
+      "publish_at_utc": "2026-12-28T08:30:00Z",
+      "comment_text": "Petite question : qu'est-ce qui vous a le plus étonné dans Fluctuations de la luminosité solaire ? Abonnez-vous pour la suite de l'enquête !",
+      "retry_count": 0,
+      "post_id": "122119529397560238"
+    },
+    {
+      "id": "facebook_pt_2452764308893092",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "2452764308893092",
+      "publish_at_utc": "2026-12-28T12:00:00Z",
+      "comment_text": "Pergunta rápida: o que mais te surpreendeu em Flutuações na luminosidade solar? Siga a página para não perder a continuação!",
+      "retry_count": 0,
+      "post_id": "122117723337554752"
+    },
+    {
+      "id": "facebook_ja_1463856015735970",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1463856015735970",
+      "publish_at_utc": "2026-12-27T23:30:00Z",
+      "comment_text": "太陽光度変動にはまだ誰も説明できない謎が残っています。あなたの予想はどれですか？",
+      "retry_count": 0,
+      "post_id": "122118739647570875"
+    },
+    {
+      "id": "facebook_ko_2245399192714838",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "2245399192714838",
+      "publish_at_utc": "2026-12-28T00:00:00Z",
+      "comment_text": "태양 광도 변동 및 이상 현상에는 아직도 풀리지 않은 부분이 남아 있습니다. 여러분의 생각은 어떤가요?",
+      "retry_count": 0,
+      "post_id": "122114691867570305"
     }
   ]
 }
