@@ -146,6 +146,55 @@
       "bg_hash": "420bcc765ae4155c",
       "pixabay_id": "",
       "timestamp_utc": "2026-12-26T05:53:20Z"
+    },
+    {
+      "lang": "en",
+      "hook_text_norm": "hidden lunar mass",
+      "bg_hash": "99172a628adefccd",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-27T04:03:39Z"
+    },
+    {
+      "lang": "es",
+      "hook_text_norm": "anomalía gigante",
+      "bg_hash": "99172a628adefccd",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-27T04:10:57Z"
+    },
+    {
+      "lang": "de",
+      "hook_text_norm": "geheimnis im mond",
+      "bg_hash": "99172a628adefccd",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-27T04:12:09Z"
+    },
+    {
+      "lang": "fr",
+      "hook_text_norm": "secret lunaire",
+      "bg_hash": "99172a628adefccd",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-27T04:15:58Z"
+    },
+    {
+      "lang": "pt",
+      "hook_text_norm": "massa oculta lunar",
+      "bg_hash": "99172a628adefccd",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-27T04:17:21Z"
+    },
+    {
+      "lang": "ja",
+      "hook_text_norm": "月の地下に 眠る巨体",
+      "bg_hash": "99172a628adefccd",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-27T04:21:00Z"
+    },
+    {
+      "lang": "ko",
+      "hook_text_norm": "달 속의 거대 질량",
+      "bg_hash": "99172a628adefccd",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-27T04:24:06Z"
     }
   ]
 }

@@ -99,6 +99,69 @@
       "comment_text": "Você acha que a física atual explica O desligamento do Quasar SDSS J1011+5442 ou ainda falta algo gigante? Qual é o seu palpite?",
       "retry_count": 0,
       "post_id": "122117492343554752"
+    },
+    {
+      "id": "facebook_en_1187984973861550",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "1187984973861550",
+      "publish_at_utc": "2026-12-28T00:30:00Z",
+      "comment_text": "Wait till you see what scientists still can't explain about Hidden dense mass buried beneath the lunar surface — what's your best guess?",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_es_1848307769790594",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "1848307769790594",
+      "publish_at_utc": "2026-12-28T01:00:00Z",
+      "comment_text": "Pregunta rápida: ¿qué fue lo que más te sorprendió de La anomalía de masa gravitatoria bajo la cuenca Aitken? ¡Sigue la página para el próximo misterio!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_de_2243313496609831",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "2243313496609831",
+      "publish_at_utc": "2026-12-27T18:30:00Z",
+      "comment_text": "Kurze Frage: Was hat dich an Massenhafte Anomalie im Mondinneren entdeckt am meisten überrascht? Folge der Seite für den nächsten Teil!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_fr_1175657575071457",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "1175657575071457",
+      "publish_at_utc": "2026-12-27T19:00:00Z",
+      "comment_text": "Petite question : qu'est-ce qui vous a le plus étonné dans Anomalie gravitationnelle cachée sous la surface de la Lune ? Abonnez-vous pour la suite de l'enquête !",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_pt_1155172627315636",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "1155172627315636",
+      "publish_at_utc": "2026-12-27T22:30:00Z",
+      "comment_text": "O mais impressionante sobre Massa de 3 bilhões de toneladas escondida dentro da Lua ainda está sem resposta — o que você acha que realmente aconteceu?",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ja_1585040783552715",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1585040783552715",
+      "publish_at_utc": "2026-12-27T10:30:00Z",
+      "comment_text": "月の地下に潜む超高密度質量異常（マスコン）にはまだ誰も説明できない謎が残っています。あなたの予想はどれですか？",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ko_1707889344079070",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "1707889344079070",
+      "publish_at_utc": "2026-12-27T11:00:00Z",
+      "comment_text": "짧은 질문 하나! 달 지하 중력 이상 현상에서 가장 놀라웠던 점은 무엇인가요? 다음 편도 놓치지 않게 팔로우해 주세요!",
+      "retry_count": 0
     }
   ]
 }

@@ -2541,6 +2541,62 @@
       "script_hash": "1f1a9cab1eaff625eab0b7ed23656cf18632a5a62f398fa7429de454603b4f14",
       "video_type": "short",
       "created_at": "2026-12-27T00:30:10.231075+00:00"
+    },
+    {
+      "topic_slug": "chandra-basin-lunar-gravity-anomaly",
+      "core_subject": "Hidden dense mass buried beneath the lunar surface",
+      "title": "A 3-Billion-Ton Mass Is Hidden Inside The Moon",
+      "script_hash": "db91f29cfac57d8f3aee0420a5f0da80b57c622828115f21223484c0b7924d45",
+      "video_type": "long",
+      "created_at": "2026-12-27T04:27:28.177655+00:00"
+    },
+    {
+      "topic_slug": "chandra-basin-lunar-gravity-anomaly",
+      "core_subject": "Hidden dense mass buried beneath the lunar surface",
+      "title": "Hay algo masivo oculto bajo la superficie de la Luna",
+      "script_hash": "db91f29cfac57d8f3aee0420a5f0da80b57c622828115f21223484c0b7924d45",
+      "video_type": "long",
+      "created_at": "2026-12-27T04:27:28.238448+00:00"
+    },
+    {
+      "topic_slug": "chandra-basin-lunar-gravity-anomaly",
+      "core_subject": "Hidden dense mass buried beneath the lunar surface",
+      "title": "Massenhafte Anomalie im Mondinneren entdeckt",
+      "script_hash": "db91f29cfac57d8f3aee0420a5f0da80b57c622828115f21223484c0b7924d45",
+      "video_type": "long",
+      "created_at": "2026-12-27T04:27:28.293997+00:00"
+    },
+    {
+      "topic_slug": "chandra-basin-lunar-gravity-anomaly",
+      "core_subject": "Hidden dense mass buried beneath the lunar surface",
+      "title": "Une masse de 3 milliards de tonnes cachée dans la Lune",
+      "script_hash": "db91f29cfac57d8f3aee0420a5f0da80b57c622828115f21223484c0b7924d45",
+      "video_type": "long",
+      "created_at": "2026-12-27T04:27:28.350001+00:00"
+    },
+    {
+      "topic_slug": "chandra-basin-lunar-gravity-anomaly",
+      "core_subject": "Hidden dense mass buried beneath the lunar surface",
+      "title": "Massa de 3 bilhões de toneladas escondida dentro da Lua",
+      "script_hash": "db91f29cfac57d8f3aee0420a5f0da80b57c622828115f21223484c0b7924d45",
+      "video_type": "long",
+      "created_at": "2026-12-27T04:27:28.403179+00:00"
+    },
+    {
+      "topic_slug": "chandra-basin-lunar-gravity-anomaly",
+      "core_subject": "Hidden dense mass buried beneath the lunar surface",
+      "title": "月の深部に眠る「30億トンの超巨大質量」が科学界を震撼させている",
+      "script_hash": "db91f29cfac57d8f3aee0420a5f0da80b57c622828115f21223484c0b7924d45",
+      "video_type": "long",
+      "created_at": "2026-12-27T04:27:28.456033+00:00"
+    },
+    {
+      "topic_slug": "chandra-basin-lunar-gravity-anomaly",
+      "core_subject": "Hidden dense mass buried beneath the lunar surface",
+      "title": "달 내부에 숨겨진 30억 톤 거대 질량의 정체",
+      "script_hash": "db91f29cfac57d8f3aee0420a5f0da80b57c622828115f21223484c0b7924d45",
+      "video_type": "long",
+      "created_at": "2026-12-27T04:27:28.535196+00:00"
     }
   ],
   "used_media_ids": [
@@ -21032,6 +21088,70 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "chandra-basin-lunar-gravity-anomaly",
+      "title": "A 3-Billion-Ton Mass Is Hidden Inside The Moon",
+      "script_hash": "db91f29cfac57d8f3aee0420a5f0da80b57c622828115f21223484c0b7924d45",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_chandra-basin-lunar-gravity-anomaly.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_chandra-basin-lunar-gravity-anomaly_en.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "medium",
+        "region": "all",
+        "duration": 510.756666,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Deep beneath the desolate surface of the Earth's natural satellite lies a gravitational anomaly of impossible proportions. Spanning hundreds of kilometers, an invisible, hyper-dense mass warps space-time and distorts orbital trajectories, defying all standard models of planetary formation and geological cooling.\n\nOrbiting spacecraft have mapped the sheer magnitude of this subterranean density spike, revealing a colossal metal-rich or ultra-dense structure locked away beneath centuries of basaltic rock. How such a massive formation settled into the lunar crust without obliterating the surrounding basin remains one of planetary science's greatest unsolved riddles.\n\nJoin Horizon Archive as we investigate the hidden physics of lunar gravity anomalies, examining isotopic signatures, crustal thickness models, and the strange mechanics of dead worlds that refuse to remain geologically static.",
+          "hashtags": [
+            "#LunarAnomaly",
+            "#SpaceDocumentary",
+            "#Astrophysics",
+            "#HorizonArchive",
+            "#PlanetaryScience"
+          ],
+          "tags": [
+            "lunar gravity anomaly",
+            "moon mass concentration",
+            "space documentary",
+            "astrophysics",
+            "horizon archive",
+            "planetary geology",
+            "moon mystery",
+            "subsurface density",
+            "space science",
+            "orbit mechanics",
+            "crustal anomalies",
+            "lunar formation",
+            "gravity mapping",
+            "apollo data",
+            "gravitational pull",
+            "silent cosmos",
+            "unseen mass",
+            "cosmic archive",
+            "deep space",
+            "science documentary"
+          ]
+        },
+        "facebook": {
+          "caption": "An invisible three-billion-ton mass is warping gravity deep beneath the quiet, dusty surface of the Moon. Instruments in orbit continue to register an inexplicable pull that defies standard geological models of planetary cooling and impact craters. What could possibly be buried down there in the dark? #LunarAnomaly #SpaceDocumentary #HorizonArchive"
+        }
+      },
+      "id": "01cee54d6957a5755f904894ad010ddf",
+      "created_at": "2026-12-27T04:27:28.591079+00:00",
+      "updated_at": "2026-12-27T06:00:11.685851+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
