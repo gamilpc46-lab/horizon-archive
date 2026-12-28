@@ -2653,6 +2653,62 @@
       "script_hash": "f619240ff1f4dd19edf5b383e1f83e17137bd4481a6b07230040944e786aa768",
       "video_type": "short",
       "created_at": "2026-12-27T19:15:36.615740+00:00"
+    },
+    {
+      "topic_slug": "interstellar-diamond-rain",
+      "core_subject": "Neptune Diamond Precipitation",
+      "title": "Neptune’s Raining Diamonds: A Million Carats Daily (Part 5/5)",
+      "script_hash": "369e662ae0854f05d695daf8d51508840a76e533f25670393f22f10a38332f90",
+      "video_type": "short",
+      "created_at": "2026-12-28T00:12:55.684823+00:00"
+    },
+    {
+      "topic_slug": "interstellar-diamond-rain",
+      "core_subject": "Neptune Diamond Precipitation",
+      "title": "Millones de quilates cayendo del cielo: Parte 5/5",
+      "script_hash": "369e662ae0854f05d695daf8d51508840a76e533f25670393f22f10a38332f90",
+      "video_type": "short",
+      "created_at": "2026-12-28T00:12:55.729366+00:00"
+    },
+    {
+      "topic_slug": "interstellar-diamond-rain",
+      "core_subject": "Neptune Diamond Precipitation",
+      "title": "Diamanten-Regen auf Neptun: Der Schatz im All (Teil 5/5)",
+      "script_hash": "369e662ae0854f05d695daf8d51508840a76e533f25670393f22f10a38332f90",
+      "video_type": "short",
+      "created_at": "2026-12-28T00:12:55.773608+00:00"
+    },
+    {
+      "topic_slug": "interstellar-diamond-rain",
+      "core_subject": "Neptune Diamond Precipitation",
+      "title": "Pluie de diamants sur Neptune : le mystère des abysses (Partie 5/5)",
+      "script_hash": "369e662ae0854f05d695daf8d51508840a76e533f25670393f22f10a38332f90",
+      "video_type": "short",
+      "created_at": "2026-12-28T00:12:55.819877+00:00"
+    },
+    {
+      "topic_slug": "interstellar-diamond-rain",
+      "core_subject": "Neptune Diamond Precipitation",
+      "title": "Chuva de Diamantes em Netuno: O Tesouro Perdido (Parte 5/5)",
+      "script_hash": "369e662ae0854f05d695daf8d51508840a76e533f25670393f22f10a38332f90",
+      "video_type": "short",
+      "created_at": "2026-12-28T00:12:55.863730+00:00"
+    },
+    {
+      "topic_slug": "interstellar-diamond-rain",
+      "core_subject": "Neptune Diamond Precipitation",
+      "title": "空から宝石が降り注ぐ？海王星の深部で起きる驚異の現象 第5/5話",
+      "script_hash": "369e662ae0854f05d695daf8d51508840a76e533f25670393f22f10a38332f90",
+      "video_type": "short",
+      "created_at": "2026-12-28T00:12:55.901859+00:00"
+    },
+    {
+      "topic_slug": "interstellar-diamond-rain",
+      "core_subject": "Neptune Diamond Precipitation",
+      "title": "해성처럼 쏟아지는 다이아몬드 폭풍, 그 끝은? 파트 5/5",
+      "script_hash": "369e662ae0854f05d695daf8d51508840a76e533f25670393f22f10a38332f90",
+      "video_type": "short",
+      "created_at": "2026-12-28T00:12:55.939714+00:00"
     }
   ],
   "used_media_ids": [
@@ -21271,6 +21327,69 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "interstellar-diamond-rain",
+      "title": "Neptune’s Raining Diamonds: A Million Carats Daily (Part 5/5)",
+      "script_hash": "369e662ae0854f05d695daf8d51508840a76e533f25670393f22f10a38332f90",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_interstellar-diamond-rain.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "slot": "short2",
+        "duration": 50.88,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Deep beneath Neptune's swirling blue atmosphere, extreme pressure forces carbon into solid, glittering crystal structures. This planetary-scale phenomenon creates a diamond rain that cascades toward the planet's core.\n* Carbon atoms collapse under 500 gigapascals of pressure.\n* Diamonds grow into massive, dense shards within the mantle.\n* This process releases immense heat, fueling Neptune's internal energy.",
+          "hashtags": [
+            "#NeptuneMystery",
+            "#DiamondRain",
+            "#PlanetaryScience",
+            "#SpaceDiscovery",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "Neptune diamond rain",
+            "planetary science",
+            "exoplanet geology",
+            "deep space mystery",
+            "carbon crystallization",
+            "astrophysics",
+            "gas giant interior",
+            "horizon archive",
+            "extreme physics",
+            "space documentary",
+            "solar system anomalies",
+            "planetary core",
+            "high pressure physics",
+            "neptune atmosphere",
+            "diamond core",
+            "cosmic phenomena",
+            "space exploration",
+            "science facts",
+            "astronomy",
+            "physics mystery"
+          ]
+        },
+        "facebook": {
+          "caption": "It rains solid diamonds on Neptune, and they are falling right now.\nWhat happens when these crystals finally hit the planet's core?"
+        }
+      },
+      "id": "ff4b976a787c54387b3ab27afdccc209",
+      "created_at": "2026-12-28T00:12:55.976109+00:00",
+      "updated_at": "2026-12-28T01:40:47.793790+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -25210,46 +25329,46 @@
   },
   "series_state": {
     "de": {
-      "series_number": 5,
-      "next_part": 5,
+      "series_number": 6,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-27T21:10:40.882802+00:00"
+      "updated_at": "2026-12-28T01:40:47.576063+00:00"
     },
     "es": {
-      "series_number": 5,
-      "next_part": 5,
+      "series_number": 6,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-27T21:10:40.849546+00:00"
+      "updated_at": "2026-12-28T01:40:47.527853+00:00"
     },
     "en": {
-      "series_number": 5,
-      "next_part": 5,
+      "series_number": 6,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-27T21:10:40.816318+00:00"
+      "updated_at": "2026-12-28T01:40:47.479036+00:00"
     },
     "ja": {
-      "series_number": 5,
-      "next_part": 5,
+      "series_number": 6,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-27T21:10:40.983033+00:00"
+      "updated_at": "2026-12-28T01:40:47.723731+00:00"
     },
     "ko": {
-      "series_number": 5,
-      "next_part": 5,
+      "series_number": 6,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-27T21:10:41.016372+00:00"
+      "updated_at": "2026-12-28T01:40:47.772817+00:00"
     },
     "pt": {
-      "series_number": 5,
-      "next_part": 5,
+      "series_number": 6,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-27T21:10:40.949856+00:00"
+      "updated_at": "2026-12-28T01:40:47.674768+00:00"
     },
     "fr": {
-      "series_number": 5,
-      "next_part": 5,
+      "series_number": 6,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-27T21:10:40.916158+00:00"
+      "updated_at": "2026-12-28T01:40:47.625663+00:00"
     }
   },
   "published_slots": {},
