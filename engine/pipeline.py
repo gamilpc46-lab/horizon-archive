@@ -459,7 +459,7 @@ class VideoPipeline:
                         chan_prof.get("voice"),
                         SHORTS_MIN_DUR,
                         SHORTS_MAX_DUR,
-                        target_match_dur=max(45.0, min(en_dur + 4.0, 72.0)),
+                        target_match_dur=max(42.0, min(en_dur + 2.0, 56.0)),
                     )
 
                 l_dur = max(SHORTS_MIN_DUR, min(SHORTS_MAX_DUR, l_dur))
@@ -474,7 +474,7 @@ class VideoPipeline:
                 audio_mixer.mix_scene_audio(l_voice, l_scenes, l_scene_durs, l_mixed, lang=lang)
 
                 badge = pkg_script.get("series_badge") if slot != "short3" else None
-                hook_txt = pkg_script.get("hook_text") or " ".join((pkg_script.get("title") or "").split()[:5])
+                hook_txt = pkg_script.get("hook_text") or " ".join((pkg_script.get("core_subject") or pkg_script.get("title") or "").split()[:4])
                 l_mp4 = video_composer.compose_final_video(
                     rendered_clips, l_mixed, l_ass, l_dur, l_out, is_shorts=True, lang=lang, series_badge=badge, hook_text=hook_txt
                 )

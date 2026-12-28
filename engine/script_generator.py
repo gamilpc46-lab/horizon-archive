@@ -484,7 +484,7 @@ class ScriptGenerator:
         lang: str = "en",
     ) -> Dict[str, Any]:
         """
-        Generates a 9:16 Shorts script (40-58 seconds, 115-145 words) across 11-14 rapid visual scenes
+        Generates a 9:16 Shorts script (42-56 seconds sweet spot, 98-120 words) across 10-12 rapid visual scenes
         with a 5-part numbered mini-series structure, myth-busting 1.5s scroll-stopping hook,
         on-screen visual proof telemetry (motion_type/visual_stat), 2s cliffhanger CTA,
         and dynamic topic-specific hashtags.
@@ -526,7 +526,7 @@ NICHE: Mind-blowing, verified scientific mysteries in Deep Space, Deep Ocean Tre
 
 VIRAL SHORTS RETENTION RULES:
 1. STRICT NO-HUMAN INANIMATE VISUALS: ZERO humans, ZERO women, men, children, faces, portraits, hands, or animals, ZERO instruments. ONLY galaxies, stars, black holes, ocean depths, volcanoes, glaciers, desert monoliths, ancient stone ruins, museum artifacts, antique clockwork gears.
-2. WORD COUNT, NARRATIVE ARC & FAST SCENE CUTS: Total narration across all scenes MUST be strictly 115 to 145 words (~42-55 seconds spoken — NEVER under 40s or over 58s). Split into 11 to 14 ultra-fast-paced scenes (~9-11 words each, every 3-4 seconds the visual changes!) following a continuous cause-and-effect puzzle ("Common myth or question -> surprising twist -> visual scale/data proof -> jaw-dropping payoff").
+2. WORD COUNT, NARRATIVE ARC & FAST SCENE CUTS: Total narration across all scenes MUST be strictly 98 to 120 words (~42-54 seconds spoken — the viral retention sweet spot). Split into 10 to 12 ultra-fast-paced scenes (~9-10 words each, every 3-4 seconds the visual changes!) following a continuous cause-and-effect puzzle ("Common myth or question -> surprising twist -> visual scale/data proof -> jaw-dropping payoff").
 3. COLD-OPEN 1.5s-3s PATTERN-INTERRUPT HOOK: Scene 1 MUST start IMMEDIATELY in the first 1.5 to 3 seconds with a bold Pattern Interrupt — a shocking contradiction ("Everyone thinks X — actually, that's wrong"), an unbelievable verified number, or a high-stakes question. STRICTLY BAN generic intros like "Welcome back", "Today we will talk about", "In this video", "Have you ever wondered".
 4. ON-SCREEN VISUAL PROOF (HUD TELEMETRY): On 4 to 6 key scenes, include `motion_type` ("counter", "orbital", "scale_bar", or "timeline"), a short universal `visual_stat` (numbers/units like "40B SUNS", "200 km/s", "96% -> 0%", "+12h 31m"), and a 1-3 word `callout_label` so viewers see live animated numbers and diagrams proving every claim! For remaining scenes set `motion_type: "cinematic"`.
 5. SMOOTH LOOP / RE-WATCH CLOSING: End the final scene with a smooth loop-back sentence or thought-provoking twist/question connecting naturally back to Scene 1's opening premise (NOT spammy "comment below" / "like and subscribe" bait) so viewers re-watch or comment naturally.
@@ -541,7 +541,7 @@ VIRAL SHORTS RETENTION RULES:
 10. FORBIDDEN PREVIOUS TOPICS (NEVER REPEAT OR EXCEED 65% SIMILARITY WITH ANY OF THESE):
 {forbidden_str}
 
-{"CUSTOM TOPIC REQUEST: " + custom_topic if custom_topic else ("Pick the core mystery from the Daily Long Video Teaser directive above." if linked_long_video else "Pick a fresh, jaw-dropping scientific mystery completely distinct from the forbidden list.")}
+{"CUSTOM TOPIC REQUEST: " + custom_topic if custom_topic else ("Pick the core mystery from the Daily Long Video Teaser directive above." if linked_long_video else "Pick a MASS-APPEAL, jaw-dropping cosmic, ocean, or physics mystery that everyday viewers instantly understand (avoid dry academic catalog jargon) and completely distinct from the forbidden list.")}
 
 Return a valid JSON object matching this structure (CRITICAL: output actual documentary narration and scenes data, NEVER a schema definition):
 {{
@@ -577,7 +577,7 @@ Return a valid JSON object matching this structure (CRITICAL: output actual docu
 }}
 Allowed sfx_theme values: "ocean", "space", "wind", "rain".
 Allowed motion_type values: "counter", "orbital", "scale_bar", "timeline", "cinematic".
-Ensure 11 to 14 scenes total and 115 to 145 narration words total.
+Ensure 10 to 12 scenes total and 98 to 120 narration words total.
 """
         result = self._call_gemini(prompt, max_tokens=4096)
 
@@ -678,7 +678,7 @@ RULES:
 11. FORBIDDEN TOPICS (NEVER REPEAT OR EXCEED 65% SIMILARITY WITH ANY OF THESE):
 {forbidden_str}
 
-{"CUSTOM TOPIC: " + custom_topic if custom_topic else "Pick an extraordinary evergreen scientific mystery."}
+{"CUSTOM TOPIC: " + custom_topic if custom_topic else "Pick a MASS-APPEAL, awe-inspiring cosmic, ocean, or physics mystery that general audiences instantly click on (avoid dry academic catalog jargon)."}
 
 Return valid JSON:
 {{
