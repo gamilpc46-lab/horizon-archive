@@ -2765,6 +2765,62 @@
       "script_hash": "e2430a73f5d5f3489fd350b1f544af9cc82cf153b0e17f8611729ab78468af28",
       "video_type": "long",
       "created_at": "2026-12-28T05:42:13.980264+00:00"
+    },
+    {
+      "topic_slug": "saturn-ring-instability",
+      "core_subject": "Saturn Ring Decay",
+      "title": "Saturn Is Losing Its Rings: 2,000 Pounds Per Second (Part 1/5)",
+      "script_hash": "c160d89726381d4afc115d998dcf5c0a6a6a60028b6b44db617b999c24031134",
+      "video_type": "short",
+      "created_at": "2026-12-28T19:12:59.720726+00:00"
+    },
+    {
+      "topic_slug": "saturn-ring-instability",
+      "core_subject": "Saturn Ring Decay",
+      "title": "Saturno se queda sin anillos: El colapso final (Parte 1/5)",
+      "script_hash": "c160d89726381d4afc115d998dcf5c0a6a6a60028b6b44db617b999c24031134",
+      "video_type": "short",
+      "created_at": "2026-12-28T19:12:59.790994+00:00"
+    },
+    {
+      "topic_slug": "saturn-ring-instability",
+      "core_subject": "Saturn Ring Decay",
+      "title": "Saturns Ringe verschwinden: Ein kosmisches Ende? (Teil 1/5)",
+      "script_hash": "c160d89726381d4afc115d998dcf5c0a6a6a60028b6b44db617b999c24031134",
+      "video_type": "short",
+      "created_at": "2026-12-28T19:12:59.854752+00:00"
+    },
+    {
+      "topic_slug": "saturn-ring-instability",
+      "core_subject": "Saturn Ring Decay",
+      "title": "Saturne perd ses anneaux : une fin inéluctable ? (Partie 1/5)",
+      "script_hash": "c160d89726381d4afc115d998dcf5c0a6a6a60028b6b44db617b999c24031134",
+      "video_type": "short",
+      "created_at": "2026-12-28T19:12:59.897071+00:00"
+    },
+    {
+      "topic_slug": "saturn-ring-instability",
+      "core_subject": "Saturn Ring Decay",
+      "title": "Os anéis de Saturno estão sumindo: O fim de um gigante (Parte 1/5)",
+      "script_hash": "c160d89726381d4afc115d998dcf5c0a6a6a60028b6b44db617b999c24031134",
+      "video_type": "short",
+      "created_at": "2026-12-28T19:12:59.941126+00:00"
+    },
+    {
+      "topic_slug": "saturn-ring-instability",
+      "core_subject": "Saturn Ring Decay",
+      "title": "土の輪が消える？毎秒900kgの氷の雨が降る理由 第1/5話",
+      "script_hash": "c160d89726381d4afc115d998dcf5c0a6a6a60028b6b44db617b999c24031134",
+      "video_type": "short",
+      "created_at": "2026-12-28T19:12:59.985922+00:00"
+    },
+    {
+      "topic_slug": "saturn-ring-instability",
+      "core_subject": "Saturn Ring Decay",
+      "title": "사라지는 토성의 고리, 초당 900kg 낙하 중 파트 1/5",
+      "script_hash": "c160d89726381d4afc115d998dcf5c0a6a6a60028b6b44db617b999c24031134",
+      "video_type": "short",
+      "created_at": "2026-12-28T19:13:00.047978+00:00"
     }
   ],
   "used_media_ids": [
@@ -21510,6 +21566,69 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "saturn-ring-instability",
+      "title": "Saturn Is Losing Its Rings: 2,000 Pounds Per Second (Part 1/5)",
+      "script_hash": "c160d89726381d4afc115d998dcf5c0a6a6a60028b6b44db617b999c24031134",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_saturn-ring-instability.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "slot": "short1",
+        "duration": 50.02,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Saturn's iconic rings are vanishing into the planet's atmosphere at an alarming rate. Discover why this celestial architecture is destined to disappear forever.\n* Rings lose 10,000 kilograms of mass every single second.\n* Gravity pulls icy debris into the planet's equatorial clouds.\n* The entire ring system may be gone in 100 million years.",
+          "hashtags": [
+            "#SaturnRings",
+            "#SpaceMystery",
+            "#PlanetaryScience",
+            "#CosmicDecay",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "saturn",
+            "ring system",
+            "astronomy",
+            "space documentary",
+            "solar system",
+            "planetary rings",
+            "horizon archive",
+            "space mysteries",
+            "astrophysics",
+            "cassini mission",
+            "gas giant",
+            "cosmic science",
+            "space exploration",
+            "orbital mechanics",
+            "science facts",
+            "universe",
+            "planetary science",
+            "saturn rings disappearing",
+            "space phenomena",
+            "physics"
+          ]
+        },
+        "facebook": {
+          "caption": "Saturn’s iconic rings are actively raining down into the planet’s atmosphere right now.\nIs this a temporary cosmic phase, or are we witnessing the final collapse of a solar system wonder?"
+        }
+      },
+      "id": "c9e60a849ad7ca1632a468faa2f4215d",
+      "created_at": "2026-12-28T19:13:00.105815+00:00",
+      "updated_at": "2026-12-28T20:29:36.160075+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -25450,45 +25569,45 @@
   "series_state": {
     "de": {
       "series_number": 6,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-28T01:40:47.576063+00:00"
+      "updated_at": "2026-12-28T20:29:35.943299+00:00"
     },
     "es": {
       "series_number": 6,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-28T01:40:47.527853+00:00"
+      "updated_at": "2026-12-28T20:29:35.894159+00:00"
     },
     "en": {
       "series_number": 6,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-28T01:40:47.479036+00:00"
+      "updated_at": "2026-12-28T20:29:35.845550+00:00"
     },
     "ja": {
       "series_number": 6,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-28T01:40:47.723731+00:00"
+      "updated_at": "2026-12-28T20:29:36.090135+00:00"
     },
     "ko": {
       "series_number": 6,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-28T01:40:47.772817+00:00"
+      "updated_at": "2026-12-28T20:29:36.139225+00:00"
     },
     "pt": {
       "series_number": 6,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-28T01:40:47.674768+00:00"
+      "updated_at": "2026-12-28T20:29:36.040990+00:00"
     },
     "fr": {
       "series_number": 6,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-28T01:40:47.625663+00:00"
+      "updated_at": "2026-12-28T20:29:35.991968+00:00"
     }
   },
   "published_slots": {},

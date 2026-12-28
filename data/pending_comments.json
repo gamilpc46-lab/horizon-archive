@@ -26,6 +26,76 @@
       "publish_at_utc": "2026-12-28T22:30:00Z",
       "comment_text": "Pergunta rápida: o que mais te surpreendeu em Dinâmica de Fratura Quântica em Pulsares? Siga a página para não perder a continuação!",
       "retry_count": 0
+    },
+    {
+      "id": "facebook_en_4133516133457289",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "4133516133457289",
+      "publish_at_utc": "2026-12-29T14:00:00Z",
+      "comment_text": "Wait till you see what scientists still can't explain about Saturn Ring Decay — what's your best guess?",
+      "retry_count": 0,
+      "post_id": "122114053839568246"
+    },
+    {
+      "id": "facebook_es_1501149941440132",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "1501149941440132",
+      "publish_at_utc": "2026-12-29T14:30:00Z",
+      "comment_text": "Lo más loco de Desintegración de los anillos de Saturno es lo que aún nadie puede explicar — ¿tú qué opinas?",
+      "retry_count": 0,
+      "post_id": "122120075961551592"
+    },
+    {
+      "id": "facebook_de_1924281259003971",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "1924281259003971",
+      "publish_at_utc": "2026-12-29T08:00:00Z",
+      "comment_text": "Kurze Frage: Was hat dich an Saturns Ringe verschwinden: Ein kosmisches Ende am meisten überrascht? Folge der Seite für den nächsten Teil!",
+      "retry_count": 0,
+      "post_id": "122120963655554203"
+    },
+    {
+      "id": "facebook_fr_29556768117320290",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "29556768117320290",
+      "publish_at_utc": "2026-12-29T08:30:00Z",
+      "comment_text": "Le plus fou avec Désintégration des anneaux de Saturne, c'est ce qu'on ignore encore — quelle est votre théorie ?",
+      "retry_count": 0,
+      "post_id": "122119929975560238"
+    },
+    {
+      "id": "facebook_pt_2377767473020741",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "2377767473020741",
+      "publish_at_utc": "2026-12-29T12:00:00Z",
+      "comment_text": "Pergunta rápida: o que mais te surpreendeu em Degradação dos Anéis de Saturno? Siga a página para não perder a continuação!",
+      "retry_count": 0,
+      "post_id": "122118016905554752"
+    },
+    {
+      "id": "facebook_ja_1161741973373339",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1161741973373339",
+      "publish_at_utc": "2026-12-28T23:30:00Z",
+      "comment_text": "ちょっとした質問ですが、土星の環の消失現象で一番驚いたのはどこですか？次回の謎も見逃さないようフォローしてください！",
+      "retry_count": 0,
+      "post_id": "122119059807570875"
+    },
+    {
+      "id": "facebook_ko_1490574506198084",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "1490574506198084",
+      "publish_at_utc": "2026-12-29T00:00:00Z",
+      "comment_text": "현대 물리학으로 토성 고리의 소멸 현상을 설명할 수 있을까요, 아니면 전혀 새로운 비밀이 숨어 있을까요?",
+      "retry_count": 0,
+      "post_id": "122115000465570305"
     }
   ]
 }
