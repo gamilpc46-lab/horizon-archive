@@ -1,5 +1,5 @@
 # Horizon Archive — Weekly Full-Archive Dual-Source Topic Audit
-- **Generated (UTC):** 2026-12-29 11:03:12 UTC
+- **Generated (UTC):** 2026-12-29 11:32:19 UTC
 - **Scoring Blend:** 70% Cumulative (Views & Retention) + 30% Recent 7–14d Momentum
 - **Weight Policy:** 75% Top Performers / 25% Exploration (videos < 48h excluded)
 

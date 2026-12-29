@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "horizon-archive",
-  "generated_at_utc": "2026-12-29T11:03:12.900537+00:00",
+  "generated_at_utc": "2026-12-29T11:32:19.922084+00:00",
   "scoring_formula": "0.70 * cumulative(views + retention) + 0.30 * recent_7_14d_momentum",
   "allocation_policy": {
     "top_performers_share": 0.75,
