@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "project": "horizon-archive",
+  "generated_at_utc": "2026-12-29T10:16:57.442069+00:00",
+  "scoring_formula": "0.70 * cumulative(views + retention) + 0.30 * recent_7_14d_momentum",
+  "allocation_policy": {
+    "top_performers_share": 0.75,
+    "exploration_share": 0.25,
+    "min_video_age_hours": 48
+  },
+  "pages": {
+    "eligible_videos": 643,
+    "skipped_under_48h": 47,
+    "topic_weights": {
+      "black_holes_singularities": 0.1429,
+      "deep_space_cosmology": 0.1429,
+      "planetary_mysteries": 0.1429,
+      "quantum_physics_time": 0.1429,
+      "earth_abyssal_anomalies": 0.1429,
+      "ancient_cosmic_artifacts": 0.1429,
+      "general_cosmic_mystery": 0.1429
+    },
+    "language_ranking": [
+      {
+        "lang": "en",
+        "videos_audited": 98,
+        "total_views": 0,
+        "avg_blended_score": 0.0
+      },
+      {
+        "lang": "es",
+        "videos_audited": 92,
+        "total_views": 0,
+        "avg_blended_score": 0.0
+      },
+      {
+        "lang": "de",
+        "videos_audited": 94,
+        "total_views": 0,
+        "avg_blended_score": 0.0
+      },
+      {
+        "lang": "fr",
+        "videos_audited": 92,
+        "total_views": 0,
+        "avg_blended_score": 0.0
+      },
+      {
+        "lang": "pt",
+        "videos_audited": 94,
+        "total_views": 0,
+        "avg_blended_score": 0.0
+      },
+      {
+        "lang": "ja",
+        "videos_audited": 87,
+        "total_views": 0,
+        "avg_blended_score": 0.0
+      },
+      {
+        "lang": "ko",
+        "videos_audited": 86,
+        "total_views": 0,
+        "avg_blended_score": 0.0
+      }
+    ]
+  },
+  "channels": {
+    "eligible_videos": 550,
+    "skipped_under_48h": 0,
+    "topic_weights": {
+      "deep_space_cosmology": 0.1666,
+      "black_holes_singularities": 0.1616,
+      "general_cosmic_mystery": 0.1523,
+      "quantum_physics_time": 0.1416,
+      "earth_abyssal_anomalies": 0.1377,
+      "planetary_mysteries": 0.1287,
+      "ancient_cosmic_artifacts": 0.1115
+    },
+    "language_ranking": [
+      {
+        "lang": "ja",
+        "videos_audited": 77,
+        "total_views": 22023,
+        "avg_blended_score": 36.57
+      },
+      {
+        "lang": "es",
+        "videos_audited": 76,
+        "total_views": 18026,
+        "avg_blended_score": 33.85
+      },
+      {
+        "lang": "ko",
+        "videos_audited": 77,
+        "total_views": 17048,
+        "avg_blended_score": 31.33
+      },
+      {
+        "lang": "fr",
+        "videos_audited": 77,
+        "total_views": 9123,
+        "avg_blended_score": 29.16
+      },
+      {
+        "lang": "pt",
+        "videos_audited": 77,
+        "total_views": 10178,
+        "avg_blended_score": 28.83
+      },
+      {
+        "lang": "de",
+        "videos_audited": 80,
+        "total_views": 4610,
+        "avg_blended_score": 20.04
+      },
+      {
+        "lang": "en",
+        "videos_audited": 86,
+        "total_views": 2216,
+        "avg_blended_score": 18.2
+      }
+    ]
+  }
+}
