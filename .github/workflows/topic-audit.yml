@@ -61,6 +61,16 @@ jobs:
         run: |
           python scripts/topic_audit.py
 
+      - name: Send Telegram Audit Summary
+        if: always()
+        env:
+          PYTHONPATH: .
+          AUDIT_JOB_STATUS: ${{ job.status }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python scripts/send_topic_audit_telegram.py
+
       - name: Commit & Push Audit Cache, Weights, and Report
         if: always()
         run: |
