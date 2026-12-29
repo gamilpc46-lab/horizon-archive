@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T10:16:57.442069+00:00",
+  "updated_at": "2026-12-29T10:39:17.118129+00:00",
   "pages": {
     "en": {
       "2233644957235431": {
@@ -11932,6 +11932,26 @@
         ],
         "last_fetched_at": "2026-12-29T10:16:57.442069+00:00",
         "recent_velocity": 0.0
+      },
+      "1212936491672966": {
+        "id": "1212936491672966",
+        "lang": "ja",
+        "platform": "facebook",
+        "title": "時速1,600万キロで銀河を暴走する「見えない怪物」がヤバすぎる",
+        "topic_pillar": "black_holes_singularities",
+        "published_at": "2026-12-29T06:24:49+0000",
+        "duration_sec": 496.0,
+        "views": 0,
+        "avg_time_watched_ms": 0.0,
+        "retention_ratio": 0.0,
+        "view_history": [
+          {
+            "date": "2026-12-29",
+            "views": 0
+          }
+        ],
+        "last_fetched_at": null,
+        "recent_velocity": 0.0
       }
     },
     "ko": {
@@ -23761,6 +23781,27 @@
         ],
         "last_fetched_at": "2026-12-29T10:16:57.442069+00:00",
         "recent_velocity": 0.032
+      },
+      "J7ZSJ-EHJ-Q": {
+        "id": "J7ZSJ-EHJ-Q",
+        "lang": "ja",
+        "platform": "youtube",
+        "title": "月の深部に眠る「30億トンの超巨大質量」が科学界を震撼させている",
+        "topic_pillar": "deep_space_cosmology",
+        "published_at": "2026-12-27T10:30:23Z",
+        "duration_sec": 458,
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "retention_ratio": 0.0,
+        "view_history": [
+          {
+            "date": "2026-12-29",
+            "views": 0
+          }
+        ],
+        "last_fetched_at": "2026-12-29T10:39:17.118129+00:00",
+        "recent_velocity": 0.0
       }
     },
     "ko": {

@@ -1,10 +1,10 @@
 # Horizon Archive — Weekly Full-Archive Dual-Source Topic Audit
-- **Generated (UTC):** 2026-12-29 10:16:57 UTC
+- **Generated (UTC):** 2026-12-29 10:39:17 UTC
 - **Scoring Blend:** 70% Cumulative (Views & Retention) + 30% Recent 7–14d Momentum
 - **Weight Policy:** 75% Top Performers / 25% Exploration (videos < 48h excluded)
 
 ## 1. Facebook Pages (Independent Ranking)
-- Eligible Videos Audited: **643** (Skipped < 48h: 47)
+- Eligible Videos Audited: **643** (Skipped < 48h: 48)
 
 | Lang | Audited | Total Views | Avg Score | Top Topic Weight |
 | :--- | ---: | ---: | ---: | :--- |
@@ -20,20 +20,20 @@
 `black_holes_singularities`: 14.29%, `deep_space_cosmology`: 14.29%, `planetary_mysteries`: 14.29%, `quantum_physics_time`: 14.29%, `earth_abyssal_anomalies`: 14.29%, `ancient_cosmic_artifacts`: 14.29%, `general_cosmic_mystery`: 14.29%
 
 ## 2. YouTube Channels (Independent Ranking)
-- Eligible Videos Audited: **550** (Skipped < 48h: 0)
+- Eligible Videos Audited: **551** (Skipped < 48h: 0)
 
 | Lang | Audited | Total Views | Avg Score | Top Topic Weight |
 | :--- | ---: | ---: | ---: | :--- |
-| JA | 77 | 22,023 | 36.57 | `deep_space_cosmology` (16.66%) |
-| ES | 76 | 18,026 | 33.85 | `deep_space_cosmology` (16.66%) |
-| KO | 77 | 17,048 | 31.33 | `deep_space_cosmology` (16.66%) |
-| FR | 77 | 9,123 | 29.16 | `deep_space_cosmology` (16.66%) |
-| PT | 77 | 10,178 | 28.83 | `deep_space_cosmology` (16.66%) |
-| DE | 80 | 4,610 | 20.04 | `deep_space_cosmology` (16.66%) |
-| EN | 86 | 2,216 | 18.2 | `deep_space_cosmology` (16.66%) |
+| JA | 78 | 22,023 | 36.1 | `deep_space_cosmology` (16.62%) |
+| ES | 76 | 18,026 | 33.85 | `deep_space_cosmology` (16.62%) |
+| KO | 77 | 17,048 | 31.33 | `deep_space_cosmology` (16.62%) |
+| FR | 77 | 9,123 | 29.16 | `deep_space_cosmology` (16.62%) |
+| PT | 77 | 10,178 | 28.83 | `deep_space_cosmology` (16.62%) |
+| DE | 80 | 4,610 | 20.04 | `deep_space_cosmology` (16.62%) |
+| EN | 86 | 2,216 | 18.2 | `deep_space_cosmology` (16.62%) |
 
 ### YouTube Topic Weights (75/25)
-`deep_space_cosmology`: 16.66%, `black_holes_singularities`: 16.16%, `general_cosmic_mystery`: 15.23%, `quantum_physics_time`: 14.16%, `earth_abyssal_anomalies`: 13.77%, `planetary_mysteries`: 12.87%, `ancient_cosmic_artifacts`: 11.15%
+`deep_space_cosmology`: 16.62%, `black_holes_singularities`: 16.17%, `general_cosmic_mystery`: 15.24%, `quantum_physics_time`: 14.17%, `earth_abyssal_anomalies`: 13.78%, `planetary_mysteries`: 12.87%, `ancient_cosmic_artifacts`: 11.15%
 
 ## 3. Source Fetch Status
 - **Facebook Pages:** EN=ok, ES=ok, DE=ok, FR=ok, PT=ok, JA=ok, KO=ok
