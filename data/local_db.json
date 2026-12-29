@@ -2821,6 +2821,62 @@
       "script_hash": "c160d89726381d4afc115d998dcf5c0a6a6a60028b6b44db617b999c24031134",
       "video_type": "short",
       "created_at": "2026-12-28T19:13:00.047978+00:00"
+    },
+    {
+      "topic_slug": "earth-core-magnetic-flip",
+      "core_subject": "Geomagnetic Reversal",
+      "title": "Earth's Magnetic Field Is Tipping (Part 2/5)",
+      "script_hash": "006675625d5cf4c811458f0562e1606640f63410c344688e9ee48afa972e9927",
+      "video_type": "short",
+      "created_at": "2026-12-29T00:13:52.446954+00:00"
+    },
+    {
+      "topic_slug": "earth-core-magnetic-flip",
+      "core_subject": "Geomagnetic Reversal",
+      "title": "El escudo invisible colapsa Parte 2/5",
+      "script_hash": "006675625d5cf4c811458f0562e1606640f63410c344688e9ee48afa972e9927",
+      "video_type": "short",
+      "created_at": "2026-12-29T00:13:52.505900+00:00"
+    },
+    {
+      "topic_slug": "earth-core-magnetic-flip",
+      "core_subject": "Geomagnetic Reversal",
+      "title": "Erdmagnetfeld kippt: Was passiert jetzt? (Teil 2/5)",
+      "script_hash": "006675625d5cf4c811458f0562e1606640f63410c344688e9ee48afa972e9927",
+      "video_type": "short",
+      "created_at": "2026-12-29T00:13:52.563903+00:00"
+    },
+    {
+      "topic_slug": "earth-core-magnetic-flip",
+      "core_subject": "Geomagnetic Reversal",
+      "title": "Les pôles s'inversent plus vite que prévu (Partie 2/5)",
+      "script_hash": "006675625d5cf4c811458f0562e1606640f63410c344688e9ee48afa972e9927",
+      "video_type": "short",
+      "created_at": "2026-12-29T00:13:52.611340+00:00"
+    },
+    {
+      "topic_slug": "earth-core-magnetic-flip",
+      "core_subject": "Geomagnetic Reversal",
+      "title": "O Campo Magnético Está Colapsando? (Parte 2/5)",
+      "script_hash": "006675625d5cf4c811458f0562e1606640f63410c344688e9ee48afa972e9927",
+      "video_type": "short",
+      "created_at": "2026-12-29T00:13:52.675790+00:00"
+    },
+    {
+      "topic_slug": "earth-core-magnetic-flip",
+      "core_subject": "Geomagnetic Reversal",
+      "title": "地球の磁極が激変している…隠された真実 第2話",
+      "script_hash": "006675625d5cf4c811458f0562e1606640f63410c344688e9ee48afa972e9927",
+      "video_type": "short",
+      "created_at": "2026-12-29T00:13:52.732343+00:00"
+    },
+    {
+      "topic_slug": "earth-core-magnetic-flip",
+      "core_subject": "Geomagnetic Reversal",
+      "title": "지구 자기장이 뒤집힌다: 대재앙의 시작 파트 2/5",
+      "script_hash": "006675625d5cf4c811458f0562e1606640f63410c344688e9ee48afa972e9927",
+      "video_type": "short",
+      "created_at": "2026-12-29T00:13:52.790804+00:00"
     }
   ],
   "used_media_ids": [
@@ -21629,6 +21685,69 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "earth-core-magnetic-flip",
+      "title": "Earth's Magnetic Field Is Tipping (Part 2/5)",
+      "script_hash": "006675625d5cf4c811458f0562e1606640f63410c344688e9ee48afa972e9927",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_earth-core-magnetic-flip.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "slot": "short2",
+        "duration": 55.06,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "The planet's invisible shield is shifting faster than predicted, exposing the surface to cosmic radiation. Scientists are tracking a massive anomaly beneath the South Atlantic that defies current geological models.\n- Magnetic North has moved 1,000 km since 1900\n- Field intensity has dropped by 9 percent\n- Poles have swapped 183 times in 83 million years",
+          "hashtags": [
+            "#GeomagneticFlip",
+            "#EarthCore",
+            "#PlanetaryScience",
+            "#MagneticField",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "magnetic field reversal",
+            "earth core",
+            "geomagnetism",
+            "south atlantic anomaly",
+            "planetary science",
+            "geology",
+            "horizon archive",
+            "deep earth",
+            "cosmic radiation",
+            "magnetic north",
+            "tectonic plates",
+            "geophysics",
+            "earth science",
+            "space weather",
+            "magnetic pole shift",
+            "core dynamics",
+            "geological mystery",
+            "planetary shield",
+            "scientific documentary",
+            "nature mysteries"
+          ]
+        },
+        "facebook": {
+          "caption": "Our planet's invisible magnetic shield is weakening and shifting at an unprecedented, alarming rate.\nWhat happens when the compass needle points South instead of North, and why is the South Atlantic dying?"
+        }
+      },
+      "id": "a4ebaf05415dcb1e3649ead5ac742201",
+      "created_at": "2026-12-29T00:13:52.850326+00:00",
+      "updated_at": "2026-12-29T02:00:11.278836+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -25569,45 +25688,45 @@
   "series_state": {
     "de": {
       "series_number": 6,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-28T20:29:35.943299+00:00"
+      "updated_at": "2026-12-29T02:00:11.143875+00:00"
     },
     "es": {
       "series_number": 6,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-28T20:29:35.894159+00:00"
+      "updated_at": "2026-12-29T02:00:11.113522+00:00"
     },
     "en": {
       "series_number": 6,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-28T20:29:35.845550+00:00"
+      "updated_at": "2026-12-29T02:00:11.083535+00:00"
     },
     "ja": {
       "series_number": 6,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-28T20:29:36.090135+00:00"
+      "updated_at": "2026-12-29T02:00:11.235729+00:00"
     },
     "ko": {
       "series_number": 6,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-28T20:29:36.139225+00:00"
+      "updated_at": "2026-12-29T02:00:11.265911+00:00"
     },
     "pt": {
       "series_number": 6,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-28T20:29:36.040990+00:00"
+      "updated_at": "2026-12-29T02:00:11.205067+00:00"
     },
     "fr": {
       "series_number": 6,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-28T20:29:35.991968+00:00"
+      "updated_at": "2026-12-29T02:00:11.174939+00:00"
     }
   },
   "published_slots": {},
