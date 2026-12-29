@@ -1032,6 +1032,50 @@ class SocialPublisher:
 
         return all_results
 
+    def fetch_fb_video_insights(self, video_id: str, lang: str = "en") -> Dict[str, Any]:
+        """Fetch Facebook Graph API video_insights metrics for a published video/reel."""
+        _, fb_token = get_facebook_credentials(lang)
+        if not fb_token:
+            return {"status_code": None, "ok": False, "error": f"Missing FB token for {lang}"}
+
+        url = f"https://graph.facebook.com/v21.0/{video_id}/video_insights"
+        params = {
+            "metric": "total_video_views,total_video_avg_time_watched",
+            "access_token": fb_token,
+        }
+        try:
+            resp = requests.get(url, params=params, timeout=20)
+            payload = resp.json() if resp.content else {}
+            if resp.status_code == 200:
+                metrics = {}
+                for item in payload.get("data", []):
+                    name = item.get("name")
+                    values = item.get("values") or []
+                    if name and values:
+                        metrics[name] = values[0].get("value")
+                return {
+                    "status_code": resp.status_code,
+                    "ok": True,
+                    "video_id": video_id,
+                    "metrics": metrics,
+                    "raw_count": len(payload.get("data", [])),
+                }
+            err = payload.get("error", {}) if isinstance(payload, dict) else {}
+            return {
+                "status_code": resp.status_code,
+                "ok": False,
+                "video_id": video_id,
+                "error": err.get("message") or f"HTTP {resp.status_code}",
+                "error_code": err.get("code"),
+            }
+        except Exception as exc:
+            return {
+                "status_code": None,
+                "ok": False,
+                "video_id": video_id,
+                "error": str(exc)[:200],
+            }
+
 
 # Singleton instance
 publisher = SocialPublisher()
