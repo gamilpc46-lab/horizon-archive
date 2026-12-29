@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "horizon-archive",
-  "generated_at_utc": "2026-12-29T10:39:17.118129+00:00",
+  "generated_at_utc": "2026-12-29T11:03:12.900537+00:00",
   "scoring_formula": "0.70 * cumulative(views + retention) + 0.30 * recent_7_14d_momentum",
   "allocation_policy": {
     "top_performers_share": 0.75,
@@ -10,7 +10,7 @@
   },
   "pages": {
     "eligible_videos": 643,
-    "skipped_under_48h": 48,
+    "skipped_under_48h": 49,
     "topic_weights": {
       "black_holes_singularities": 0.1429,
       "deep_space_cosmology": 0.1429,
@@ -66,15 +66,15 @@
     ]
   },
   "channels": {
-    "eligible_videos": 551,
+    "eligible_videos": 552,
     "skipped_under_48h": 0,
     "topic_weights": {
-      "deep_space_cosmology": 0.1662,
+      "deep_space_cosmology": 0.1661,
       "black_holes_singularities": 0.1617,
       "general_cosmic_mystery": 0.1524,
       "quantum_physics_time": 0.1417,
       "earth_abyssal_anomalies": 0.1378,
-      "planetary_mysteries": 0.1287,
+      "planetary_mysteries": 0.1288,
       "ancient_cosmic_artifacts": 0.1115
     },
     "language_ranking": [
@@ -92,9 +92,9 @@
       },
       {
         "lang": "ko",
-        "videos_audited": 77,
-        "total_views": 17048,
-        "avg_blended_score": 31.33
+        "videos_audited": 78,
+        "total_views": 17052,
+        "avg_blended_score": 31.15
       },
       {
         "lang": "fr",
