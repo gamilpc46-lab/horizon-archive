@@ -26,6 +26,76 @@
       "publish_at_utc": "2026-12-29T22:30:00Z",
       "comment_text": "Pergunta rápida: o que mais te surpreendeu em Algo Gigante Está Cruzando a Via Láctea a 16 Milhões de km/h? Siga a página para não perder a continuação!",
       "retry_count": 0
+    },
+    {
+      "id": "facebook_en_2297157720846133",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "2297157720846133",
+      "publish_at_utc": "2026-12-30T14:00:00Z",
+      "comment_text": "Quick question — what surprised you most about Supernova Shockwave Physics? Follow Horizon Archive so you catch tomorrow's mystery!",
+      "retry_count": 0,
+      "post_id": "122114358753568246"
+    },
+    {
+      "id": "facebook_es_1212348914646732",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "1212348914646732",
+      "publish_at_utc": "2026-12-30T14:30:00Z",
+      "comment_text": "Pregunta rápida: ¿qué fue lo que más te sorprendió de Física de ondas de choque de supernovas? ¡Sigue la página para el próximo misterio!",
+      "retry_count": 0,
+      "post_id": "122120452017551592"
+    },
+    {
+      "id": "facebook_de_1035969092365120",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "1035969092365120",
+      "publish_at_utc": "2026-12-30T08:00:00Z",
+      "comment_text": "Reicht unsere heutige Physik für Diese 16.000 km/h Schockwelle zerfetzt das All – Teil 3/5 aus oder übersehen wir etwas Großes? Was denkst du?",
+      "retry_count": 0,
+      "post_id": "122121233127554203"
+    },
+    {
+      "id": "facebook_fr_1403954871694855",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "1403954871694855",
+      "publish_at_utc": "2026-12-30T08:30:00Z",
+      "comment_text": "Pensez-vous que la physique actuelle suffit à expliquer Une onde de choc déchire l'espace : Partie 3/5 ? Donnez votre avis !",
+      "retry_count": 0,
+      "post_id": "122120283855560238"
+    },
+    {
+      "id": "facebook_pt_1203012145506000",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "1203012145506000",
+      "publish_at_utc": "2026-12-30T12:00:00Z",
+      "comment_text": "Você acha que a física atual explica Física de ondas de choque em supernovas ou ainda falta algo gigante? Qual é o seu palpite?",
+      "retry_count": 0,
+      "post_id": "122118278247554752"
+    },
+    {
+      "id": "facebook_ja_1042993374943714",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1042993374943714",
+      "publish_at_utc": "2026-12-29T23:30:00Z",
+      "comment_text": "超新星爆発の衝撃波物理学にはまだ誰も説明できない謎が残っています。あなたの予想はどれですか？",
+      "retry_count": 0,
+      "post_id": "122119382979570875"
+    },
+    {
+      "id": "facebook_ko_2892597894467170",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "2892597894467170",
+      "publish_at_utc": "2026-12-30T00:00:00Z",
+      "comment_text": "현대 물리학으로 초신성 충격파 물리 현상을 설명할 수 있을까요, 아니면 전혀 새로운 비밀이 숨어 있을까요?",
+      "retry_count": 0,
+      "post_id": "122115323601570305"
     }
   ]
 }

@@ -2933,6 +2933,62 @@
       "script_hash": "16bec67d79710b4a8715ad0b0d5c991699a183ee03bf4a13687d17004cdac8d0",
       "video_type": "long",
       "created_at": "2026-12-29T05:06:15.734297+00:00"
+    },
+    {
+      "topic_slug": "supernova-remnant-shockwave-expansion",
+      "core_subject": "Supernova Shockwave Physics",
+      "title": "A 10,000 MPH Shockwave Is Shredding Space (Part 3/5)",
+      "script_hash": "2ee8be9e5bfc2474c4866a2d07ea96dcd24b583da8b2ca5ef0d53305f13fa07a",
+      "video_type": "short",
+      "created_at": "2026-12-29T19:13:37.570070+00:00"
+    },
+    {
+      "topic_slug": "supernova-remnant-shockwave-expansion",
+      "core_subject": "Supernova Shockwave Physics",
+      "title": "Esta muralla invisible está triturando la galaxia Parte 3/5",
+      "script_hash": "2ee8be9e5bfc2474c4866a2d07ea96dcd24b583da8b2ca5ef0d53305f13fa07a",
+      "video_type": "short",
+      "created_at": "2026-12-29T19:13:37.611352+00:00"
+    },
+    {
+      "topic_slug": "supernova-remnant-shockwave-expansion",
+      "core_subject": "Supernova Shockwave Physics",
+      "title": "Diese 16.000 km/h Schockwelle zerfetzt das All – Teil 3/5",
+      "script_hash": "2ee8be9e5bfc2474c4866a2d07ea96dcd24b583da8b2ca5ef0d53305f13fa07a",
+      "video_type": "short",
+      "created_at": "2026-12-29T19:13:37.648279+00:00"
+    },
+    {
+      "topic_slug": "supernova-remnant-shockwave-expansion",
+      "core_subject": "Supernova Shockwave Physics",
+      "title": "Une onde de choc déchire l'espace : Partie 3/5",
+      "script_hash": "2ee8be9e5bfc2474c4866a2d07ea96dcd24b583da8b2ca5ef0d53305f13fa07a",
+      "video_type": "short",
+      "created_at": "2026-12-29T19:13:37.691302+00:00"
+    },
+    {
+      "topic_slug": "supernova-remnant-shockwave-expansion",
+      "core_subject": "Supernova Shockwave Physics",
+      "title": "Onda de choque a 16.000 km/h rasga o espaço Parte 3/5",
+      "script_hash": "2ee8be9e5bfc2474c4866a2d07ea96dcd24b583da8b2ca5ef0d53305f13fa07a",
+      "video_type": "short",
+      "created_at": "2026-12-29T19:13:37.728303+00:00"
+    },
+    {
+      "topic_slug": "supernova-remnant-shockwave-expansion",
+      "core_subject": "Supernova Shockwave Physics",
+      "title": "銀河を切り裂く秒速の衝撃波：星々を消し去る恐怖（第3/5話）",
+      "script_hash": "2ee8be9e5bfc2474c4866a2d07ea96dcd24b583da8b2ca5ef0d53305f13fa07a",
+      "video_type": "short",
+      "created_at": "2026-12-29T19:13:37.774583+00:00"
+    },
+    {
+      "topic_slug": "supernova-remnant-shockwave-expansion",
+      "core_subject": "Supernova Shockwave Physics",
+      "title": "초속 수만 마일의 충격파가 우주를 찢고 있다 파트 3/5",
+      "script_hash": "2ee8be9e5bfc2474c4866a2d07ea96dcd24b583da8b2ca5ef0d53305f13fa07a",
+      "video_type": "short",
+      "created_at": "2026-12-29T19:13:37.802698+00:00"
     }
   ],
   "used_media_ids": [
@@ -21868,6 +21924,69 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "supernova-remnant-shockwave-expansion",
+      "title": "A 10,000 MPH Shockwave Is Shredding Space (Part 3/5)",
+      "script_hash": "2ee8be9e5bfc2474c4866a2d07ea96dcd24b583da8b2ca5ef0d53305f13fa07a",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_supernova-remnant-shockwave-expansion.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "slot": "short1",
+        "duration": 51.6,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "A silent shockwave of pure energy is expanding at supersonic speeds through a dead nebula. This invisible wall of heat is vaporizing everything in its path.\n* Wave expands at 10,000 miles per hour\n* Temperature exceeds 50 million degrees Celsius\n* Shockfront spans 200 light-years across",
+          "hashtags": [
+            "#SupernovaMystery",
+            "#CosmicShockwave",
+            "#DeepSpaceAnomaly",
+            "#StellarDeath",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "supernova",
+            "shockwave",
+            "stellar death",
+            "astrophysics",
+            "space mystery",
+            "nebula",
+            "interstellar medium",
+            "cosmic energy",
+            "gamma rays",
+            "deep space",
+            "science documentary",
+            "horizon archive",
+            "stellar explosion",
+            "space physics",
+            "astronomy",
+            "universe",
+            "galaxy",
+            "high energy",
+            "particle physics",
+            "supernova remnant"
+          ]
+        },
+        "facebook": {
+          "caption": "A silent, invisible wall of fire is currently carving a hole through the galaxy.\nWhat happens when this shockwave hits a stable star system in its path?"
+        }
+      },
+      "id": "d7155c64a3663da89f2abbb9e63d4f7d",
+      "created_at": "2026-12-29T19:13:37.861564+00:00",
+      "updated_at": "2026-12-29T21:06:30.478263+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -25808,45 +25927,45 @@
   "series_state": {
     "de": {
       "series_number": 6,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-29T02:00:11.143875+00:00"
+      "updated_at": "2026-12-29T21:06:30.262791+00:00"
     },
     "es": {
       "series_number": 6,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-29T02:00:11.113522+00:00"
+      "updated_at": "2026-12-29T21:06:30.214680+00:00"
     },
     "en": {
       "series_number": 6,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-29T02:00:11.083535+00:00"
+      "updated_at": "2026-12-29T21:06:30.165976+00:00"
     },
     "ja": {
       "series_number": 6,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-29T02:00:11.235729+00:00"
+      "updated_at": "2026-12-29T21:06:30.408946+00:00"
     },
     "ko": {
       "series_number": 6,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-29T02:00:11.265911+00:00"
+      "updated_at": "2026-12-29T21:06:30.457711+00:00"
     },
     "pt": {
       "series_number": 6,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-29T02:00:11.205067+00:00"
+      "updated_at": "2026-12-29T21:06:30.359592+00:00"
     },
     "fr": {
       "series_number": 6,
-      "next_part": 3,
+      "next_part": 4,
       "series_theme": "",
-      "updated_at": "2026-12-29T02:00:11.174939+00:00"
+      "updated_at": "2026-12-29T21:06:30.311503+00:00"
     }
   },
   "published_slots": {},
