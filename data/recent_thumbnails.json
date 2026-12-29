@@ -244,6 +244,55 @@
       "bg_hash": "27826125c14f31c0",
       "pixabay_id": "",
       "timestamp_utc": "2026-12-28T05:33:20Z"
+    },
+    {
+      "lang": "en",
+      "hook_text_norm": "it s coming",
+      "bg_hash": "e2b8c4a0410ef933",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-29T04:38:29Z"
+    },
+    {
+      "lang": "es",
+      "hook_text_norm": "velocidad mortal",
+      "bg_hash": "e2b8c4a0410ef933",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-29T04:45:32Z"
+    },
+    {
+      "lang": "de",
+      "hook_text_norm": "unaufhaltbarer kosmischer jäger",
+      "bg_hash": "e2b8c4a0410ef933",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-29T04:47:31Z"
+    },
+    {
+      "lang": "fr",
+      "hook_text_norm": "il arrive",
+      "bg_hash": "e2b8c4a0410ef933",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-29T04:53:01Z"
+    },
+    {
+      "lang": "pt",
+      "hook_text_norm": "rota de colisão",
+      "bg_hash": "e2b8c4a0410ef933",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-29T04:55:28Z"
+    },
+    {
+      "lang": "ja",
+      "hook_text_norm": "奴 が来る",
+      "bg_hash": "e2b8c4a0410ef933",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-29T04:58:38Z"
+    },
+    {
+      "lang": "ko",
+      "hook_text_norm": "멈출 수 없다",
+      "bg_hash": "e2b8c4a0410ef933",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-29T05:01:59Z"
     }
   ]
 }

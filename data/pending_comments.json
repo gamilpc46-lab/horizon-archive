@@ -99,6 +99,69 @@
       "comment_text": "O mais impressionante sobre Inversão Geomagnética ainda está sem resposta — o que você acha que realmente aconteceu?",
       "retry_count": 0,
       "post_id": "122118065565554752"
+    },
+    {
+      "id": "facebook_en_1502604575295347",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "1502604575295347",
+      "publish_at_utc": "2026-12-30T00:30:00Z",
+      "comment_text": "Do you think High-velocity interstellar black hole can be explained with today's physics, or are we missing something huge? Follow for part two!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_es_2440235440051675",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "2440235440051675",
+      "publish_at_utc": "2026-12-30T01:00:00Z",
+      "comment_text": "Pregunta rápida: ¿qué fue lo que más te sorprendió de Un monstruo invisible cruza la galaxia a gran velocidad? ¡Sigue la página para el próximo misterio!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_de_2969960403385323",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "2969960403385323",
+      "publish_at_utc": "2026-12-29T18:30:00Z",
+      "comment_text": "Kurze Frage: Was hat dich an Dieses Schwarze Loch rast mit 16 Mio. km/h durch unsere Galaxie am meisten überrascht? Folge der Seite für den nächsten Teil!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_fr_2326506774600501",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "2326506774600501",
+      "publish_at_utc": "2026-12-29T19:00:00Z",
+      "comment_text": "Le plus fou avec Trou noir interstellaire à haute vélocité, c'est ce qu'on ignore encore — quelle est votre théorie ?",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_pt_29741004682187326",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "29741004682187326",
+      "publish_at_utc": "2026-12-29T22:30:00Z",
+      "comment_text": "Pergunta rápida: o que mais te surpreendeu em Algo Gigante Está Cruzando a Via Láctea a 16 Milhões de km/h? Siga a página para não perder a continuação!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ja_1212936491672966",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1212936491672966",
+      "publish_at_utc": "2026-12-29T10:30:00Z",
+      "comment_text": "超高速で移動する浮遊ブラックホールにはまだ誰も説明できない謎が残っています。あなたの予想はどれですか？",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ko_1240374165556958",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "1240374165556958",
+      "publish_at_utc": "2026-12-29T11:00:00Z",
+      "comment_text": "짧은 질문 하나! 초고속 항성 간 블랙홀에서 가장 놀라웠던 점은 무엇인가요? 다음 편도 놓치지 않게 팔로우해 주세요!",
+      "retry_count": 0
     }
   ]
 }

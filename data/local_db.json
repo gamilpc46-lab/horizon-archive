@@ -2877,6 +2877,62 @@
       "script_hash": "006675625d5cf4c811458f0562e1606640f63410c344688e9ee48afa972e9927",
       "video_type": "short",
       "created_at": "2026-12-29T00:13:52.790804+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-black-hole-wanderer",
+      "core_subject": "High-velocity interstellar black hole",
+      "title": "A 10,000,000 MPH Black Hole Is Ripping Through Our Galaxy",
+      "script_hash": "16bec67d79710b4a8715ad0b0d5c991699a183ee03bf4a13687d17004cdac8d0",
+      "video_type": "long",
+      "created_at": "2026-12-29T05:06:15.474081+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-black-hole-wanderer",
+      "core_subject": "High-velocity interstellar black hole",
+      "title": "Un monstruo invisible cruza la galaxia a gran velocidad",
+      "script_hash": "16bec67d79710b4a8715ad0b0d5c991699a183ee03bf4a13687d17004cdac8d0",
+      "video_type": "long",
+      "created_at": "2026-12-29T05:06:15.514087+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-black-hole-wanderer",
+      "core_subject": "High-velocity interstellar black hole",
+      "title": "Dieses Schwarze Loch rast mit 16 Mio. km/h durch unsere Galaxie",
+      "script_hash": "16bec67d79710b4a8715ad0b0d5c991699a183ee03bf4a13687d17004cdac8d0",
+      "video_type": "long",
+      "created_at": "2026-12-29T05:06:15.590031+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-black-hole-wanderer",
+      "core_subject": "High-velocity interstellar black hole",
+      "title": "Un trou noir à 16 millions de km/h traverse notre galaxie",
+      "script_hash": "16bec67d79710b4a8715ad0b0d5c991699a183ee03bf4a13687d17004cdac8d0",
+      "video_type": "long",
+      "created_at": "2026-12-29T05:06:15.629104+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-black-hole-wanderer",
+      "core_subject": "High-velocity interstellar black hole",
+      "title": "Algo Gigante Está Cruzando a Via Láctea a 16 Milhões de km/h",
+      "script_hash": "16bec67d79710b4a8715ad0b0d5c991699a183ee03bf4a13687d17004cdac8d0",
+      "video_type": "long",
+      "created_at": "2026-12-29T05:06:15.664661+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-black-hole-wanderer",
+      "core_subject": "High-velocity interstellar black hole",
+      "title": "時速1,600万キロで銀河を暴走する「見えない怪物」がヤバすぎる",
+      "script_hash": "16bec67d79710b4a8715ad0b0d5c991699a183ee03bf4a13687d17004cdac8d0",
+      "video_type": "long",
+      "created_at": "2026-12-29T05:06:15.699731+00:00"
+    },
+    {
+      "topic_slug": "the-rogue-black-hole-wanderer",
+      "core_subject": "High-velocity interstellar black hole",
+      "title": "시속 1,600만km, 우리 은하를 관통하는 보이지 않는 괴물 블랙홀",
+      "script_hash": "16bec67d79710b4a8715ad0b0d5c991699a183ee03bf4a13687d17004cdac8d0",
+      "video_type": "long",
+      "created_at": "2026-12-29T05:06:15.734297+00:00"
     }
   ],
   "used_media_ids": [
@@ -21748,6 +21804,70 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "the-rogue-black-hole-wanderer",
+      "title": "A 10,000,000 MPH Black Hole Is Ripping Through Our Galaxy",
+      "script_hash": "16bec67d79710b4a8715ad0b0d5c991699a183ee03bf4a13687d17004cdac8d0",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_the-rogue-black-hole-wanderer.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_the-rogue-black-hole-wanderer_en.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "medium",
+        "region": "all",
+        "duration": 513.261083,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Deep within the silence of the interstellar medium, an invisible titan is carving a path of total destruction. Moving at an impossible velocity of 10 million miles per hour, this runaway singularity is not anchored to any stellar system, making it the most elusive predator in the cosmos. Scientists have tracked the gravitational distortion left in its wake, revealing a trajectory that cuts directly through the galactic plane.\n\nUnlike stationary black holes, this rogue entity captures everything in its path, converting entire star systems into raw, superheated energy. The sheer kinetic force of its movement challenges our understanding of how massive objects are ejected from their home galaxies. As it approaches, the very fabric of spacetime warps, creating a ripple effect that can be detected from across the cluster.\n\nThis investigation examines the physics of the Great Ejection and what happens when an unstoppable force meets the quiet stability of our neighborhood. With no warning and no visible signature, it remains the ultimate phantom of the deep void. Discover the science behind the galaxy's most dangerous traveler and the mathematical probability of a near-miss scenario.",
+          "hashtags": [
+            "#BlackHole",
+            "#DeepSpace",
+            "#Astrophysics",
+            "#HorizonArchive",
+            "#CosmicMystery"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "science documentary",
+            "horizon archive",
+            "black hole",
+            "rogue star",
+            "gravity",
+            "singularity",
+            "space exploration",
+            "dark matter",
+            "galactic physics",
+            "astronomy",
+            "cosmic anomalies",
+            "interstellar",
+            "space mystery",
+            "stellar mechanics",
+            "high speed",
+            "event horizon",
+            "physics"
+          ]
+        },
+        "facebook": {
+          "caption": "A silent, invisible force is moving through the galaxy at 10 million miles per hour. It leaves no light, only gravitational chaos in its wake. How does a singularity escape its orbit, and what happens when it crosses our path? The answers lie in the cold, dark reaches of the void. #BlackHole #Cosmos #SpaceMystery"
+        }
+      },
+      "id": "909b2b77da621cde34649d8275dca19d",
+      "created_at": "2026-12-29T05:06:15.769794+00:00",
+      "updated_at": "2026-12-29T06:35:22.983645+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],
