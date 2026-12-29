@@ -48,6 +48,22 @@ TITLE_STYLES = [
     "Little-Known Scientific Fact",
 ]
 
+# 4 Breakout Hook Styles rotated automatically for low-view channels & viral testing
+BREAKOUT_HOOK_STYLES = [
+    "CURIOSITY GAP: Open in the first 2 seconds with an impossible mystery hidden inside a familiar place (e.g., inside the Moon, Sun, Earth's core, or an empty void).",
+    "BOLD VERIFIED FACT: Open in the first 2 seconds with an extreme, jaw-dropping real number or speed contrast (e.g., '2 million MPH', '100,000 years vanished in 10', '40,000-degree fire wall').",
+    "STORY CLIFFHANGER: Open in the first 2 seconds with a sudden, eerie cosmic event that broke expectations ('Everyone thought this dead star was harmless — until it started racing across space').",
+    "SERIES MYSTERY CASE (Part X/5): Open in the first 2 seconds as an urgent unsolved dossier entry tying concrete scale proof to the continuing 5-part mystery.",
+]
+
+WINNING_TOPIC_PATTERNS = (
+    "PROVEN WINNING ANGLES (from our top 1,000-6,400+ view videos): "
+    "(1) Extreme speed/scale numbers ('100,000 years vanished in 10', '2 million MPH rogue planet', '3 billion tons inside the Moon'), "
+    "(2) Hidden anomalies inside familiar bodies (Moon, Sun, Earth's core, solar system edge), "
+    "(3) Cosmic voids or missing matter ('where 10,000 galaxies vanished', '500-light-year void'), "
+    "(4) High-contrast physical impossibilities ('40,000-degree wall of fire', 'star made of diamond', 'ice boiling in space')."
+)
+
 
 NO_HUMAN_PROMPT_CLAUSE = (
     "strictly no humans, no people, no faces, no portraits, no women, no men, "
@@ -497,6 +513,9 @@ class ScriptGenerator:
         last_style = settings.get("last_title_style", "")
         idx = (TITLE_STYLES.index(last_style) + 1) % len(TITLE_STYLES) if last_style in TITLE_STYLES else 0
         chosen_style = TITLE_STYLES[idx]
+        last_hook = settings.get("last_hook_style_idx", -1)
+        hook_idx = (int(last_hook) + 1) % len(BREAKOUT_HOOK_STYLES) if isinstance(last_hook, int) else 0
+        chosen_hook = BREAKOUT_HOOK_STYLES[hook_idx]
 
         s_info = series_info or db.get_next_series_info(lang)
         part_num = int(s_info.get("part", 1))
@@ -522,12 +541,13 @@ class ScriptGenerator:
 You are the viral documentary showrunner for "{BRAND_NAME}".
 
 NICHE: Mind-blowing, verified scientific mysteries in Deep Space, Deep Ocean Trenches, Extreme Earth Geology, or Ancient Megastructures.
+{WINNING_TOPIC_PATTERNS}
 {teaser_directive}
 
 VIRAL SHORTS RETENTION RULES:
 1. STRICT NO-HUMAN INANIMATE VISUALS: ZERO humans, ZERO women, men, children, faces, portraits, hands, or animals, ZERO instruments. ONLY galaxies, stars, black holes, ocean depths, volcanoes, glaciers, desert monoliths, ancient stone ruins, museum artifacts, antique clockwork gears.
 2. WORD COUNT, NARRATIVE ARC & FAST SCENE CUTS: Total narration across all scenes MUST be strictly 98 to 120 words (~42-54 seconds spoken — the viral retention sweet spot). Split into 10 to 12 ultra-fast-paced scenes (~9-10 words each, every 3-4 seconds the visual changes!) following a continuous cause-and-effect puzzle ("Common myth or question -> surprising twist -> visual scale/data proof -> jaw-dropping payoff").
-3. COLD-OPEN 1.5s-3s PATTERN-INTERRUPT HOOK: Scene 1 MUST start IMMEDIATELY in the first 1.5 to 3 seconds with a bold Pattern Interrupt — a shocking contradiction ("Everyone thinks X — actually, that's wrong"), an unbelievable verified number, or a high-stakes question. STRICTLY BAN generic intros like "Welcome back", "Today we will talk about", "In this video", "Have you ever wondered".
+3. COLD-OPEN 2-SECOND BREAKOUT HOOK ({chosen_hook}): Scene 1 MUST hit IMMEDIATELY in the first 1.5 to 2 seconds using this exact assigned hook style. STRICTLY BAN generic intros like "Welcome back", "Today we will talk about", "In this video", "Have you ever wondered".
 4. ON-SCREEN VISUAL PROOF (HUD TELEMETRY): On 4 to 6 key scenes, include `motion_type` ("counter", "orbital", "scale_bar", or "timeline"), a short universal `visual_stat` (numbers/units like "40B SUNS", "200 km/s", "96% -> 0%", "+12h 31m"), and a 1-3 word `callout_label` so viewers see live animated numbers and diagrams proving every claim! For remaining scenes set `motion_type: "cinematic"`.
 5. SMOOTH LOOP / RE-WATCH CLOSING: End the final scene with a smooth loop-back sentence or thought-provoking twist/question connecting naturally back to Scene 1's opening premise (NOT spammy "comment below" / "like and subscribe" bait) so viewers re-watch or comment naturally.
 6. HIGH-CTR VIRAL TITLE & COMPLEMENTARY HOOK (Angle: {chosen_style}, STRICTLY under 60 chars, ZERO URLs):
@@ -644,7 +664,7 @@ Ensure 10 to 12 scenes total and 98 to 120 narration words total.
         result["series_total"] = total_parts
         result["series_badge"] = format_series_badge("en", part_num, total_parts)
         try:
-            db.update_dashboard_settings({"last_title_style": chosen_style})
+            db.update_dashboard_settings({"last_title_style": chosen_style, "last_hook_style_idx": hook_idx})
         except Exception:
             pass
         return result
@@ -659,15 +679,19 @@ Ensure 10 to 12 scenes total and 98 to 120 narration words total.
         last_style = settings.get("last_title_style", "")
         idx = (TITLE_STYLES.index(last_style) + 1) % len(TITLE_STYLES) if last_style in TITLE_STYLES else 0
         chosen_style = TITLE_STYLES[idx]
+        last_hook = settings.get("last_hook_style_idx", -1)
+        hook_idx = (int(last_hook) + 1) % len(BREAKOUT_HOOK_STYLES) if isinstance(last_hook, int) else 0
+        chosen_hook = BREAKOUT_HOOK_STYLES[hook_idx]
 
         prompt = f"""
 You are the executive documentary writer for "{BRAND_NAME}" — high-RPM, ultra-bingeable 8-12 minute YouTube documentaries.
 
 NICHE: Deep Space Anomalies, Abyssal Ocean Trenches, Extreme Planet Physics, or Ancient Stone Megastructures.
+{WINNING_TOPIC_PATTERNS}
 RULES:
 1. STRICT NO-HUMAN INANIMATE VISUALS: ZERO humans, women, men, children, faces, portraits, hands, or animals, ZERO instruments. ONLY cosmic phenomena, ancient ruins, museum artifacts, clockwork mechanisms, mountains, volcanic calderas, abyssal trenches.
 2. SCRIPT PACING: Strictly 1,200 to 1,800 words TOTAL across 14 to 16 rich scenes (~85-115 words per scene).
-3. COLD-OPEN PATTERN-INTERRUPT HOOK (First 1.5-3 seconds): Drop straight into a shocking curiosity gap, counter-intuitive claim, or chilling unanswered question in Scene 1. STRICTLY BAN "Welcome back", "Today we will talk about", "In this video", "Welcome to", or any slow generic intro!
+3. COLD-OPEN BREAKOUT HOOK (First 2-15 seconds | {chosen_hook}): Drop straight into this assigned hook style in Scene 1 with concrete shocking scale/mystery. STRICTLY BAN "Welcome back", "Today we will talk about", "In this video", "Welcome to", or any slow generic intro!
 4. NATURAL MID-ROLL CTA (35-40% mark, around Scene 5 or 6): Weave ONE brief, story-matched line naturally into the mystery inviting viewers to subscribe/follow for the deeper cosmic archive before revealing the next anomaly.
 5. END TEASER (Final Scene): End the last scene with ONE vivid cliffhanger sentence teasing the next documentary investigation.
 6. BRAND-FREE INANIMATE VISUALS & KEYWORDS: `visual_keywords` must use clear inanimate scenery nouns (e.g. "deep space galaxies cosmos nebula", "quantum physics fluid waves", "ancient stone ruins architecture", "antique clockwork gears" — NEVER "person", "face", "human", "web", "titan"). Include "{NO_HUMAN_PROMPT_CLAUSE}" inside `flux_prompt` and `thumbnail_flux_prompt`. NEVER include "National Geographic", "NatGeo", "BBC", or any brand/logo.
@@ -850,6 +874,7 @@ Return ONLY valid JSON:
         blueprint_prompt = f"""
 You are the executive showrunner for "{BRAND_NAME}" architecting a monumental 35-minute Deep-Dive Science Documentary.
 NICHE: Exhaustive exploration of an awe-inspiring, mind-bending Deep Space phenomenon.
+{WINNING_TOPIC_PATTERNS}
 RULES:
 1. STRICT NO-HUMAN INANIMATE VISUALS: {NO_HUMAN_PROMPT_CLAUSE}.
 2. HIGH-CTR TITLE ({chosen_style}, under 68 chars, ZERO URLs): Ultra-high-CTR curiosity gap hook with NO links.
