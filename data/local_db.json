@@ -3101,6 +3101,62 @@
       "script_hash": "5467a6004a11f748ef92bcc112d2092718f6d82098de8a4db59e9f339ce6502c",
       "video_type": "long",
       "created_at": "2026-12-30T05:59:05.862973+00:00"
+    },
+    {
+      "topic_slug": "boiling-ocean-floor-vents",
+      "core_subject": "Abyssal Hydrothermal Vent Thermodynamics",
+      "title": "400°C Liquid Metal Plumes Found Under Sea (Part 5/5)",
+      "script_hash": "4194e92b46d14540ef9c46d7505bdcb57e007a2363405ce1ff681d5cac91fde4",
+      "video_type": "short",
+      "created_at": "2026-12-30T19:15:26.812043+00:00"
+    },
+    {
+      "topic_slug": "boiling-ocean-floor-vents",
+      "core_subject": "Abyssal Hydrothermal Vent Thermodynamics",
+      "title": "Magma a 400°C Oculto en el Abismo Parte 5/5",
+      "script_hash": "4194e92b46d14540ef9c46d7505bdcb57e007a2363405ce1ff681d5cac91fde4",
+      "video_type": "short",
+      "created_at": "2026-12-30T19:15:26.852823+00:00"
+    },
+    {
+      "topic_slug": "boiling-ocean-floor-vents",
+      "core_subject": "Abyssal Hydrothermal Vent Thermodynamics",
+      "title": "400°C heißes Metall: Rätsel der Tiefsee-Schlote (Teil 5/5)",
+      "script_hash": "4194e92b46d14540ef9c46d7505bdcb57e007a2363405ce1ff681d5cac91fde4",
+      "video_type": "short",
+      "created_at": "2026-12-30T19:15:26.893413+00:00"
+    },
+    {
+      "topic_slug": "boiling-ocean-floor-vents",
+      "core_subject": "Abyssal Hydrothermal Vent Thermodynamics",
+      "title": "Un enfer métallique sous l'océan : Partie 5/5",
+      "script_hash": "4194e92b46d14540ef9c46d7505bdcb57e007a2363405ce1ff681d5cac91fde4",
+      "video_type": "short",
+      "created_at": "2026-12-30T19:15:26.934669+00:00"
+    },
+    {
+      "topic_slug": "boiling-ocean-floor-vents",
+      "core_subject": "Abyssal Hydrothermal Vent Thermodynamics",
+      "title": "Metais Líquidos a 400°C no Fundo do Mar: O Mistério - Parte 5/5",
+      "script_hash": "4194e92b46d14540ef9c46d7505bdcb57e007a2363405ce1ff681d5cac91fde4",
+      "video_type": "short",
+      "created_at": "2026-12-30T19:15:26.986349+00:00"
+    },
+    {
+      "topic_slug": "boiling-ocean-floor-vents",
+      "core_subject": "Abyssal Hydrothermal Vent Thermodynamics",
+      "title": "海底400度の熱湯地獄：液状金属が噴き出す深海都市の謎【第5/5話】",
+      "script_hash": "4194e92b46d14540ef9c46d7505bdcb57e007a2363405ce1ff681d5cac91fde4",
+      "video_type": "short",
+      "created_at": "2026-12-30T19:15:27.025636+00:00"
+    },
+    {
+      "topic_slug": "boiling-ocean-floor-vents",
+      "core_subject": "Abyssal Hydrothermal Vent Thermodynamics",
+      "title": "심해 속 400도 액체 금속 분출구의 미스터리 (파트 5/5)",
+      "script_hash": "4194e92b46d14540ef9c46d7505bdcb57e007a2363405ce1ff681d5cac91fde4",
+      "video_type": "short",
+      "created_at": "2026-12-30T19:15:27.076060+00:00"
     }
   ],
   "used_media_ids": [
@@ -22225,6 +22281,67 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "boiling-ocean-floor-vents",
+      "title": "400°C Liquid Metal Plumes Found Under Sea (Part 5/5)",
+      "script_hash": "4194e92b46d14540ef9c46d7505bdcb57e007a2363405ce1ff681d5cac91fde4",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_boiling-ocean-floor-vents.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "slot": "short1",
+        "duration": 52.34,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Deep beneath the ocean surface, massive vents are spewing liquid metal into freezing water. This thermodynamic anomaly challenges our understanding of how life survives in total darkness.\n- Vents reach temperatures exceeding 400 degrees Celsius.\n- Mineral deposits create skyscraper-sized stone towers.\n- No sunlight reaches these extreme pressure zones.",
+          "hashtags": [
+            "#DeepSeaMystery",
+            "#HydrothermalVents",
+            "#OceanFloor",
+            "#AbyssalZone",
+            "#Geology"
+          ],
+          "tags": [
+            "deep sea",
+            "ocean floor",
+            "hydrothermal vents",
+            "extreme geology",
+            "abyssal zone",
+            "underwater volcano",
+            "ocean science",
+            "marine mystery",
+            "abyss",
+            "geological anomaly",
+            "extreme temperatures",
+            "oceanography",
+            "horizon archive",
+            "deep sea documentary",
+            "earth science",
+            "underwater exploration",
+            "tectonic activity",
+            "black smoker"
+          ]
+        },
+        "facebook": {
+          "caption": "A 400-degree inferno is erupting on the ocean floor where life should be impossible.\nWhat happens when the core's heat meets the absolute zero of the deep abyss?"
+        }
+      },
+      "id": "240c2f2254c907ffb752059e6e0888cf",
+      "created_at": "2026-12-30T19:15:27.117166+00:00",
+      "updated_at": "2026-12-30T20:54:43.641010+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -26164,46 +26281,46 @@
   },
   "series_state": {
     "de": {
-      "series_number": 6,
-      "next_part": 5,
+      "series_number": 7,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-30T01:40:37.866377+00:00"
+      "updated_at": "2026-12-30T20:54:43.410693+00:00"
     },
     "es": {
-      "series_number": 6,
-      "next_part": 5,
+      "series_number": 7,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-30T01:40:37.835030+00:00"
+      "updated_at": "2026-12-30T20:54:43.359383+00:00"
     },
     "en": {
-      "series_number": 6,
-      "next_part": 5,
+      "series_number": 7,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-30T01:40:37.803122+00:00"
+      "updated_at": "2026-12-30T20:54:43.307606+00:00"
     },
     "ja": {
-      "series_number": 6,
-      "next_part": 5,
+      "series_number": 7,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-30T01:40:37.962487+00:00"
+      "updated_at": "2026-12-30T20:54:43.567651+00:00"
     },
     "ko": {
-      "series_number": 6,
-      "next_part": 5,
+      "series_number": 7,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-30T01:40:37.994609+00:00"
+      "updated_at": "2026-12-30T20:54:43.618569+00:00"
     },
     "pt": {
-      "series_number": 6,
-      "next_part": 5,
+      "series_number": 7,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-30T01:40:37.930117+00:00"
+      "updated_at": "2026-12-30T20:54:43.516838+00:00"
     },
     "fr": {
-      "series_number": 6,
-      "next_part": 5,
+      "series_number": 7,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2026-12-30T01:40:37.898427+00:00"
+      "updated_at": "2026-12-30T20:54:43.464097+00:00"
     }
   },
   "published_slots": {},

@@ -26,6 +26,76 @@
       "publish_at_utc": "2026-12-30T22:30:00Z",
       "comment_text": "O mais impressionante sobre Reconfiguração magnética do magnetar SGR 0418+5729 ainda está sem resposta — o que você acha que realmente aconteceu?",
       "retry_count": 0
+    },
+    {
+      "id": "facebook_en_1413896564041965",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "1413896564041965",
+      "publish_at_utc": "2026-12-31T14:00:00Z",
+      "comment_text": "Do you think Abyssal Hydrothermal Vent Thermodynamics can be explained with today's physics, or are we missing something huge? Follow for part two!",
+      "retry_count": 0,
+      "post_id": "122114634627568246"
+    },
+    {
+      "id": "facebook_es_1495244292062628",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "1495244292062628",
+      "publish_at_utc": "2026-12-31T14:30:00Z",
+      "comment_text": "Lo más loco de Termodinámica de fuentes hidrotermales abisales es lo que aún nadie puede explicar — ¿tú qué opinas?",
+      "retry_count": 0,
+      "post_id": "122120782347551592"
+    },
+    {
+      "id": "facebook_de_1988315075476759",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "1988315075476759",
+      "publish_at_utc": "2026-12-31T08:00:00Z",
+      "comment_text": "Reicht unsere heutige Physik für 400°C heißes Metall: Rätsel der Tiefsee-Schlote aus oder übersehen wir etwas Großes? Was denkst du?",
+      "retry_count": 0,
+      "post_id": "122121510507554203"
+    },
+    {
+      "id": "facebook_fr_1665083111369064",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "1665083111369064",
+      "publish_at_utc": "2026-12-31T08:30:00Z",
+      "comment_text": "Pensez-vous que la physique actuelle suffit à expliquer Un enfer métallique sous l'océan : Partie 5/5 ? Donnez votre avis !",
+      "retry_count": 0,
+      "post_id": "122120592495560238"
+    },
+    {
+      "id": "facebook_pt_1846683393117027",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "1846683393117027",
+      "publish_at_utc": "2026-12-31T12:00:00Z",
+      "comment_text": "O mais impressionante sobre Termodinâmica de Fontes Hidrotermais Abissais ainda está sem resposta — o que você acha que realmente aconteceu?",
+      "retry_count": 0,
+      "post_id": "122118539769554752"
+    },
+    {
+      "id": "facebook_ja_1198366322581583",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1198366322581583",
+      "publish_at_utc": "2026-12-30T23:30:00Z",
+      "comment_text": "深海熱水噴出孔の熱力学にはまだ誰も説明できない謎が残っています。あなたの予想はどれですか？",
+      "retry_count": 0,
+      "post_id": "122119702677570875"
+    },
+    {
+      "id": "facebook_ko_1238090558751075",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "1238090558751075",
+      "publish_at_utc": "2026-12-31T00:00:00Z",
+      "comment_text": "현대 물리학으로 심해 열수구 열역학을 설명할 수 있을까요, 아니면 전혀 새로운 비밀이 숨어 있을까요?",
+      "retry_count": 0,
+      "post_id": "122115636735570305"
     }
   ]
 }
