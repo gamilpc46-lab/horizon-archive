@@ -1,16 +1,6 @@
 {
   "comments": [
     {
-      "id": "facebook_en_1218767764140698",
-      "platform": "facebook",
-      "lang": "en",
-      "video_id": "1218767764140698",
-      "publish_at_utc": "2026-12-30T19:00:00Z",
-      "comment_text": "Quick question — what surprised you most about Abyssal Ocean Dead Zones? Follow Horizon Archive so you catch tomorrow's mystery!",
-      "retry_count": 0,
-      "post_id": "122114404011568246"
-    },
-    {
       "id": "facebook_es_1502104684640715",
       "platform": "facebook",
       "lang": "es",
@@ -36,15 +26,6 @@
       "video_id": "2364919947628024",
       "publish_at_utc": "2026-12-31T01:00:00Z",
       "comment_text": "¿Crees que la física actual basta para explicar Reconfiguración magnética de la magnetar SGR 0418+5729, o falta algo enorme? ¡Cuéntanos tu teoría!",
-      "retry_count": 0
-    },
-    {
-      "id": "facebook_fr_2170751590468986",
-      "platform": "facebook",
-      "lang": "fr",
-      "video_id": "2170751590468986",
-      "publish_at_utc": "2026-12-30T19:00:00Z",
-      "comment_text": "Le plus fou avec Reconfiguration du champ magnétique de SGR 0418+5729, c'est ce qu'on ignore encore — quelle est votre théorie ?",
       "retry_count": 0
     },
     {
