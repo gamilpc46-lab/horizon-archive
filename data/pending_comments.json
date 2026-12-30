@@ -49,6 +49,76 @@
       "comment_text": "Você acha que a física atual explica Física de ondas de choque em supernovas ou ainda falta algo gigante? Qual é o seu palpite?",
       "retry_count": 0,
       "post_id": "122118278247554752"
+    },
+    {
+      "id": "facebook_en_1218767764140698",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "1218767764140698",
+      "publish_at_utc": "2026-12-30T19:00:00Z",
+      "comment_text": "Quick question — what surprised you most about Abyssal Ocean Dead Zones? Follow Horizon Archive so you catch tomorrow's mystery!",
+      "retry_count": 0,
+      "post_id": "122114404011568246"
+    },
+    {
+      "id": "facebook_es_1502104684640715",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "1502104684640715",
+      "publish_at_utc": "2026-12-30T19:30:00Z",
+      "comment_text": "¿Crees que la física actual basta para explicar El fondo marino colapsa Parte 4/5, o falta algo enorme? ¡Cuéntanos tu teoría!",
+      "retry_count": 0,
+      "post_id": "122120499837551592"
+    },
+    {
+      "id": "facebook_de_2382683795830615",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "2382683795830615",
+      "publish_at_utc": "2026-12-30T13:00:00Z",
+      "comment_text": "Das Verrückteste an Tödliche Stille: 1.600km Ozeanboden sterben aus ist noch völlig ungelöst — was ist deine Vermutung?",
+      "retry_count": 0,
+      "post_id": "122121273429554203"
+    },
+    {
+      "id": "facebook_fr_2365790631000441",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "2365790631000441",
+      "publish_at_utc": "2026-12-30T13:30:00Z",
+      "comment_text": "Le plus fou avec 1600 km de fond marin morts : L'agonie des abysses, c'est ce qu'on ignore encore — quelle est votre théorie ?",
+      "retry_count": 0,
+      "post_id": "122120329047560238"
+    },
+    {
+      "id": "facebook_pt_1163844516477673",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "1163844516477673",
+      "publish_at_utc": "2026-12-30T17:00:00Z",
+      "comment_text": "O mais impressionante sobre O Fundo do Mar Morreu ainda está sem resposta — o que você acha que realmente aconteceu?",
+      "retry_count": 0,
+      "post_id": "122118324429554752"
+    },
+    {
+      "id": "facebook_ja_1178455931462616",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1178455931462616",
+      "publish_at_utc": "2026-12-30T04:30:00Z",
+      "comment_text": "深海無酸素帯の急速な拡大は今の物理学で説明できると思いますか？それとも未知の現象でしょうか？",
+      "retry_count": 0,
+      "post_id": "122119424379570875"
+    },
+    {
+      "id": "facebook_ko_1149306574763786",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "1149306574763786",
+      "publish_at_utc": "2026-12-30T05:00:00Z",
+      "comment_text": "현대 물리학으로 심해 산소 부족 현상 및 데드존을 설명할 수 있을까요, 아니면 전혀 새로운 비밀이 숨어 있을까요?",
+      "retry_count": 0,
+      "post_id": "122115371169570305"
     }
   ]
 }

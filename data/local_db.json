@@ -2989,6 +2989,62 @@
       "script_hash": "2ee8be9e5bfc2474c4866a2d07ea96dcd24b583da8b2ca5ef0d53305f13fa07a",
       "video_type": "short",
       "created_at": "2026-12-29T19:13:37.802698+00:00"
+    },
+    {
+      "topic_slug": "ocean-dead-zones-thermal-collapse",
+      "core_subject": "Abyssal Ocean Dead Zones",
+      "title": "1,000 Miles of Ocean Floor Just Went Dead (Part 4/5)",
+      "script_hash": "a69fcd03b69352fb5f29f65a0765ae676c31f6c4aebbcbc5ccf0d0d3688965fa",
+      "video_type": "short",
+      "created_at": "2026-12-30T00:15:27.343002+00:00"
+    },
+    {
+      "topic_slug": "ocean-dead-zones-thermal-collapse",
+      "core_subject": "Abyssal Ocean Dead Zones",
+      "title": "El fondo marino colapsa Parte 4/5",
+      "script_hash": "a69fcd03b69352fb5f29f65a0765ae676c31f6c4aebbcbc5ccf0d0d3688965fa",
+      "video_type": "short",
+      "created_at": "2026-12-30T00:15:27.394627+00:00"
+    },
+    {
+      "topic_slug": "ocean-dead-zones-thermal-collapse",
+      "core_subject": "Abyssal Ocean Dead Zones",
+      "title": "Tödliche Stille: 1.600km Ozeanboden sterben aus (Teil 4/5)",
+      "script_hash": "a69fcd03b69352fb5f29f65a0765ae676c31f6c4aebbcbc5ccf0d0d3688965fa",
+      "video_type": "short",
+      "created_at": "2026-12-30T00:15:27.467618+00:00"
+    },
+    {
+      "topic_slug": "ocean-dead-zones-thermal-collapse",
+      "core_subject": "Abyssal Ocean Dead Zones",
+      "title": "1600 km de fond marin morts : L'agonie des abysses (Partie 4/5)",
+      "script_hash": "a69fcd03b69352fb5f29f65a0765ae676c31f6c4aebbcbc5ccf0d0d3688965fa",
+      "video_type": "short",
+      "created_at": "2026-12-30T00:15:27.530549+00:00"
+    },
+    {
+      "topic_slug": "ocean-dead-zones-thermal-collapse",
+      "core_subject": "Abyssal Ocean Dead Zones",
+      "title": "O Fundo do Mar Morreu (Parte 4/5)",
+      "script_hash": "a69fcd03b69352fb5f29f65a0765ae676c31f6c4aebbcbc5ccf0d0d3688965fa",
+      "video_type": "short",
+      "created_at": "2026-12-30T00:15:27.578214+00:00"
+    },
+    {
+      "topic_slug": "ocean-dead-zones-thermal-collapse",
+      "core_subject": "Abyssal Ocean Dead Zones",
+      "title": "深海1600キロが突如酸欠に…海底デッドゾーン拡大の恐怖 第4話",
+      "script_hash": "a69fcd03b69352fb5f29f65a0765ae676c31f6c4aebbcbc5ccf0d0d3688965fa",
+      "video_type": "short",
+      "created_at": "2026-12-30T00:15:27.639663+00:00"
+    },
+    {
+      "topic_slug": "ocean-dead-zones-thermal-collapse",
+      "core_subject": "Abyssal Ocean Dead Zones",
+      "title": "심해 1,600km가 죽음의 땅으로 변했다 (파트 4/5)",
+      "script_hash": "a69fcd03b69352fb5f29f65a0765ae676c31f6c4aebbcbc5ccf0d0d3688965fa",
+      "video_type": "short",
+      "created_at": "2026-12-30T00:15:27.693759+00:00"
     }
   ],
   "used_media_ids": [
@@ -21987,6 +22043,69 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "ocean-dead-zones-thermal-collapse",
+      "title": "1,000 Miles of Ocean Floor Just Went Dead (Part 4/5)",
+      "script_hash": "a69fcd03b69352fb5f29f65a0765ae676c31f6c4aebbcbc5ccf0d0d3688965fa",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_ocean-dead-zones-thermal-collapse.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "slot": "short2",
+        "duration": 53.78,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "A massive, oxygen-starved desert is expanding across the ocean floor, suffocating everything in its path. These abyssal dead zones are growing at speeds that defy current climate models.\n* Oxygen levels have dropped by 90% in these localized trenches.\n* The affected area spans over 1,000 miles of seafloor.\n* Microbial life is being replaced by toxic hydrogen sulfide plumes.",
+          "hashtags": [
+            "#OceanMystery",
+            "#AbyssalZone",
+            "#MarineScience",
+            "#ClimateAnomaly",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "deep ocean",
+            "abyssal plain",
+            "oceanography",
+            "marine biology",
+            "dead zone",
+            "climate change",
+            "underwater mystery",
+            "deep sea exploration",
+            "ocean floor",
+            "scientific discovery",
+            "horizon archive",
+            "deep ocean trench",
+            "benthic zone",
+            "geology",
+            "ocean current",
+            "earth science",
+            "oxygen depletion",
+            "ocean research",
+            "abyssal dead zone",
+            "underwater anomalies"
+          ]
+        },
+        "facebook": {
+          "caption": "A 1,000-mile stretch of the ocean floor has suddenly turned into a toxic, lifeless void.\nScientists are watching in silence as the oxygen vanishes, leaving behind a sterile abyss where nothing survives."
+        }
+      },
+      "id": "90ad3f08a4e5829427db8afcc9afb4ea",
+      "created_at": "2026-12-30T00:15:27.752566+00:00",
+      "updated_at": "2026-12-30T01:40:38.008572+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -25927,45 +26046,45 @@
   "series_state": {
     "de": {
       "series_number": 6,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-29T21:06:30.262791+00:00"
+      "updated_at": "2026-12-30T01:40:37.866377+00:00"
     },
     "es": {
       "series_number": 6,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-29T21:06:30.214680+00:00"
+      "updated_at": "2026-12-30T01:40:37.835030+00:00"
     },
     "en": {
       "series_number": 6,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-29T21:06:30.165976+00:00"
+      "updated_at": "2026-12-30T01:40:37.803122+00:00"
     },
     "ja": {
       "series_number": 6,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-29T21:06:30.408946+00:00"
+      "updated_at": "2026-12-30T01:40:37.962487+00:00"
     },
     "ko": {
       "series_number": 6,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-29T21:06:30.457711+00:00"
+      "updated_at": "2026-12-30T01:40:37.994609+00:00"
     },
     "pt": {
       "series_number": 6,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-29T21:06:30.359592+00:00"
+      "updated_at": "2026-12-30T01:40:37.930117+00:00"
     },
     "fr": {
       "series_number": 6,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2026-12-29T21:06:30.311503+00:00"
+      "updated_at": "2026-12-30T01:40:37.898427+00:00"
     }
   },
   "published_slots": {},
