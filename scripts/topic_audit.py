@@ -199,7 +199,7 @@ def audit_facebook_pages(cache: Dict[str, Any], now_utc: datetime) -> Dict[str, 
         # Paginate full archive of videos on this Page
         url: Optional[str] = f"https://graph.facebook.com/v21.0/{page_id}/videos"
         params: Optional[Dict[str, Any]] = {
-            "fields": "id,title,description,created_time,length",
+            "fields": "id,title,description,created_time,length,views",
             "limit": 50,
             "access_token": fb_token,
         }
@@ -224,6 +224,7 @@ def audit_facebook_pages(cache: Dict[str, Any], now_utc: datetime) -> Dict[str, 
                     title = item.get("title") or existing.get("title") or "(untitled)"
                     desc = item.get("description") or existing.get("description") or ""
                     duration_sec = float(item.get("length") or existing.get("duration_sec") or 0.0)
+                    direct_views = int(item.get("views") or 0)
 
                     pub_dt = _parse_iso_dt(created_at)
                     age_hours = ((now_utc - pub_dt).total_seconds() / 3600.0) if pub_dt else 999.0
@@ -237,7 +238,7 @@ def audit_facebook_pages(cache: Dict[str, Any], now_utc: datetime) -> Dict[str, 
                         "topic_pillar": existing.get("topic_pillar") or _classify_topic(title, desc),
                         "published_at": created_at,
                         "duration_sec": duration_sec,
-                        "views": int(existing.get("views", 0)),
+                        "views": max(int(existing.get("views", 0) or 0), direct_views),
                         "avg_time_watched_ms": float(existing.get("avg_time_watched_ms", 0.0)),
                         "retention_ratio": float(existing.get("retention_ratio", 0.0)),
                         "view_history": existing.get("view_history", []),
@@ -267,11 +268,11 @@ def audit_facebook_pages(cache: Dict[str, Any], now_utc: datetime) -> Dict[str, 
                         ins = fut.result()
                         if ins.get("ok"):
                             m = ins.get("metrics") or {}
-                            views = int(m.get("total_video_views", entry["views"]) or 0)
+                            ins_views = int(m.get("total_video_views", 0) or 0)
                             avg_ms = float(m.get("total_video_avg_time_watched", entry["avg_time_watched_ms"]) or 0.0)
                             dur = entry.get("duration_sec") or 0.0
                             ret = min(1.0, (avg_ms / 1000.0) / dur) if dur > 0 and avg_ms > 0 else 0.0
-                            entry["views"] = views
+                            entry["views"] = max(int(entry.get("views", 0) or 0), ins_views)
                             entry["avg_time_watched_ms"] = avg_ms
                             entry["retention_ratio"] = round(ret, 4)
                             entry["last_fetched_at"] = now_utc.isoformat()

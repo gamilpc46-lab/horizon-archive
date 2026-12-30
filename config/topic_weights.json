@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "horizon-archive",
-  "generated_at_utc": "2026-12-29T11:32:19.922084+00:00",
+  "generated_at_utc": "2026-12-30T17:48:37.584739+00:00",
   "scoring_formula": "0.70 * cumulative(views + retention) + 0.30 * recent_7_14d_momentum",
   "allocation_policy": {
     "top_performers_share": 0.75,
@@ -9,116 +9,116 @@
     "min_video_age_hours": 48
   },
   "pages": {
-    "eligible_videos": 643,
-    "skipped_under_48h": 49,
+    "eligible_videos": 684,
+    "skipped_under_48h": 35,
     "topic_weights": {
-      "black_holes_singularities": 0.1429,
-      "deep_space_cosmology": 0.1429,
-      "planetary_mysteries": 0.1429,
-      "quantum_physics_time": 0.1429,
-      "earth_abyssal_anomalies": 0.1429,
-      "ancient_cosmic_artifacts": 0.1429,
-      "general_cosmic_mystery": 0.1429
+      "ancient_cosmic_artifacts": 0.2236,
+      "quantum_physics_time": 0.1664,
+      "earth_abyssal_anomalies": 0.1593,
+      "planetary_mysteries": 0.1332,
+      "black_holes_singularities": 0.1266,
+      "deep_space_cosmology": 0.1062,
+      "general_cosmic_mystery": 0.0847
     },
     "language_ranking": [
       {
         "lang": "en",
-        "videos_audited": 98,
-        "total_views": 0,
-        "avg_blended_score": 0.0
-      },
-      {
-        "lang": "es",
-        "videos_audited": 92,
-        "total_views": 0,
-        "avg_blended_score": 0.0
-      },
-      {
-        "lang": "de",
-        "videos_audited": 94,
-        "total_views": 0,
-        "avg_blended_score": 0.0
+        "videos_audited": 103,
+        "total_views": 47052,
+        "avg_blended_score": 29.72
       },
       {
         "lang": "fr",
-        "videos_audited": 92,
-        "total_views": 0,
-        "avg_blended_score": 0.0
+        "videos_audited": 98,
+        "total_views": 44184,
+        "avg_blended_score": 21.17
       },
       {
-        "lang": "pt",
-        "videos_audited": 94,
-        "total_views": 0,
-        "avg_blended_score": 0.0
+        "lang": "es",
+        "videos_audited": 98,
+        "total_views": 9587,
+        "avg_blended_score": 16.6
+      },
+      {
+        "lang": "de",
+        "videos_audited": 100,
+        "total_views": 12333,
+        "avg_blended_score": 13.37
       },
       {
         "lang": "ja",
-        "videos_audited": 87,
-        "total_views": 0,
-        "avg_blended_score": 0.0
+        "videos_audited": 93,
+        "total_views": 2303,
+        "avg_blended_score": 11.56
       },
       {
         "lang": "ko",
-        "videos_audited": 86,
-        "total_views": 0,
-        "avg_blended_score": 0.0
+        "videos_audited": 92,
+        "total_views": 3756,
+        "avg_blended_score": 11.19
+      },
+      {
+        "lang": "pt",
+        "videos_audited": 100,
+        "total_views": 4821,
+        "avg_blended_score": 10.58
       }
     ]
   },
   "channels": {
-    "eligible_videos": 552,
+    "eligible_videos": 579,
     "skipped_under_48h": 0,
     "topic_weights": {
-      "deep_space_cosmology": 0.1661,
-      "black_holes_singularities": 0.1617,
-      "general_cosmic_mystery": 0.1524,
-      "quantum_physics_time": 0.1417,
-      "earth_abyssal_anomalies": 0.1378,
-      "planetary_mysteries": 0.1288,
-      "ancient_cosmic_artifacts": 0.1115
+      "deep_space_cosmology": 0.1689,
+      "black_holes_singularities": 0.1574,
+      "general_cosmic_mystery": 0.1536,
+      "quantum_physics_time": 0.143,
+      "earth_abyssal_anomalies": 0.1383,
+      "planetary_mysteries": 0.1252,
+      "ancient_cosmic_artifacts": 0.1137
     },
     "language_ranking": [
       {
         "lang": "ja",
-        "videos_audited": 78,
-        "total_views": 22023,
-        "avg_blended_score": 36.1
+        "videos_audited": 81,
+        "total_views": 22422,
+        "avg_blended_score": 35.83
       },
       {
         "lang": "es",
-        "videos_audited": 76,
-        "total_views": 18026,
-        "avg_blended_score": 33.85
+        "videos_audited": 80,
+        "total_views": 18059,
+        "avg_blended_score": 33.06
       },
       {
         "lang": "ko",
-        "videos_audited": 78,
-        "total_views": 17052,
-        "avg_blended_score": 31.15
+        "videos_audited": 81,
+        "total_views": 17622,
+        "avg_blended_score": 31.43
       },
       {
         "lang": "fr",
-        "videos_audited": 77,
-        "total_views": 9123,
-        "avg_blended_score": 29.16
+        "videos_audited": 81,
+        "total_views": 9151,
+        "avg_blended_score": 28.28
       },
       {
         "lang": "pt",
-        "videos_audited": 77,
-        "total_views": 10178,
-        "avg_blended_score": 28.83
+        "videos_audited": 82,
+        "total_views": 10200,
+        "avg_blended_score": 27.88
       },
       {
         "lang": "de",
-        "videos_audited": 80,
-        "total_views": 4610,
-        "avg_blended_score": 20.04
+        "videos_audited": 84,
+        "total_views": 4613,
+        "avg_blended_score": 18.84
       },
       {
         "lang": "en",
-        "videos_audited": 86,
-        "total_views": 2216,
-        "avg_blended_score": 18.2
+        "videos_audited": 90,
+        "total_views": 2223,
+        "avg_blended_score": 17.76
       }
     ]
   }
