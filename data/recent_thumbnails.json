@@ -293,6 +293,55 @@
       "bg_hash": "e2b8c4a0410ef933",
       "pixabay_id": "",
       "timestamp_utc": "2026-12-29T05:01:59Z"
+    },
+    {
+      "lang": "en",
+      "hook_text_norm": "magnetic field collapse",
+      "bg_hash": "ab11eab1202dae13",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-30T04:05:42Z"
+    },
+    {
+      "lang": "es",
+      "hook_text_norm": "colapso imposible",
+      "bg_hash": "ab11eab1202dae13",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-30T04:28:54Z"
+    },
+    {
+      "lang": "de",
+      "hook_text_norm": "magnetfeld zerstört",
+      "bg_hash": "ab11eab1202dae13",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-30T04:43:38Z"
+    },
+    {
+      "lang": "fr",
+      "hook_text_norm": "rupture physique impossible",
+      "bg_hash": "ab11eab1202dae13",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-30T04:55:11Z"
+    },
+    {
+      "lang": "pt",
+      "hook_text_norm": "campo magnético desintegrado",
+      "bg_hash": "ab11eab1202dae13",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-30T05:14:17Z"
+    },
+    {
+      "lang": "ja",
+      "hook_text_norm": "磁場が瞬時に消滅",
+      "bg_hash": "ab11eab1202dae13",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-30T05:32:55Z"
+    },
+    {
+      "lang": "ko",
+      "hook_text_norm": "사라진 자기장 벽",
+      "bg_hash": "ab11eab1202dae13",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-30T05:46:29Z"
     }
   ]
 }

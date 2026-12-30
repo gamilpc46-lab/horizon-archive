@@ -99,6 +99,69 @@
       "comment_text": "O mais impressionante sobre O Fundo do Mar Morreu ainda está sem resposta — o que você acha que realmente aconteceu?",
       "retry_count": 0,
       "post_id": "122118324429554752"
+    },
+    {
+      "id": "facebook_en_2136736677728849",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "2136736677728849",
+      "publish_at_utc": "2026-12-31T00:30:00Z",
+      "comment_text": "Quick question — what surprised you most about SGR 0418+5729 Magnetic Field Reconfiguration? Follow Horizon Archive so you catch tomorrow's mystery!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_es_2364919947628024",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "2364919947628024",
+      "publish_at_utc": "2026-12-31T01:00:00Z",
+      "comment_text": "¿Crees que la física actual basta para explicar Reconfiguración magnética de la magnetar SGR 0418+5729, o falta algo enorme? ¡Cuéntanos tu teoría!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_de_1508888594550731",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "1508888594550731",
+      "publish_at_utc": "2026-12-30T18:30:00Z",
+      "comment_text": "Das Verrückteste an Magnetfeld-Rekonfiguration des Magnetars SGR 0418+5729 ist noch völlig ungelöst — was ist deine Vermutung?",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_fr_2170751590468986",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "2170751590468986",
+      "publish_at_utc": "2026-12-30T19:00:00Z",
+      "comment_text": "Le plus fou avec Reconfiguration du champ magnétique de SGR 0418+5729, c'est ce qu'on ignore encore — quelle est votre théorie ?",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_pt_4429879500657779",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "4429879500657779",
+      "publish_at_utc": "2026-12-30T22:30:00Z",
+      "comment_text": "O mais impressionante sobre Reconfiguração magnética do magnetar SGR 0418+5729 ainda está sem resposta — o que você acha que realmente aconteceu?",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ja_1486921223548843",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1486921223548843",
+      "publish_at_utc": "2026-12-30T10:30:00Z",
+      "comment_text": "ちょっとした質問ですが、マグネターSGR 0418+5729の磁場崩壊現象で一番驚いたのはどこですか？次回の謎も見逃さないようフォローしてください！",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ko_2153797965247660",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "2153797965247660",
+      "publish_at_utc": "2026-12-30T11:00:00Z",
+      "comment_text": "SGR 0418+5729 마그네타 자기장 붕괴 현상에는 아직도 풀리지 않은 부분이 남아 있습니다. 여러분의 생각은 어떤가요?",
+      "retry_count": 0
     }
   ]
 }
