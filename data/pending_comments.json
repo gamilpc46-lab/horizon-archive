@@ -99,6 +99,69 @@
       "comment_text": "Você acha que a física atual explica Colisão do Juízo Final: O Fragmento de Gelo ou ainda falta algo gigante? Qual é o seu palpite?",
       "retry_count": 0,
       "post_id": "122118580881554752"
+    },
+    {
+      "id": "facebook_en_29944296965199014",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "29944296965199014",
+      "publish_at_utc": "2027-01-01T00:30:00Z",
+      "comment_text": "Quick question — what surprised you most about neutron star collision velocity? Follow Horizon Archive so you catch tomorrow's mystery!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_es_2184273353295255",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "2184273353295255",
+      "publish_at_utc": "2027-01-01T01:00:00Z",
+      "comment_text": "Lo más loco de Una estrella muerta se dirige a nosotros a 6 millones de km/h es lo que aún nadie puede explicar — ¿tú qué opinas?",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_de_1822691302168815",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "1822691302168815",
+      "publish_at_utc": "2026-12-31T18:30:00Z",
+      "comment_text": "Das Verrückteste an Toter Stern rast mit 6,4 Mio. km/h auf uns zu ist noch völlig ungelöst — was ist deine Vermutung?",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_fr_1833253321280017",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "1833253321280017",
+      "publish_at_utc": "2026-12-31T19:00:00Z",
+      "comment_text": "Pensez-vous que la physique actuelle suffit à expliquer collision d'étoile à neutrons ? Donnez votre avis !",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_pt_1871292680428814",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "1871292680428814",
+      "publish_at_utc": "2026-12-31T22:30:00Z",
+      "comment_text": "Pergunta rápida: o que mais te surpreendeu em colisão de estrela de nêutrons em alta velocidade? Siga a página para não perder a continuação!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ja_1715683473532358",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1715683473532358",
+      "publish_at_utc": "2026-12-31T10:30:00Z",
+      "comment_text": "ちょっとした質問ですが、中性子星の超高速移動と衝突リスクで一番驚いたのはどこですか？次回の謎も見逃さないようフォローしてください！",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ko_1550517590268566",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "1550517590268566",
+      "publish_at_utc": "2026-12-31T11:00:00Z",
+      "comment_text": "현대 물리학으로 중성자별 초고속 충돌 궤도을 설명할 수 있을까요, 아니면 전혀 새로운 비밀이 숨어 있을까요?",
+      "retry_count": 0
     }
   ]
 }

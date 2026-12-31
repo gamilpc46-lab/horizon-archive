@@ -3213,6 +3213,62 @@
       "script_hash": "f9be8bb3e7e17a5e1561e9e1e3b7aebee982b9197e21dadde62f68e41ecde8e7",
       "video_type": "short",
       "created_at": "2026-12-31T00:19:53.360458+00:00"
+    },
+    {
+      "topic_slug": "rogue-neutron-star-collision-path",
+      "core_subject": "neutron star collision velocity",
+      "title": "A Dead Star Is Hurtling Toward Us at 4 Million MPH",
+      "script_hash": "524a3de2fb75b10be2b7d297d562140369c946ec50e60801dc1898277477e172",
+      "video_type": "long",
+      "created_at": "2026-12-31T04:21:03.756605+00:00"
+    },
+    {
+      "topic_slug": "rogue-neutron-star-collision-path",
+      "core_subject": "neutron star collision velocity",
+      "title": "Una estrella muerta se dirige a nosotros a 6 millones de km/h",
+      "script_hash": "524a3de2fb75b10be2b7d297d562140369c946ec50e60801dc1898277477e172",
+      "video_type": "long",
+      "created_at": "2026-12-31T04:21:03.821411+00:00"
+    },
+    {
+      "topic_slug": "rogue-neutron-star-collision-path",
+      "core_subject": "neutron star collision velocity",
+      "title": "Toter Stern rast mit 6,4 Mio. km/h auf uns zu",
+      "script_hash": "524a3de2fb75b10be2b7d297d562140369c946ec50e60801dc1898277477e172",
+      "video_type": "long",
+      "created_at": "2026-12-31T04:21:03.871611+00:00"
+    },
+    {
+      "topic_slug": "rogue-neutron-star-collision-path",
+      "core_subject": "neutron star collision velocity",
+      "title": "Une étoile morte fonce vers nous à 6,4 millions de km/h",
+      "script_hash": "524a3de2fb75b10be2b7d297d562140369c946ec50e60801dc1898277477e172",
+      "video_type": "long",
+      "created_at": "2026-12-31T04:21:03.922413+00:00"
+    },
+    {
+      "topic_slug": "rogue-neutron-star-collision-path",
+      "core_subject": "neutron star collision velocity",
+      "title": "Estrela morta a 6 milhões de km/h: o que vem na nossa direção?",
+      "script_hash": "524a3de2fb75b10be2b7d297d562140369c946ec50e60801dc1898277477e172",
+      "video_type": "long",
+      "created_at": "2026-12-31T04:21:03.973831+00:00"
+    },
+    {
+      "topic_slug": "rogue-neutron-star-collision-path",
+      "core_subject": "neutron star collision velocity",
+      "title": "時速640万キロで突進する「死んだ星」がこちらに向かっている",
+      "script_hash": "524a3de2fb75b10be2b7d297d562140369c946ec50e60801dc1898277477e172",
+      "video_type": "long",
+      "created_at": "2026-12-31T04:21:04.032122+00:00"
+    },
+    {
+      "topic_slug": "rogue-neutron-star-collision-path",
+      "core_subject": "neutron star collision velocity",
+      "title": "시속 600만 km로 지구를 향해 돌진하는 죽은 별의 정체",
+      "script_hash": "524a3de2fb75b10be2b7d297d562140369c946ec50e60801dc1898277477e172",
+      "video_type": "long",
+      "created_at": "2026-12-31T04:21:04.081073+00:00"
     }
   ],
   "used_media_ids": [
@@ -22461,6 +22517,70 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "rogue-neutron-star-collision-path",
+      "title": "A Dead Star Is Hurtling Toward Us at 4 Million MPH",
+      "script_hash": "524a3de2fb75b10be2b7d297d562140369c946ec50e60801dc1898277477e172",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_rogue-neutron-star-collision-path.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_rogue-neutron-star-collision-path_en.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "medium",
+        "region": "all",
+        "duration": 276.873875,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Deep within the silent expanse of the intergalactic void, a collapsed core of a once-massive star is screaming through space. Traveling at four million miles per hour, this ultra-dense remnant is not just a scientific curiosity—it is a kinetic juggernaut capable of tearing through planetary systems without slowing down. Current observation data confirms its trajectory is locked, defying standard gravitational models.\n\nThis documentary explores the physics of hyper-velocity stellar remnants and the catastrophic implications of an interstellar collision. We analyze the energy output of such an object and the specific, terrifying mechanics that allow a core the size of a city to exert more force than a thousand suns combined. \n\nWe uncover the hidden signals from the deep field, revealing that our galaxy is not as empty as it appears. Understanding these rogue behemoths is the key to unlocking the volatile nature of the universe. Subscribe for the deeper cosmic archive as we map the most dangerous objects currently moving through the dark.\n\nKey Discoveries:\n1. Hyper-velocity stellar remnants exceeding 4 million MPH.\n2. The mechanism of gravitational slingshotting within empty voids.\n3. Why dense neutron matter remains stable at extreme speeds.\n4. The lack of detectable electromagnetic signatures during transit.\n5. Future trajectory mapping of rogue galactic wanderers.\n\n#Astrophysics #SpaceMysteries #NeutronStars #HorizonArchive #CosmicThreats",
+          "hashtags": [
+            "#Astrophysics",
+            "#SpaceMysteries",
+            "#NeutronStars",
+            "#HorizonArchive",
+            "#CosmicThreats"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "science documentary",
+            "horizon archive",
+            "neutron star",
+            "rogue star",
+            "deep space",
+            "astronomy",
+            "physics",
+            "cosmic disaster",
+            "interstellar",
+            "galactic mysteries",
+            "high velocity star",
+            "space exploration",
+            "dark matter",
+            "stellar remnants",
+            "space phenomenon",
+            "universe scale",
+            "extreme physics"
+          ]
+        },
+        "facebook": {
+          "caption": "A dead star, no larger than a city, is carving a path through the galaxy at 4 million miles per hour. It leaves no light, only gravitational chaos in its wake. As it nears our neighborhood, we investigate the impossible physics keeping this juggernaut in motion. Is there anywhere to hide when a stellar core comes calling? #Astrophysics #DeepSpace #HorizonArchive"
+        }
+      },
+      "id": "070fa849ce71a945db1d3516949f1f3a",
+      "created_at": "2026-12-31T04:21:04.128824+00:00",
+      "updated_at": "2026-12-31T06:06:12.746832+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],

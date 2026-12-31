@@ -342,6 +342,55 @@
       "bg_hash": "ab11eab1202dae13",
       "pixabay_id": "",
       "timestamp_utc": "2026-12-30T05:46:29Z"
+    },
+    {
+      "lang": "en",
+      "hook_text_norm": "it s coming fast",
+      "bg_hash": "bed733b181fb65b9",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-31T04:03:09Z"
+    },
+    {
+      "lang": "de",
+      "hook_text_norm": "tödlicher raser",
+      "bg_hash": "bed733b181fb65b9",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-31T04:09:01Z"
+    },
+    {
+      "lang": "es",
+      "hook_text_norm": "viene hacia aquí",
+      "bg_hash": "bed733b181fb65b9",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-31T04:10:01Z"
+    },
+    {
+      "lang": "fr",
+      "hook_text_norm": "trajectoire mortelle",
+      "bg_hash": "bed733b181fb65b9",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-31T04:11:34Z"
+    },
+    {
+      "lang": "pt",
+      "hook_text_norm": "velocidade impossível",
+      "bg_hash": "bed733b181fb65b9",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-31T04:14:18Z"
+    },
+    {
+      "lang": "ja",
+      "hook_text_norm": "宇宙の暴走星",
+      "bg_hash": "bed733b181fb65b9",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-31T04:14:42Z"
+    },
+    {
+      "lang": "ko",
+      "hook_text_norm": "시속 600만km 돌진",
+      "bg_hash": "bed733b181fb65b9",
+      "pixabay_id": "",
+      "timestamp_utc": "2026-12-31T04:18:35Z"
     }
   ]
 }
