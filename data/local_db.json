@@ -3157,6 +3157,62 @@
       "script_hash": "4194e92b46d14540ef9c46d7505bdcb57e007a2363405ce1ff681d5cac91fde4",
       "video_type": "short",
       "created_at": "2026-12-30T19:15:27.076060+00:00"
+    },
+    {
+      "topic_slug": "rogue-cometary-ice-sheath",
+      "core_subject": "Oort Cloud massive cometary impact physics",
+      "title": "A 500-Mile Ice Shard Hits Earth At 150,000 MPH (Part 1/5)",
+      "script_hash": "f9be8bb3e7e17a5e1561e9e1e3b7aebee982b9197e21dadde62f68e41ecde8e7",
+      "video_type": "short",
+      "created_at": "2026-12-31T00:19:53.116480+00:00"
+    },
+    {
+      "topic_slug": "rogue-cometary-ice-sheath",
+      "core_subject": "Oort Cloud massive cometary impact physics",
+      "title": "Un coloso de hielo se dirige hacia nosotros (Parte 1/5)",
+      "script_hash": "f9be8bb3e7e17a5e1561e9e1e3b7aebee982b9197e21dadde62f68e41ecde8e7",
+      "video_type": "short",
+      "created_at": "2026-12-31T00:19:53.164330+00:00"
+    },
+    {
+      "topic_slug": "rogue-cometary-ice-sheath",
+      "core_subject": "Oort Cloud massive cometary impact physics",
+      "title": "Eis-Gigant rast auf uns zu: 800km Schicksalsschlag (Teil 1/5)",
+      "script_hash": "f9be8bb3e7e17a5e1561e9e1e3b7aebee982b9197e21dadde62f68e41ecde8e7",
+      "video_type": "short",
+      "created_at": "2026-12-31T00:19:53.200711+00:00"
+    },
+    {
+      "topic_slug": "rogue-cometary-ice-sheath",
+      "core_subject": "Oort Cloud massive cometary impact physics",
+      "title": "Un fragment de glace de 800km fonce sur nous (Partie 1/5)",
+      "script_hash": "f9be8bb3e7e17a5e1561e9e1e3b7aebee982b9197e21dadde62f68e41ecde8e7",
+      "video_type": "short",
+      "created_at": "2026-12-31T00:19:53.237655+00:00"
+    },
+    {
+      "topic_slug": "rogue-cometary-ice-sheath",
+      "core_subject": "Oort Cloud massive cometary impact physics",
+      "title": "Colisão do Juízo Final: O Fragmento de Gelo (Parte 1/5)",
+      "script_hash": "f9be8bb3e7e17a5e1561e9e1e3b7aebee982b9197e21dadde62f68e41ecde8e7",
+      "video_type": "short",
+      "created_at": "2026-12-31T00:19:53.274364+00:00"
+    },
+    {
+      "topic_slug": "rogue-cometary-ice-sheath",
+      "core_subject": "Oort Cloud massive cometary impact physics",
+      "title": "時速24万kmの巨大氷塊が迫る：地球壊滅のカウントダウン 第1/5話",
+      "script_hash": "f9be8bb3e7e17a5e1561e9e1e3b7aebee982b9197e21dadde62f68e41ecde8e7",
+      "video_type": "short",
+      "created_at": "2026-12-31T00:19:53.308774+00:00"
+    },
+    {
+      "topic_slug": "rogue-cometary-ice-sheath",
+      "core_subject": "Oort Cloud massive cometary impact physics",
+      "title": "초속 67km 얼음 파편의 지구 추락 (파트 1/5)",
+      "script_hash": "f9be8bb3e7e17a5e1561e9e1e3b7aebee982b9197e21dadde62f68e41ecde8e7",
+      "video_type": "short",
+      "created_at": "2026-12-31T00:19:53.360458+00:00"
     }
   ],
   "used_media_ids": [
@@ -22342,6 +22398,69 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "rogue-cometary-ice-sheath",
+      "title": "A 500-Mile Ice Shard Hits Earth At 150,000 MPH (Part 1/5)",
+      "script_hash": "f9be8bb3e7e17a5e1561e9e1e3b7aebee982b9197e21dadde62f68e41ecde8e7",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_rogue-cometary-ice-sheath.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "slot": "short2",
+        "duration": 47.5,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "An invisible mountain of ice is barreling toward the inner solar system at impossible speeds. This massive frozen anomaly remains undetected until it is far too late to track its trajectory.",
+          "hashtags": [
+            "#SpaceMystery",
+            "#CometAnomaly",
+            "#CosmicImpact",
+            "#DeepSpace",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "space documentary",
+            "astronomy",
+            "oort cloud",
+            "comet impact",
+            "horizon archive",
+            "science mystery",
+            "cosmic paradox",
+            "astrophysics",
+            "solar system",
+            "space anomaly",
+            "massive ice shard",
+            "celestial mechanics",
+            "planetary defense",
+            "deep space",
+            "orbital dynamics",
+            "space exploration",
+            "physics",
+            "universe",
+            "interstellar",
+            "science"
+          ]
+        },
+        "facebook": {
+          "caption": "A frozen monolith the size of a state is currently crossing the outer solar system.\nWhat happens when an object this massive enters our gravity well without warning?"
+        }
+      },
+      "id": "2e15eb70664392b3f359f34cb5b07e5e",
+      "created_at": "2026-12-31T00:19:53.407194+00:00",
+      "updated_at": "2026-12-31T01:56:00.132770+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -26282,45 +26401,45 @@
   "series_state": {
     "de": {
       "series_number": 7,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-30T20:54:43.410693+00:00"
+      "updated_at": "2026-12-31T01:55:59.951572+00:00"
     },
     "es": {
       "series_number": 7,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-30T20:54:43.359383+00:00"
+      "updated_at": "2026-12-31T01:55:59.911166+00:00"
     },
     "en": {
       "series_number": 7,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-30T20:54:43.307606+00:00"
+      "updated_at": "2026-12-31T01:55:59.870247+00:00"
     },
     "ja": {
       "series_number": 7,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-30T20:54:43.567651+00:00"
+      "updated_at": "2026-12-31T01:56:00.074180+00:00"
     },
     "ko": {
       "series_number": 7,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-30T20:54:43.618569+00:00"
+      "updated_at": "2026-12-31T01:56:00.115060+00:00"
     },
     "pt": {
       "series_number": 7,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-30T20:54:43.516838+00:00"
+      "updated_at": "2026-12-31T01:56:00.032960+00:00"
     },
     "fr": {
       "series_number": 7,
-      "next_part": 1,
+      "next_part": 2,
       "series_theme": "",
-      "updated_at": "2026-12-30T20:54:43.464097+00:00"
+      "updated_at": "2026-12-31T01:55:59.992699+00:00"
     }
   },
   "published_slots": {},
