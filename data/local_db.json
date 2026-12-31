@@ -3269,6 +3269,62 @@
       "script_hash": "524a3de2fb75b10be2b7d297d562140369c946ec50e60801dc1898277477e172",
       "video_type": "long",
       "created_at": "2026-12-31T04:21:04.081073+00:00"
+    },
+    {
+      "topic_slug": "interstellar-lithosphere-fracture",
+      "core_subject": "Exoplanet crustal fragmentation",
+      "title": "A Planet's Crust Cracked Open: 5,000-Mile Rift (Part 2/5)",
+      "script_hash": "2ab7088d21ed1740285e7dd74bc507079bb1e2526f018a306fbf67b3fee31604",
+      "video_type": "short",
+      "created_at": "2026-12-31T19:11:36.400857+00:00"
+    },
+    {
+      "topic_slug": "interstellar-lithosphere-fracture",
+      "core_subject": "Exoplanet crustal fragmentation",
+      "title": "Este planeta se está partiendo a la mitad (Parte 2/5)",
+      "script_hash": "2ab7088d21ed1740285e7dd74bc507079bb1e2526f018a306fbf67b3fee31604",
+      "video_type": "short",
+      "created_at": "2026-12-31T19:11:36.447101+00:00"
+    },
+    {
+      "topic_slug": "interstellar-lithosphere-fracture",
+      "core_subject": "Exoplanet crustal fragmentation",
+      "title": "Planetensspalte Teil 2/5: Die Riss-Katastrophe",
+      "script_hash": "2ab7088d21ed1740285e7dd74bc507079bb1e2526f018a306fbf67b3fee31604",
+      "video_type": "short",
+      "created_at": "2026-12-31T19:11:36.488582+00:00"
+    },
+    {
+      "topic_slug": "interstellar-lithosphere-fracture",
+      "core_subject": "Exoplanet crustal fragmentation",
+      "title": "Une faille de 8 000 km déchire ce monde : Partie 2/5",
+      "script_hash": "2ab7088d21ed1740285e7dd74bc507079bb1e2526f018a306fbf67b3fee31604",
+      "video_type": "short",
+      "created_at": "2026-12-31T19:11:36.542746+00:00"
+    },
+    {
+      "topic_slug": "interstellar-lithosphere-fracture",
+      "core_subject": "Exoplanet crustal fragmentation",
+      "title": "Planeta partido ao meio: A fenda de 8.000km (Parte 2/5)",
+      "script_hash": "2ab7088d21ed1740285e7dd74bc507079bb1e2526f018a306fbf67b3fee31604",
+      "video_type": "short",
+      "created_at": "2026-12-31T19:11:36.591339+00:00"
+    },
+    {
+      "topic_slug": "interstellar-lithosphere-fracture",
+      "core_subject": "Exoplanet crustal fragmentation",
+      "title": "惑星が真っ二つ？8000kmの巨大亀裂の謎：第2/5話",
+      "script_hash": "2ab7088d21ed1740285e7dd74bc507079bb1e2526f018a306fbf67b3fee31604",
+      "video_type": "short",
+      "created_at": "2026-12-31T19:11:36.645027+00:00"
+    },
+    {
+      "topic_slug": "interstellar-lithosphere-fracture",
+      "core_subject": "Exoplanet crustal fragmentation",
+      "title": "행성을 반으로 가른 8,000km 균열의 정체 (파트 2/5)",
+      "script_hash": "2ab7088d21ed1740285e7dd74bc507079bb1e2526f018a306fbf67b3fee31604",
+      "video_type": "short",
+      "created_at": "2026-12-31T19:11:36.683560+00:00"
     }
   ],
   "used_media_ids": [
@@ -22581,6 +22637,69 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "interstellar-lithosphere-fracture",
+      "title": "A Planet's Crust Cracked Open: 5,000-Mile Rift (Part 2/5)",
+      "script_hash": "2ab7088d21ed1740285e7dd74bc507079bb1e2526f018a306fbf67b3fee31604",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_interstellar-lithosphere-fracture.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "slot": "short1",
+        "duration": 52.92,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "A tectonic anomaly on a distant exoplanet has split the entire surface into two. This massive geological fracture defies current planetary cooling models.",
+          "hashtags": [
+            "#ExoplanetMystery",
+            "#TectonicAnomaly",
+            "#SpaceGeology",
+            "#HorizonArchive",
+            "#CosmicCracks"
+          ],
+          "tags": [
+            "exoplanet",
+            "geology",
+            "space mystery",
+            "astrophysics",
+            "horizon archive",
+            "tectonic plates",
+            "deep space",
+            "planetary science",
+            "alien world",
+            "geological rift",
+            "cosmic phenomenon",
+            "astronomy",
+            "scientific discovery",
+            "universe",
+            "space exploration",
+            "physics",
+            "planetary evolution",
+            "crustal fracture",
+            "space documentary",
+            "science channel"
+          ]
+        },
+        "facebook": {
+          "caption": "A 5,000-mile gash has appeared on a planet that should be geologically dead.\nWhat is tearing this world apart from the inside?"
+        }
+      },
+      "id": "687c67833872461d778fb4d6291a2850",
+      "created_at": "2026-12-31T19:11:36.725358+00:00",
+      "updated_at": "2026-12-31T20:50:47.437913+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -26521,45 +26640,45 @@
   "series_state": {
     "de": {
       "series_number": 7,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-31T01:55:59.951572+00:00"
+      "updated_at": "2026-12-31T20:50:47.286324+00:00"
     },
     "es": {
       "series_number": 7,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-31T01:55:59.911166+00:00"
+      "updated_at": "2026-12-31T20:50:47.253579+00:00"
     },
     "en": {
       "series_number": 7,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-31T01:55:59.870247+00:00"
+      "updated_at": "2026-12-31T20:50:47.220645+00:00"
     },
     "ja": {
       "series_number": 7,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-31T01:56:00.074180+00:00"
+      "updated_at": "2026-12-31T20:50:47.388591+00:00"
     },
     "ko": {
       "series_number": 7,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-31T01:56:00.115060+00:00"
+      "updated_at": "2026-12-31T20:50:47.423298+00:00"
     },
     "pt": {
       "series_number": 7,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-31T01:56:00.032960+00:00"
+      "updated_at": "2026-12-31T20:50:47.354016+00:00"
     },
     "fr": {
       "series_number": 7,
-      "next_part": 2,
+      "next_part": 3,
       "series_theme": "",
-      "updated_at": "2026-12-31T01:55:59.992699+00:00"
+      "updated_at": "2026-12-31T20:50:47.319675+00:00"
     }
   },
   "published_slots": {},

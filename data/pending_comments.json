@@ -26,6 +26,76 @@
       "publish_at_utc": "2026-12-31T22:30:00Z",
       "comment_text": "Pergunta rápida: o que mais te surpreendeu em colisão de estrela de nêutrons em alta velocidade? Siga a página para não perder a continuação!",
       "retry_count": 0
+    },
+    {
+      "id": "facebook_en_1437684025110236",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "1437684025110236",
+      "publish_at_utc": "2027-01-01T14:00:00Z",
+      "comment_text": "Do you think Exoplanet crustal fragmentation can be explained with today's physics, or are we missing something huge? Follow for part two!",
+      "retry_count": 0,
+      "post_id": "122114916609568246"
+    },
+    {
+      "id": "facebook_es_1214589624251220",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "1214589624251220",
+      "publish_at_utc": "2027-01-01T14:30:00Z",
+      "comment_text": "Lo más loco de Fragmentación de la corteza de un exoplaneta es lo que aún nadie puede explicar — ¿tú qué opinas?",
+      "retry_count": 0,
+      "post_id": "122121100323551592"
+    },
+    {
+      "id": "facebook_de_1765708828594178",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "1765708828594178",
+      "publish_at_utc": "2027-01-01T08:00:00Z",
+      "comment_text": "Reicht unsere heutige Physik für Planetensspalte Teil 2/5: Die Riss-Katastrophe aus oder übersehen wir etwas Großes? Was denkst du?",
+      "retry_count": 0,
+      "post_id": "122121788811554203"
+    },
+    {
+      "id": "facebook_fr_29960595233574079",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "29960595233574079",
+      "publish_at_utc": "2027-01-01T08:30:00Z",
+      "comment_text": "Pensez-vous que la physique actuelle suffit à expliquer Fragmentation crustale exoplanétaire ? Donnez votre avis !",
+      "retry_count": 0,
+      "post_id": "122120890947560238"
+    },
+    {
+      "id": "facebook_pt_2636126380193177",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "2636126380193177",
+      "publish_at_utc": "2027-01-01T12:00:00Z",
+      "comment_text": "O mais impressionante sobre Fragmentação tectônica de exoplanetas ainda está sem resposta — o que você acha que realmente aconteceu?",
+      "retry_count": 0,
+      "post_id": "122118802713554752"
+    },
+    {
+      "id": "facebook_ja_1203136602183189",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1203136602183189",
+      "publish_at_utc": "2026-12-31T23:30:00Z",
+      "comment_text": "系外惑星の地殻分断現象にはまだ誰も説明できない謎が残っています。あなたの予想はどれですか？",
+      "retry_count": 0,
+      "post_id": "122120044665570875"
+    },
+    {
+      "id": "facebook_ko_2193060157969290",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "2193060157969290",
+      "publish_at_utc": "2027-01-01T00:00:00Z",
+      "comment_text": "현대 물리학으로 외계 행성 지각 파편화 현상을 설명할 수 있을까요, 아니면 전혀 새로운 비밀이 숨어 있을까요?",
+      "retry_count": 0,
+      "post_id": "122115942981570305"
     }
   ]
 }
