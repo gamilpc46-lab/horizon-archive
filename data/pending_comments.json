@@ -1,16 +1,6 @@
 {
   "comments": [
     {
-      "id": "facebook_en_1831408235354455",
-      "platform": "facebook",
-      "lang": "en",
-      "video_id": "1831408235354455",
-      "publish_at_utc": "2026-12-31T19:00:00Z",
-      "comment_text": "Wait till you see what scientists still can't explain about Oort Cloud massive cometary impact physics — what's your best guess?",
-      "retry_count": 0,
-      "post_id": "122114690811568246"
-    },
-    {
       "id": "facebook_es_1167272606095152",
       "platform": "facebook",
       "lang": "es",
@@ -36,15 +26,6 @@
       "video_id": "2184273353295255",
       "publish_at_utc": "2027-01-01T01:00:00Z",
       "comment_text": "Lo más loco de Una estrella muerta se dirige a nosotros a 6 millones de km/h es lo que aún nadie puede explicar — ¿tú qué opinas?",
-      "retry_count": 0
-    },
-    {
-      "id": "facebook_fr_1833253321280017",
-      "platform": "facebook",
-      "lang": "fr",
-      "video_id": "1833253321280017",
-      "publish_at_utc": "2026-12-31T19:00:00Z",
-      "comment_text": "Pensez-vous que la physique actuelle suffit à expliquer collision d'étoile à neutrons ? Donnez votre avis !",
       "retry_count": 0
     },
     {
