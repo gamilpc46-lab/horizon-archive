@@ -403,6 +403,7 @@ class VideoPipeline:
             print(f"  [✓] Master Title: {title} ({len(scenes)} scenes)")
 
             print("[2/6] Computing master voice pacing & subtitles...")
+            media_fetcher.reset_session()
             full_en = " ".join([s.get("narration", "") for s in scenes])
             en_voice = str(TEMP_DIR / f"{topic_slug}_en_voice.mp3")
             en_boundaries, en_dur = _calibrate_voice(
@@ -411,32 +412,60 @@ class VideoPipeline:
             scene_durations = _compute_scene_durations(scenes, en_dur, min_scene_sec=2.6)
             print(f"  [✓] Master Duration Baseline: {en_dur:.2f}s")
 
-            print("[3/6] Fetching 9:16 Halal visuals & rendering 60fps clips + animated HUD overlays (+4s tail cushion)...")
+            print("[3/6] Fetching 9:16 Halal visuals & rendering 60fps clips + animated HUD overlays (2-4s dynamic cuts, zero tail freeze)...")
             _, hud_font_path = resolve_font_for_language(primary_lang)
             rendered_clips = []
+            clip_counter = 0
             for i, scene in enumerate(scenes):
                 dur = scene_durations[i]
-                pad = max(12.0, min(28.0, SHORTS_MAX_DUR - en_dur)) if i == len(scenes) - 1 else 0.0
+                # Break any scene > 3.8s into 2-4s visual beats so no single frame stalls
+                num_beats = max(1, int(round(dur / 3.2))) if dur > 3.8 else 1
+                beat_dur = dur / num_beats
+                for b in range(num_beats):
+                    clip_counter += 1
+                    media_path, media_type, _ = media_fetcher.fetch_scene_visual(
+                        clip_counter,
+                        scene.get("visual_keywords", "deep space nebula"),
+                        scene.get("flux_prompt", "authentic 35mm documentary observatory photo"),
+                        is_shorts=True,
+                    )
+                    hud_overlay = None
+                    if b == 0:
+                        hud_overlay = motion_graphics.render_hud_overlay(
+                            scene=scene,
+                            duration=beat_dur,
+                            scene_idx=clip_counter,
+                            width=SHORTS_WIDTH,
+                            height=SHORTS_HEIGHT,
+                            fps=SHORTS_FPS,
+                            font_path=hud_font_path,
+                            tag="s",
+                        )
+                    clip_path = video_composer.render_scene_clip(
+                        media_path, media_type, beat_dur, clip_counter, is_shorts=True, pad_tail_seconds=0.0, hud_overlay_path=hud_overlay
+                    )
+                    rendered_clips.append(clip_path)
+
+            # Append fresh 3.2s closing B-roll beats (instead of freezing the final frame) for translated language length variance
+            tail_cushion = max(8.0, min(28.0, SHORTS_MAX_DUR - en_dur))
+            tail_remaining = tail_cushion
+            tail_idx = 0
+            while tail_remaining > 0.2:
+                seg_dur = min(3.4, max(2.2, tail_remaining))
+                clip_counter += 1
+                ref_scene = scenes[-(1 + (tail_idx % min(3, len(scenes))))]
                 media_path, media_type, _ = media_fetcher.fetch_scene_visual(
-                    i + 1,
-                    scene.get("visual_keywords", "deep space nebula"),
-                    scene.get("flux_prompt", "authentic 35mm documentary observatory photo"),
+                    clip_counter,
+                    ref_scene.get("visual_keywords", "deep space nebula"),
+                    ref_scene.get("flux_prompt", "authentic 35mm documentary observatory photo"),
                     is_shorts=True,
                 )
-                hud_overlay = motion_graphics.render_hud_overlay(
-                    scene=scene,
-                    duration=dur + pad,
-                    scene_idx=i + 1,
-                    width=SHORTS_WIDTH,
-                    height=SHORTS_HEIGHT,
-                    fps=SHORTS_FPS,
-                    font_path=hud_font_path,
-                    tag="s",
-                )
                 clip_path = video_composer.render_scene_clip(
-                    media_path, media_type, dur, i + 1, is_shorts=True, pad_tail_seconds=pad, hud_overlay_path=hud_overlay
+                    media_path, media_type, seg_dur, clip_counter, is_shorts=True, pad_tail_seconds=0.0, hud_overlay_path=None
                 )
                 rendered_clips.append(clip_path)
+                tail_remaining -= seg_dur
+                tail_idx += 1
 
             print("[4/6] Localizing, synthesizing WordBoundary ASS & rendering target channels...")
             packages_by_lang: Dict[str, Dict[str, Any]] = {}
@@ -653,6 +682,7 @@ class VideoPipeline:
                     l_bg.write_bytes(master_bg.read_bytes())
 
             print("[3/7] Synthesizing English baseline narration...")
+            media_fetcher.reset_session()
             full_en = " ".join([s.get("narration", "") for s in scenes])
             en_voice = str(TEMP_DIR / f"{topic_slug}_en_long_voice.mp3")
             en_bounds, en_dur = _calibrate_voice(
@@ -661,14 +691,15 @@ class VideoPipeline:
             scene_durations = _compute_scene_durations(scenes, en_dur, min_scene_sec=6.0)
             print(f"  [✓] Baseline Duration: {en_dur / 60:.2f} minutes")
 
-            print("[4/7] Fetching 16:9 Halal stock clips & rendering base visuals + milestone HUDs (+15s tail cushion)...")
+            print("[4/7] Fetching 16:9 Halal stock clips & rendering base visuals + milestone HUDs (zero tail freeze)...")
             _, long_hud_font = resolve_font_for_language(primary_lang)
             rendered_clips = []
+            long_clip_counter = 0
             for i, scene in enumerate(scenes):
                 dur = scene_durations[i]
-                pad = 90.0 if i == len(scenes) - 1 else 0.0
+                long_clip_counter += 1
                 media_path, media_type, _ = media_fetcher.fetch_scene_visual(
-                    i + 1,
+                    long_clip_counter,
                     scene.get("visual_keywords", "deep cosmos stars"),
                     scene.get("flux_prompt", "8k anamorphic film photography cosmos"),
                     is_shorts=False,
@@ -677,8 +708,8 @@ class VideoPipeline:
                 if i == 0 or (i % 6 == 0) or scene.get("visual_stat"):
                     hud_overlay = motion_graphics.render_hud_overlay(
                         scene=scene,
-                        duration=min(dur + pad, 6.0),
-                        scene_idx=i + 1,
+                        duration=min(dur, 6.0),
+                        scene_idx=long_clip_counter,
                         width=LONG_WIDTH,
                         height=LONG_HEIGHT,
                         fps=LONG_FPS,
@@ -686,9 +717,29 @@ class VideoPipeline:
                         tag="l",
                     )
                 clip_path = video_composer.render_scene_clip(
-                    media_path, media_type, dur, i + 1, is_shorts=False, pad_tail_seconds=pad, hud_overlay_path=hud_overlay
+                    media_path, media_type, dur, long_clip_counter, is_shorts=False, pad_tail_seconds=0.0, hud_overlay_path=hud_overlay
                 )
                 rendered_clips.append(clip_path)
+
+            # Append fresh 6s closing B-roll segments (instead of freezing 90s on one frame) for translated language variance
+            long_tail_rem = 90.0
+            long_tail_idx = 0
+            while long_tail_rem > 0.5:
+                seg_dur = min(6.0, long_tail_rem)
+                long_clip_counter += 1
+                ref_scene = scenes[-(1 + (long_tail_idx % min(4, len(scenes))))]
+                media_path, media_type, _ = media_fetcher.fetch_scene_visual(
+                    long_clip_counter,
+                    ref_scene.get("visual_keywords", "deep cosmos stars"),
+                    ref_scene.get("flux_prompt", "8k anamorphic film photography cosmos"),
+                    is_shorts=False,
+                )
+                clip_path = video_composer.render_scene_clip(
+                    media_path, media_type, seg_dur, long_clip_counter, is_shorts=False, pad_tail_seconds=0.0, hud_overlay_path=None
+                )
+                rendered_clips.append(clip_path)
+                long_tail_rem -= seg_dur
+                long_tail_idx += 1
 
             print("[5/7] Localizing, generating native thumbnails & rendering MP4s...")
             packages_by_lang: Dict[str, Dict[str, Any]] = {}

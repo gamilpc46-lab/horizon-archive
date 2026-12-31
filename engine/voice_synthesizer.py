@@ -225,8 +225,8 @@ class VoiceSynthesizer:
         font_family = font_family.split(",")[0].strip()
 
         if is_shorts:
-            font_size = 68 if lang_lower in ["ja", "ko"] else 76
-            margin_v = 480
+            font_size = 74 if lang_lower in ["ja", "ko"] else 84
+            margin_v = 540
             margin_lr = int(width * 0.10)  # Strict 80% max safe frame width (10% margin each side)
             outline = 8
             shadow = 4

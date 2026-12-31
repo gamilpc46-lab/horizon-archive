@@ -86,6 +86,11 @@ class MediaFetcher:
         self.cf_account = CLOUDFLARE_ACCOUNT_ID
         self.cf_token = CLOUDFLARE_API_TOKEN
         self._flux_exhausted = False
+        self._session_used_ids = set()
+
+    def reset_session(self) -> None:
+        """Clears per-video/batch in-memory clip dedup tracking."""
+        self._session_used_ids.clear()
 
     def fetch_scene_visual(
         self,
@@ -101,7 +106,7 @@ class MediaFetcher:
         copyright-proof rendering shield (timing shift + alternating mirror + color grade).
         Returns: (media_path, media_type: 'video'|'image', clip_id_or_none)
         """
-        used_ids = db.get_used_media_ids()
+        used_ids = set(db.get_used_media_ids()) | self._session_used_ids
         clean_keywords = self._clean_keywords(keywords)
 
         # Use 100% custom Cloudflare Flux AI visuals across ALL formats (Shorts & Long Docs)
@@ -210,8 +215,6 @@ class MediaFetcher:
                         clean_hits.append(h)
 
                 available = [h for h in clean_hits if str(h.get("id")) not in used_ids]
-                if not available and clean_hits:
-                    available = clean_hits
 
                 if available:
                     # Prefer matching orientation clips first when available
@@ -228,6 +231,7 @@ class MediaFetcher:
                     pool = oriented if oriented else available
                     chosen = random.choice(pool[:4])
                     clip_id = str(chosen["id"])
+                    self._session_used_ids.add(clip_id)
 
                     videos = chosen.get("videos", {})
                     v_url = None
@@ -268,12 +272,11 @@ class MediaFetcher:
                         clean_videos.append(v)
 
                 available = [v for v in clean_videos if str(v.get("id")) not in used_ids]
-                if not available and clean_videos:
-                    available = clean_videos
 
                 if available:
                     chosen = random.choice(available[:4])
                     clip_id = str(chosen["id"])
+                    self._session_used_ids.add(clip_id)
                     v_files = chosen.get("video_files", [])
                     v_files.sort(key=lambda x: x.get("width", 0), reverse=True)
                     if v_files and v_files[0].get("link"):
@@ -301,10 +304,11 @@ class MediaFetcher:
             with urllib.request.urlopen(req, timeout=15) as resp:
                 data = json.loads(resp.read().decode("utf-8"))
                 hits = [h for h in data.get("hits", []) if self._is_halal_tags(self._collect_item_metadata_text(h))]
-                available = [h for h in hits if str(h.get("id")) not in used_ids] or hits
+                available = [h for h in hits if str(h.get("id")) not in used_ids]
                 if available:
                     chosen = random.choice(available[:5])
                     pic_id = str(chosen["id"])
+                    self._session_used_ids.add(pic_id)
                     img_url = chosen.get("largeImageURL") or chosen.get("webformatURL")
                     if img_url:
                         out_path = str(TEMP_DIR / f"scene_{scene_idx}_pixabay_{pic_id}.jpg")

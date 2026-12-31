@@ -71,16 +71,33 @@ class MotionGraphicsEngine:
     def __init__(self):
         self.ffmpeg = FFMPEG_EXE
 
+    @staticmethod
+    def _is_orbital_context(scene: Dict[str, Any]) -> bool:
+        hay = " ".join([
+            str(scene.get("narration") or ""),
+            str(scene.get("visual_keywords") or ""),
+            str(scene.get("flux_prompt") or ""),
+            str(scene.get("callout_label") or ""),
+            str(scene.get("visual_stat") or ""),
+        ]).lower()
+        orbital_terms = (
+            "orbit", "planet", "black hole", "event horizon", "galaxy", "star",
+            "moon", "satellite", "cosmos", "gravity", "solar", "eclipse",
+            "nebula", "comet", "asteroid", "ring", "pulsar", "neutron",
+        )
+        return any(t in hay for t in orbital_terms)
+
     def should_render_hud(self, scene: Dict[str, Any], scene_idx: int) -> bool:
         mtype = (scene.get("motion_type") or "").strip().lower()
         stat = (scene.get("visual_stat") or "").strip()
         label = (scene.get("callout_label") or "").strip()
         if mtype in ("orbital", "counter", "scale_bar", "timeline"):
+            if mtype == "orbital" and not self._is_orbital_context(scene) and not stat and not label:
+                return False
             return True
         if stat or label:
             return True
-        # Give Scene 1 or every 3rd scene a subtle scientific HUD if none specified
-        return scene_idx in (1, 4, 7, 10)
+        return False
 
     def render_hud_overlay(
         self,
@@ -108,12 +125,12 @@ class MotionGraphicsEngine:
         if mtype not in ("orbital", "counter", "scale_bar", "timeline"):
             if stat:
                 mtype = "counter"
-            elif scene_idx % 3 == 1:
-                mtype = "orbital"
-            elif scene_idx % 3 == 2:
-                mtype = "scale_bar"
-            else:
+            elif label:
                 mtype = "timeline"
+            else:
+                mtype = "scale_bar"
+        if mtype == "orbital" and not self._is_orbital_context(scene):
+            mtype = "counter" if stat else "scale_bar"
 
         # Render full-frame width but compact HUD height (faster pipe & encode)
         is_portrait = height > width

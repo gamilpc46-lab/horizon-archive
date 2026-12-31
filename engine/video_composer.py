@@ -274,7 +274,7 @@ class VideoComposer:
             f"shadowcolor=black@0.45:shadowx=2:shadowy=2"
         )
 
-        # 1.5. Opening On-Screen Mini-Series Badge (t=0.0s..3.8s) & Immediate 1.6s Bold Scroll-Stop Hook
+        # 1.5. Opening On-Screen Mini-Series Badge (t=0.0s..3.8s) & Immediate 3.0s Bold Scroll-Stop Hook
         if is_shorts and hook_text:
             hook_clean = " ".join(str(hook_text).strip().split())
             if hook_clean:
@@ -284,7 +284,7 @@ class VideoComposer:
                     f"drawtext=text='{hook_esc}':"
                     f"fontfile='{escaped_font}':fontsize={hook_sz}:fontcolor=#FFE600:"
                     f"box=1:boxcolor=black@0.78:boxborderw=16:x=(w-text_w)/2:y=215:"
-                    f"enable='between(t,0,1.6)'"
+                    f"enable='between(t,0,3.0)'"
                 )
         if is_shorts and series_badge:
             badge_esc = escape_drawtext(series_badge)
@@ -296,16 +296,16 @@ class VideoComposer:
                 f"enable='between(t,0,3.8)'"
             )
 
-        # 2. Shorts: Final 2.2s Curiosity Funnel Banner strictly constrained inside 80% frame width
+        # 2. Shorts: Final 4.0s Strong CTA + Next-Episode Curiosity Banner in mobile safe zone
         if is_shorts:
-            banner_start = max(0.0, total_duration - 2.2)
-            raw_funnel = chan_profile.get("funnel_text", f"Search {WATERMARK_TEXT} on YouTube")
+            banner_start = max(0.0, total_duration - 4.0)
+            raw_funnel = chan_profile.get("funnel_text", f"Follow for Part 2 — {WATERMARK_TEXT}")
             funnel_sz = _fit_drawtext_fontsize(raw_funnel, abs_font, max_safe_w, start_size=30, min_size=20)
             funnel_msg = escape_drawtext(raw_funnel)
             filters.append(
                 f"drawtext=text='{funnel_msg}':"
                 f"fontfile='{escaped_font}':fontsize={funnel_sz}:fontcolor=white:"
-                f"box=1:boxcolor=black@0.78:boxborderw=14:x=(w-text_w)/2:y=h-280:"
+                f"box=1:boxcolor=black@0.82:boxborderw=14:x=(w-text_w)/2:y=h-360:"
                 f"enable='gte(t,{banner_start:.2f})'"
             )
 
