@@ -1,16 +1,6 @@
 {
   "comments": [
     {
-      "id": "facebook_en_1194183083332241",
-      "platform": "facebook",
-      "lang": "en",
-      "video_id": "1194183083332241",
-      "publish_at_utc": "2027-01-01T19:00:00Z",
-      "comment_text": "Quick question — what surprised you most about Solar Core Density Anomaly? Follow Horizon Archive so you catch tomorrow's mystery!",
-      "retry_count": 0,
-      "post_id": "122114971599568246"
-    },
-    {
       "id": "facebook_es_1059304789813025",
       "platform": "facebook",
       "lang": "es",
@@ -36,15 +26,6 @@
       "video_id": "1862963388245944",
       "publish_at_utc": "2027-01-02T01:00:00Z",
       "comment_text": "Lo más loco de Anomalías de enanas blancas ricas en litio es lo que aún nadie puede explicar — ¿tú qué opinas?",
-      "retry_count": 0
-    },
-    {
-      "id": "facebook_fr_1870120197369354",
-      "platform": "facebook",
-      "lang": "fr",
-      "video_id": "1870120197369354",
-      "publish_at_utc": "2027-01-01T19:00:00Z",
-      "comment_text": "Le plus fou avec Le cœur impossible d'une naine blanche remplie de lithium, c'est ce qu'on ignore encore — quelle est votre théorie ?",
       "retry_count": 0
     },
     {
