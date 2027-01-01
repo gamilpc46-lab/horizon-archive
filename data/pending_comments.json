@@ -99,6 +99,69 @@
       "comment_text": "Você acha que a física atual explica Anomalia da Densidade do Núcleo Solar ou ainda falta algo gigante? Qual é o seu palpite?",
       "retry_count": 0,
       "post_id": "122118848043554752"
+    },
+    {
+      "id": "facebook_en_1186715087605092",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "1186715087605092",
+      "publish_at_utc": "2027-01-02T00:30:00Z",
+      "comment_text": "Do you think Lithium-Rich White Dwarf Anomalies can be explained with today's physics, or are we missing something huge? Follow for part two!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_es_1862963388245944",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "1862963388245944",
+      "publish_at_utc": "2027-01-02T01:00:00Z",
+      "comment_text": "Lo más loco de Anomalías de enanas blancas ricas en litio es lo que aún nadie puede explicar — ¿tú qué opinas?",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_de_2243160272956473",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "2243160272956473",
+      "publish_at_utc": "2027-01-01T18:30:00Z",
+      "comment_text": "Reicht unsere heutige Physik für Lithiumreiche Weiße Zwerge aus oder übersehen wir etwas Großes? Was denkst du?",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_fr_1870120197369354",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "1870120197369354",
+      "publish_at_utc": "2027-01-01T19:00:00Z",
+      "comment_text": "Le plus fou avec Le cœur impossible d'une naine blanche remplie de lithium, c'est ce qu'on ignore encore — quelle est votre théorie ?",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_pt_1747636473374628",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "1747636473374628",
+      "publish_at_utc": "2027-01-01T22:30:00Z",
+      "comment_text": "O mais impressionante sobre Anomalias de Lítio em Anãs Brancas ainda está sem resposta — o que você acha que realmente aconteceu?",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ja_1061759050312559",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1061759050312559",
+      "publish_at_utc": "2027-01-01T10:30:00Z",
+      "comment_text": "リチウム過剰白色矮星の異常にはまだ誰も説明できない謎が残っています。あなたの予想はどれですか？",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ko_1170571822394184",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "1170571822394184",
+      "publish_at_utc": "2027-01-01T11:00:00Z",
+      "comment_text": "현대 물리학으로 리튬 과잉 백색왜성 변칙 현상을 설명할 수 있을까요, 아니면 전혀 새로운 비밀이 숨어 있을까요?",
+      "retry_count": 0
     }
   ]
 }

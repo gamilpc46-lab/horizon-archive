@@ -3381,6 +3381,62 @@
       "script_hash": "6a18a8c86da95e5a1b6c3d71df115808fbc8b4248bf090dd88ccf9926c3449c5",
       "video_type": "short",
       "created_at": "2027-01-01T00:25:05.008783+00:00"
+    },
+    {
+      "topic_slug": "white-dwarf-lithium-ignition",
+      "core_subject": "Lithium-Rich White Dwarf Anomalies",
+      "title": "1,000,000x More Lithium Than A Star: The Impossible Core Anomaly",
+      "script_hash": "f40c3af472d5d02da70886be325296bcb844ef86e16e76423fb384603d7949ac",
+      "video_type": "long",
+      "created_at": "2027-01-01T05:37:11.837425+00:00"
+    },
+    {
+      "topic_slug": "white-dwarf-lithium-ignition",
+      "core_subject": "Lithium-Rich White Dwarf Anomalies",
+      "title": "El misterio de la estrella muerta con litio infinito",
+      "script_hash": "f40c3af472d5d02da70886be325296bcb844ef86e16e76423fb384603d7949ac",
+      "video_type": "long",
+      "created_at": "2027-01-01T05:37:11.880462+00:00"
+    },
+    {
+      "topic_slug": "white-dwarf-lithium-ignition",
+      "core_subject": "Lithium-Rich White Dwarf Anomalies",
+      "title": "Tote Sterne voller Lithium: Das unmögliche Rätsel der Weißen Zwerge",
+      "script_hash": "f40c3af472d5d02da70886be325296bcb844ef86e16e76423fb384603d7949ac",
+      "video_type": "long",
+      "created_at": "2027-01-01T05:37:11.921764+00:00"
+    },
+    {
+      "topic_slug": "white-dwarf-lithium-ignition",
+      "core_subject": "Lithium-Rich White Dwarf Anomalies",
+      "title": "Le cœur impossible d'une naine blanche remplie de lithium",
+      "script_hash": "f40c3af472d5d02da70886be325296bcb844ef86e16e76423fb384603d7949ac",
+      "video_type": "long",
+      "created_at": "2027-01-01T05:37:11.963085+00:00"
+    },
+    {
+      "topic_slug": "white-dwarf-lithium-ignition",
+      "core_subject": "Lithium-Rich White Dwarf Anomalies",
+      "title": "1.000.000x Mais Lítio: O Núcleo que Desafia a Física",
+      "script_hash": "f40c3af472d5d02da70886be325296bcb844ef86e16e76423fb384603d7949ac",
+      "video_type": "long",
+      "created_at": "2027-01-01T05:37:11.996340+00:00"
+    },
+    {
+      "topic_slug": "white-dwarf-lithium-ignition",
+      "core_subject": "Lithium-Rich White Dwarf Anomalies",
+      "title": "恒星の100万倍のリチウムを持つ死んだ星：物理法則を破る核の謎",
+      "script_hash": "f40c3af472d5d02da70886be325296bcb844ef86e16e76423fb384603d7949ac",
+      "video_type": "long",
+      "created_at": "2027-01-01T05:37:12.046151+00:00"
+    },
+    {
+      "topic_slug": "white-dwarf-lithium-ignition",
+      "core_subject": "Lithium-Rich White Dwarf Anomalies",
+      "title": "별의 무덤에서 발견된 기괴한 물질, 리튬 100만 배의 수수께끼",
+      "script_hash": "f40c3af472d5d02da70886be325296bcb844ef86e16e76423fb384603d7949ac",
+      "video_type": "long",
+      "created_at": "2027-01-01T05:37:12.087802+00:00"
     }
   ],
   "used_media_ids": [
@@ -22819,6 +22875,70 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "white-dwarf-lithium-ignition",
+      "title": "1,000,000x More Lithium Than A Star: The Impossible Core Anomaly",
+      "script_hash": "f40c3af472d5d02da70886be325296bcb844ef86e16e76423fb384603d7949ac",
+      "video_type": "long",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Doc_white-dwarf-lithium-ignition.mp4",
+      "thumbnail_path": "/home/runner/work/horizon-archive/horizon-archive/output/Thumbnail_white-dwarf-lithium-ignition_en.jpg",
+      "review_status": "published",
+      "metadata": {
+        "format": "deep_dive",
+        "region": "all",
+        "duration": 1893.3875,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Deep within the graveyard of dead stars lies a chemical contradiction that defies the standard model of stellar evolution. White dwarfs are the cooling embers of stars, yet recent spectroscopic surveys have uncovered objects bloated with lithium—an element that should have been incinerated billions of years ago. This documentary probes the mechanisms behind this massive enrichment, exploring whether these stars are cannibalizing planetary systems or harboring unknown nuclear fusion pathways.\n\nWe analyze the thermodynamic signatures of these lithium-rich survivors, comparing them against the baseline of standard stellar ash. The presence of such volatile elements suggests a violent, recent history of mass accretion or internal convection currents that have never been witnessed in a stellar remnant. This anomaly forces a total re-evaluation of how dying stars recycle matter back into the galaxy.\n\nBy mapping the chemical abundance across local stellar clusters, researchers have identified a pattern of 'star-eating' that challenges our understanding of orbital stability. The sheer volume of lithium detected—outpacing theoretical models by six orders of magnitude—indicates that these white dwarfs are not just cooling, but are actively transforming their internal composition through high-energy gravitational interactions.\n\nJoin us as we descend into the heart of these paradoxical remnants. We investigate how a dead star manages to maintain such a high concentration of light elements without triggering a catastrophic supernova. This is an exploration of the limits of stellar physics and the hidden processes that govern the final transition of matter in the universe.",
+          "hashtags": [
+            "#StellarAnomaly",
+            "#WhiteDwarfMystery",
+            "#AstrophysicsDeepDive",
+            "#CosmicChemistry",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "space documentary",
+            "universe",
+            "astrophysics",
+            "deep dive documentary",
+            "horizon archive",
+            "white dwarf",
+            "lithium anomaly",
+            "stellar evolution",
+            "dead stars",
+            "space mysteries",
+            "cosmic chemistry",
+            "spectroscopy",
+            "astronomy",
+            "stellar graveyard",
+            "nuclear fusion",
+            "galactic recycling",
+            "high energy physics",
+            "star accretion",
+            "physics anomalies",
+            "deep space"
+          ]
+        },
+        "facebook": {
+          "caption": "A dead star that holds a treasure map of elements it should have destroyed. Why is this white dwarf glowing with a million times more lithium than the laws of physics allow? The cosmic graveyard is hiding a massive secret. #StellarAnomaly #WhiteDwarf #CosmicMystery"
+        }
+      },
+      "id": "11fc900d0c9eabbe2d570f1cd15bb0bf",
+      "created_at": "2027-01-01T05:37:12.131040+00:00",
+      "updated_at": "2027-01-01T07:30:14.746195+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "disabled"
     }
   ],
   "activity_logs": [],

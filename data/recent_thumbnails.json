@@ -391,6 +391,55 @@
       "bg_hash": "bed733b181fb65b9",
       "pixabay_id": "",
       "timestamp_utc": "2026-12-31T04:18:35Z"
+    },
+    {
+      "lang": "en",
+      "hook_text_norm": "impossible star core",
+      "bg_hash": "3f38f232a63da658",
+      "pixabay_id": "",
+      "timestamp_utc": "2027-01-01T04:04:36Z"
+    },
+    {
+      "lang": "es",
+      "hook_text_norm": "núcleo estelar imposible",
+      "bg_hash": "3f38f232a63da658",
+      "pixabay_id": "",
+      "timestamp_utc": "2027-01-01T04:28:05Z"
+    },
+    {
+      "lang": "de",
+      "hook_text_norm": "unmögliches sternen geheimnis",
+      "bg_hash": "3f38f232a63da658",
+      "pixabay_id": "",
+      "timestamp_utc": "2027-01-01T04:39:52Z"
+    },
+    {
+      "lang": "fr",
+      "hook_text_norm": "lithium impossible",
+      "bg_hash": "3f38f232a63da658",
+      "pixabay_id": "",
+      "timestamp_utc": "2027-01-01T04:50:17Z"
+    },
+    {
+      "lang": "pt",
+      "hook_text_norm": "anomalia impossível",
+      "bg_hash": "3f38f232a63da658",
+      "pixabay_id": "",
+      "timestamp_utc": "2027-01-01T05:00:19Z"
+    },
+    {
+      "lang": "ja",
+      "hook_text_norm": "存在不能の核",
+      "bg_hash": "3f38f232a63da658",
+      "pixabay_id": "",
+      "timestamp_utc": "2027-01-01T05:14:31Z"
+    },
+    {
+      "lang": "ko",
+      "hook_text_norm": "불가능한 별의 핵심",
+      "bg_hash": "3f38f232a63da658",
+      "pixabay_id": "",
+      "timestamp_utc": "2027-01-01T05:28:06Z"
     }
   ]
 }
