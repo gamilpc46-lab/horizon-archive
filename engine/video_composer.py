@@ -267,7 +267,8 @@ class VideoComposer:
 
         # 1. Native-font semi-transparent corner watermark (subtle so center stays clean)
         wm_size = 20 if is_shorts else 22
-        brand_name = escape_drawtext(chan_profile.get("name", WATERMARK_TEXT))
+        raw_brand = str(chan_profile.get("name", WATERMARK_TEXT)).replace("Horizee", "Horizon Archive")
+        brand_name = escape_drawtext(raw_brand)
         filters.append(
             f"drawtext=text='{brand_name}':fontfile='{escaped_font}':"
             f"fontsize={wm_size}:fontcolor=white@0.48:x=36:y=38:"
@@ -296,16 +297,16 @@ class VideoComposer:
                 f"enable='between(t,0,3.8)'"
             )
 
-        # 2. Shorts: Final 4.0s Strong CTA + Next-Episode Curiosity Banner in mobile safe zone
+        # 2. Shorts: Final 4.2s Large, High-Contrast YouTube Search / CTA + Next-Episode Banner in mobile safe zone
         if is_shorts:
-            banner_start = max(0.0, total_duration - 4.0)
-            raw_funnel = chan_profile.get("funnel_text", f"Follow for Part 2 — {WATERMARK_TEXT}")
-            funnel_sz = _fit_drawtext_fontsize(raw_funnel, abs_font, max_safe_w, start_size=30, min_size=20)
+            banner_start = max(0.0, total_duration - 4.2)
+            raw_funnel = str(chan_profile.get("funnel_text", f"Search {WATERMARK_TEXT} on YouTube")).replace("Horizee", "Horizon Archive")
+            funnel_sz = _fit_drawtext_fontsize(raw_funnel, abs_font, max_safe_w, start_size=38, min_size=24)
             funnel_msg = escape_drawtext(raw_funnel)
             filters.append(
                 f"drawtext=text='{funnel_msg}':"
-                f"fontfile='{escaped_font}':fontsize={funnel_sz}:fontcolor=white:"
-                f"box=1:boxcolor=black@0.82:boxborderw=14:x=(w-text_w)/2:y=h-360:"
+                f"fontfile='{escaped_font}':fontsize={funnel_sz}:fontcolor=#FFE600:"
+                f"box=1:boxcolor=black@0.88:boxborderw=18:x=(w-text_w)/2:y=h-360:"
                 f"enable='gte(t,{banner_start:.2f})'"
             )
 

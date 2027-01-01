@@ -7,6 +7,7 @@ auto-commenting, and clean Telegram reporting.
 
 import html
 import os
+import math
 import time
 import urllib.request
 import urllib.parse
@@ -404,6 +405,7 @@ class VideoPipeline:
 
             print("[2/6] Computing master voice pacing & subtitles...")
             media_fetcher.reset_session()
+            motion_graphics.reset_session()
             full_en = " ".join([s.get("narration", "") for s in scenes])
             en_voice = str(TEMP_DIR / f"{topic_slug}_en_voice.mp3")
             en_boundaries, en_dur = _calibrate_voice(
@@ -418,8 +420,8 @@ class VideoPipeline:
             clip_counter = 0
             for i, scene in enumerate(scenes):
                 dur = scene_durations[i]
-                # Break any scene > 3.8s into 2-4s visual beats so no single frame stalls
-                num_beats = max(1, int(round(dur / 3.2))) if dur > 3.8 else 1
+                # Break any scene > 3.5s into 2.5-3.5s visual beats so no clip/graphic holds > 3.5s
+                num_beats = max(2, int(math.ceil(dur / 3.2))) if dur > 3.5 else 1
                 beat_dur = dur / num_beats
                 for b in range(num_beats):
                     clip_counter += 1
@@ -683,6 +685,7 @@ class VideoPipeline:
 
             print("[3/7] Synthesizing English baseline narration...")
             media_fetcher.reset_session()
+            motion_graphics.reset_session()
             full_en = " ".join([s.get("narration", "") for s in scenes])
             en_voice = str(TEMP_DIR / f"{topic_slug}_en_long_voice.mp3")
             en_bounds, en_dur = _calibrate_voice(
@@ -697,29 +700,33 @@ class VideoPipeline:
             long_clip_counter = 0
             for i, scene in enumerate(scenes):
                 dur = scene_durations[i]
-                long_clip_counter += 1
-                media_path, media_type, _ = media_fetcher.fetch_scene_visual(
-                    long_clip_counter,
-                    scene.get("visual_keywords", "deep cosmos stars"),
-                    scene.get("flux_prompt", "8k anamorphic film photography cosmos"),
-                    is_shorts=False,
-                )
-                hud_overlay = None
-                if i == 0 or (i % 6 == 0) or scene.get("visual_stat"):
-                    hud_overlay = motion_graphics.render_hud_overlay(
-                        scene=scene,
-                        duration=min(dur, 6.0),
-                        scene_idx=long_clip_counter,
-                        width=LONG_WIDTH,
-                        height=LONG_HEIGHT,
-                        fps=LONG_FPS,
-                        font_path=long_hud_font,
-                        tag="l",
+                # Split long scenes > 4.0s into <= 3.5s motion/visual beats (capped at 4 cuts/scene to keep 40m docs fast)
+                num_beats = min(4, max(2, int(math.ceil(dur / 3.5)))) if dur > 4.0 else 1
+                beat_dur = dur / num_beats
+                for b in range(num_beats):
+                    long_clip_counter += 1
+                    media_path, media_type, _ = media_fetcher.fetch_scene_visual(
+                        long_clip_counter,
+                        scene.get("visual_keywords", "deep cosmos stars"),
+                        scene.get("flux_prompt", "8k anamorphic film photography cosmos"),
+                        is_shorts=False,
                     )
-                clip_path = video_composer.render_scene_clip(
-                    media_path, media_type, dur, long_clip_counter, is_shorts=False, pad_tail_seconds=0.0, hud_overlay_path=hud_overlay
-                )
-                rendered_clips.append(clip_path)
+                    hud_overlay = None
+                    if b == 0 and (i == 0 or (i % 6 == 0) or scene.get("visual_stat")):
+                        hud_overlay = motion_graphics.render_hud_overlay(
+                            scene=scene,
+                            duration=min(beat_dur, 3.5),
+                            scene_idx=long_clip_counter,
+                            width=LONG_WIDTH,
+                            height=LONG_HEIGHT,
+                            fps=LONG_FPS,
+                            font_path=long_hud_font,
+                            tag="l",
+                        )
+                    clip_path = video_composer.render_scene_clip(
+                        media_path, media_type, beat_dur, long_clip_counter, is_shorts=False, pad_tail_seconds=0.0, hud_overlay_path=hud_overlay
+                    )
+                    rendered_clips.append(clip_path)
 
             # Append fresh 6s closing B-roll segments (instead of freezing 90s on one frame) for translated language variance
             long_tail_rem = 90.0

@@ -70,6 +70,13 @@ def _format_num(val: float, decimals: int) -> str:
 class MotionGraphicsEngine:
     def __init__(self):
         self.ffmpeg = FFMPEG_EXE
+        self._last_hud_type: Optional[str] = None
+        self._orbital_count: int = 0
+
+    def reset_session(self) -> None:
+        """Resets per-video HUD type rotation so orbital graphics never stack."""
+        self._last_hud_type = None
+        self._orbital_count = 0
 
     @staticmethod
     def _is_orbital_context(scene: Dict[str, Any]) -> bool:
@@ -131,6 +138,16 @@ class MotionGraphicsEngine:
                 mtype = "scale_bar"
         if mtype == "orbital" and not self._is_orbital_context(scene):
             mtype = "counter" if stat else "scale_bar"
+        elif mtype == "orbital" and (self._last_hud_type == "orbital" or self._orbital_count >= 2):
+            # Domain balance: prevent back-to-back or excessive orbital rings on space/solar topics
+            mtype = "counter" if stat else ("timeline" if label else "scale_bar")
+
+        self._last_hud_type = mtype
+        if mtype == "orbital":
+            self._orbital_count += 1
+
+        # Cap any single HUD/ring graphic at 3.5s to prevent long static holds
+        duration = min(float(duration), 3.5)
 
         # Render full-frame width but compact HUD height (faster pipe & encode)
         is_portrait = height > width
