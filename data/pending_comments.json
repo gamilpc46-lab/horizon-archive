@@ -26,6 +26,76 @@
       "publish_at_utc": "2027-01-01T22:30:00Z",
       "comment_text": "O mais impressionante sobre Anomalias de Lítio em Anãs Brancas ainda está sem resposta — o que você acha que realmente aconteceu?",
       "retry_count": 0
+    },
+    {
+      "id": "facebook_en_3916672311831772",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "3916672311831772",
+      "publish_at_utc": "2027-01-02T14:00:00Z",
+      "comment_text": "Wait till you see what scientists still can't explain about Boötes Void Geometry — what's your best guess?",
+      "retry_count": 0,
+      "post_id": "122115185175568246"
+    },
+    {
+      "id": "facebook_es_1016641764499968",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "1016641764499968",
+      "publish_at_utc": "2027-01-02T14:30:00Z",
+      "comment_text": "Pregunta rápida: ¿qué fue lo que más te sorprendió de El Vacío de Boötes? ¡Sigue la página para el próximo misterio!",
+      "retry_count": 0,
+      "post_id": "122121454857551592"
+    },
+    {
+      "id": "facebook_de_1193567810156522",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "1193567810156522",
+      "publish_at_utc": "2027-01-02T08:00:00Z",
+      "comment_text": "Reicht unsere heutige Physik für Boötes-Vakuum-Geometrie aus oder übersehen wir etwas Großes? Was denkst du?",
+      "retry_count": 0,
+      "post_id": "122122091559554203"
+    },
+    {
+      "id": "facebook_fr_1551243006864624",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "1551243006864624",
+      "publish_at_utc": "2027-01-02T08:30:00Z",
+      "comment_text": "Le plus fou avec La géométrie du vide du Bouvier, c'est ce qu'on ignore encore — quelle est votre théorie ?",
+      "retry_count": 0,
+      "post_id": "122121209373560238"
+    },
+    {
+      "id": "facebook_pt_2343471016227600",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "2343471016227600",
+      "publish_at_utc": "2027-01-02T12:00:00Z",
+      "comment_text": "Pergunta rápida: o que mais te surpreendeu em Geometria do Vazio de Boötes? Siga a página para não perder a continuação!",
+      "retry_count": 0,
+      "post_id": "122119058379554752"
+    },
+    {
+      "id": "facebook_ja_1545047510897098",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1545047510897098",
+      "publish_at_utc": "2027-01-01T23:30:00Z",
+      "comment_text": "うしかい座ボイドの幾何学構造は今の物理学で説明できると思いますか？それとも未知の現象でしょうか？",
+      "retry_count": 0,
+      "post_id": "122120339715570875"
+    },
+    {
+      "id": "facebook_ko_2975578389484366",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "2975578389484366",
+      "publish_at_utc": "2027-01-02T00:00:00Z",
+      "comment_text": "목동자리 보이드 기하학에는 아직도 풀리지 않은 부분이 남아 있습니다. 여러분의 생각은 어떤가요?",
+      "retry_count": 0,
+      "post_id": "122116255101570305"
     }
   ]
 }

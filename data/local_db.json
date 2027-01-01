@@ -3437,6 +3437,62 @@
       "script_hash": "f40c3af472d5d02da70886be325296bcb844ef86e16e76423fb384603d7949ac",
       "video_type": "long",
       "created_at": "2027-01-01T05:37:12.087802+00:00"
+    },
+    {
+      "topic_slug": "interstellar-void-expansion",
+      "core_subject": "Boötes Void Geometry",
+      "title": "300 Million Light-Years Empty: The Great Void (Part 4/5)",
+      "script_hash": "21f06d96c30664d5231b27cc6714d92777d266a04a9bc5b16a5927f693728993",
+      "video_type": "short",
+      "created_at": "2027-01-01T19:13:25.595536+00:00"
+    },
+    {
+      "topic_slug": "interstellar-void-expansion",
+      "core_subject": "Boötes Void Geometry",
+      "title": "330 millones de años luz de NADA (Parte 4/5)",
+      "script_hash": "21f06d96c30664d5231b27cc6714d92777d266a04a9bc5b16a5927f693728993",
+      "video_type": "short",
+      "created_at": "2027-01-01T19:13:25.637012+00:00"
+    },
+    {
+      "topic_slug": "interstellar-void-expansion",
+      "core_subject": "Boötes Void Geometry",
+      "title": "Das riesige Nichts: Die Leere im All (Teil 4/5)",
+      "script_hash": "21f06d96c30664d5231b27cc6714d92777d266a04a9bc5b16a5927f693728993",
+      "video_type": "short",
+      "created_at": "2027-01-01T19:13:25.674816+00:00"
+    },
+    {
+      "topic_slug": "interstellar-void-expansion",
+      "core_subject": "Boötes Void Geometry",
+      "title": "Un trou géant de 300 millions d'années-lumière (Partie 4/5)",
+      "script_hash": "21f06d96c30664d5231b27cc6714d92777d266a04a9bc5b16a5927f693728993",
+      "video_type": "short",
+      "created_at": "2027-01-01T19:13:25.710258+00:00"
+    },
+    {
+      "topic_slug": "interstellar-void-expansion",
+      "core_subject": "Boötes Void Geometry",
+      "title": "330 Milhões de Anos-Luz Sem Nada (Parte 4/5)",
+      "script_hash": "21f06d96c30664d5231b27cc6714d92777d266a04a9bc5b16a5927f693728993",
+      "video_type": "short",
+      "created_at": "2027-01-01T19:13:25.750953+00:00"
+    },
+    {
+      "topic_slug": "interstellar-void-expansion",
+      "core_subject": "Boötes Void Geometry",
+      "title": "宇宙を飲み込む「3.3億光年の空白」その正体とは？ 第4話",
+      "script_hash": "21f06d96c30664d5231b27cc6714d92777d266a04a9bc5b16a5927f693728993",
+      "video_type": "short",
+      "created_at": "2027-01-01T19:13:25.788771+00:00"
+    },
+    {
+      "topic_slug": "interstellar-void-expansion",
+      "core_subject": "Boötes Void Geometry",
+      "title": "우주에 난 3억 광년의 거대한 구멍, 그 속엔 아무것도 없다 파트 4/5",
+      "script_hash": "21f06d96c30664d5231b27cc6714d92777d266a04a9bc5b16a5927f693728993",
+      "video_type": "short",
+      "created_at": "2027-01-01T19:13:25.826125+00:00"
     }
   ],
   "used_media_ids": [
@@ -22939,6 +22995,69 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "disabled"
+    },
+    {
+      "topic_slug": "interstellar-void-expansion",
+      "title": "300 Million Light-Years Empty: The Great Void (Part 4/5)",
+      "script_hash": "21f06d96c30664d5231b27cc6714d92777d266a04a9bc5b16a5927f693728993",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_interstellar-void-expansion.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "slot": "short1",
+        "duration": 56.09,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "A massive region of space contains almost zero galaxies, defying all known cosmic structure models. Scientists are struggling to explain how such a colossal vacuum formed in the early universe.\n- 330 million light-year diameter\n- Contains only 60 known galaxies\n- Would hold 10,000 Milky Ways",
+          "hashtags": [
+            "#BootesVoid",
+            "#CosmicMystery",
+            "#DeepSpace",
+            "#HorizonArchive",
+            "#Astronomy"
+          ],
+          "tags": [
+            "Bootes Void",
+            "cosmic void",
+            "deep space mystery",
+            "astrophysics",
+            "galaxy distribution",
+            "dark matter",
+            "cosmology",
+            "space documentary",
+            "universe scale",
+            "galactic filaments",
+            "Horizon Archive",
+            "space science",
+            "astronomy facts",
+            "missing galaxies",
+            "cosmic structure",
+            "void physics",
+            "big bang theory",
+            "interstellar space",
+            "deep space exploration",
+            "scientific enigma"
+          ]
+        },
+        "facebook": {
+          "caption": "A region of space 330 million light-years wide is almost entirely devoid of matter.\nCould this be the ultimate cosmic graveyard, or is something hiding in the darkness? Find out in Part 5."
+        }
+      },
+      "id": "743a9f02ab94dec5bf798e5ed6777514",
+      "created_at": "2027-01-01T19:13:25.864791+00:00",
+      "updated_at": "2027-01-01T21:06:24.186163+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -26879,45 +26998,45 @@
   "series_state": {
     "de": {
       "series_number": 7,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2027-01-01T02:02:38.798553+00:00"
+      "updated_at": "2027-01-01T21:06:23.952362+00:00"
     },
     "es": {
       "series_number": 7,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2027-01-01T02:02:38.757094+00:00"
+      "updated_at": "2027-01-01T21:06:23.900022+00:00"
     },
     "en": {
       "series_number": 7,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2027-01-01T02:02:38.715979+00:00"
+      "updated_at": "2027-01-01T21:06:23.848157+00:00"
     },
     "ja": {
       "series_number": 7,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2027-01-01T02:02:38.923724+00:00"
+      "updated_at": "2027-01-01T21:06:24.109027+00:00"
     },
     "ko": {
       "series_number": 7,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2027-01-01T02:02:38.965988+00:00"
+      "updated_at": "2027-01-01T21:06:24.163904+00:00"
     },
     "pt": {
       "series_number": 7,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2027-01-01T02:02:38.881410+00:00"
+      "updated_at": "2027-01-01T21:06:24.054981+00:00"
     },
     "fr": {
       "series_number": 7,
-      "next_part": 4,
+      "next_part": 5,
       "series_theme": "",
-      "updated_at": "2027-01-01T02:02:38.839429+00:00"
+      "updated_at": "2027-01-01T21:06:24.003542+00:00"
     }
   },
   "published_slots": {},
