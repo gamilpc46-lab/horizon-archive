@@ -3493,6 +3493,62 @@
       "script_hash": "21f06d96c30664d5231b27cc6714d92777d266a04a9bc5b16a5927f693728993",
       "video_type": "short",
       "created_at": "2027-01-01T19:13:25.826125+00:00"
+    },
+    {
+      "topic_slug": "earth-core-magnetic-pulsation",
+      "core_subject": "Geomagnetic Jerk Phenomenon",
+      "title": "Earth's Core Just Shifted: 1,000km Pulse (Part 5/5)",
+      "script_hash": "b6f10942173728589c347d50ad3f4d648c7aad8f23ef5b566e5f1b789fb1b670",
+      "video_type": "short",
+      "created_at": "2027-01-02T00:25:24.376951+00:00"
+    },
+    {
+      "topic_slug": "earth-core-magnetic-pulsation",
+      "core_subject": "Geomagnetic Jerk Phenomenon",
+      "title": "El núcleo se movió: Pulso letal Parte 5/5",
+      "script_hash": "b6f10942173728589c347d50ad3f4d648c7aad8f23ef5b566e5f1b789fb1b670",
+      "video_type": "short",
+      "created_at": "2027-01-02T00:25:24.441195+00:00"
+    },
+    {
+      "topic_slug": "earth-core-magnetic-pulsation",
+      "core_subject": "Geomagnetic Jerk Phenomenon",
+      "title": "Erdkern spielt verrückt: 1.000km Puls entdeckt (Teil 5/5)",
+      "script_hash": "b6f10942173728589c347d50ad3f4d648c7aad8f23ef5b566e5f1b789fb1b670",
+      "video_type": "short",
+      "created_at": "2027-01-02T00:25:24.474487+00:00"
+    },
+    {
+      "topic_slug": "earth-core-magnetic-pulsation",
+      "core_subject": "Geomagnetic Jerk Phenomenon",
+      "title": "Le noyau terrestre bascule : Pulsation géante (Partie 5/5)",
+      "script_hash": "b6f10942173728589c347d50ad3f4d648c7aad8f23ef5b566e5f1b789fb1b670",
+      "video_type": "short",
+      "created_at": "2027-01-02T00:25:24.506351+00:00"
+    },
+    {
+      "topic_slug": "earth-core-magnetic-pulsation",
+      "core_subject": "Geomagnetic Jerk Phenomenon",
+      "title": "O Núcleo da Terra Acaba de Oscilar (Parte 5/5)",
+      "script_hash": "b6f10942173728589c347d50ad3f4d648c7aad8f23ef5b566e5f1b789fb1b670",
+      "video_type": "short",
+      "created_at": "2027-01-02T00:25:24.541304+00:00"
+    },
+    {
+      "topic_slug": "earth-core-magnetic-pulsation",
+      "core_subject": "Geomagnetic Jerk Phenomenon",
+      "title": "地磁気が突然狂い始めた…地球核の異変を追う 第5/5話",
+      "script_hash": "b6f10942173728589c347d50ad3f4d648c7aad8f23ef5b566e5f1b789fb1b670",
+      "video_type": "short",
+      "created_at": "2027-01-02T00:25:24.569159+00:00"
+    },
+    {
+      "topic_slug": "earth-core-magnetic-pulsation",
+      "core_subject": "Geomagnetic Jerk Phenomenon",
+      "title": "지구 핵이 뒤틀리고 있다: 1,000km 거대 자기장 폭발 (파트 5/5)",
+      "script_hash": "b6f10942173728589c347d50ad3f4d648c7aad8f23ef5b566e5f1b789fb1b670",
+      "video_type": "short",
+      "created_at": "2027-01-02T00:25:24.594109+00:00"
     }
   ],
   "used_media_ids": [
@@ -23058,6 +23114,69 @@
       "yt_status": "posted",
       "fb_status": "posted",
       "tt_status": "failed"
+    },
+    {
+      "topic_slug": "earth-core-magnetic-pulsation",
+      "title": "Earth's Core Just Shifted: 1,000km Pulse (Part 5/5)",
+      "script_hash": "b6f10942173728589c347d50ad3f4d648c7aad8f23ef5b566e5f1b789fb1b670",
+      "video_type": "short",
+      "storage_path": "/home/runner/work/horizon-archive/horizon-archive/output/HorizonArchive_Short_earth-core-magnetic-pulsation.mp4",
+      "review_status": "published",
+      "metadata": {
+        "region": "all",
+        "slot": "short2",
+        "duration": 56.28,
+        "languages": [
+          "en",
+          "es",
+          "de",
+          "fr",
+          "pt",
+          "ja",
+          "ko"
+        ],
+        "youtube": {
+          "description": "Earth's inner core is behaving in ways that defy traditional geological models. Recent data reveals a massive magnetic acceleration that is actively warping our planet's internal magnetic field.\n- The core is currently rotating at a different velocity than the mantle.\n- Magnetic jerks occur when liquid iron flows undergo sudden, violent turbulence.\n- This oscillation can alter the length of a single day by milliseconds.",
+          "hashtags": [
+            "#GeomagneticJerk",
+            "#EarthCore",
+            "#PlanetaryScience",
+            "#GeologyMystery",
+            "#HorizonArchive"
+          ],
+          "tags": [
+            "Earth core",
+            "geomagnetic jerk",
+            "planetary science",
+            "magnetic field",
+            "geology",
+            "deep earth",
+            "inner core rotation",
+            "seismic anomaly",
+            "geophysics",
+            "scientific mystery",
+            "horizon archive",
+            "core dynamics",
+            "magnetic north shift",
+            "planet earth",
+            "tectonic shift",
+            "geological phenomenon",
+            "deep earth study",
+            "physics",
+            "earth science",
+            "space weather"
+          ]
+        },
+        "facebook": {
+          "caption": "A 1,000-kilometer-wide magnetic pulse is tearing through the Earth's core right now.\nWhat happens when the planet's internal compass suddenly decides to reset? Find out in the series finale."
+        }
+      },
+      "id": "46511c64462176e4ed3ae897f98950ea",
+      "created_at": "2027-01-02T00:25:24.646148+00:00",
+      "updated_at": "2027-01-02T02:24:35.308475+00:00",
+      "yt_status": "posted",
+      "fb_status": "posted",
+      "tt_status": "failed"
     }
   ],
   "activity_logs": [],
@@ -26997,46 +27116,46 @@
   },
   "series_state": {
     "de": {
-      "series_number": 7,
-      "next_part": 5,
+      "series_number": 8,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2027-01-01T21:06:23.952362+00:00"
+      "updated_at": "2027-01-02T02:24:35.107657+00:00"
     },
     "es": {
-      "series_number": 7,
-      "next_part": 5,
+      "series_number": 8,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2027-01-01T21:06:23.900022+00:00"
+      "updated_at": "2027-01-02T02:24:35.065582+00:00"
     },
     "en": {
-      "series_number": 7,
-      "next_part": 5,
+      "series_number": 8,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2027-01-01T21:06:23.848157+00:00"
+      "updated_at": "2027-01-02T02:24:35.024265+00:00"
     },
     "ja": {
-      "series_number": 7,
-      "next_part": 5,
+      "series_number": 8,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2027-01-01T21:06:24.109027+00:00"
+      "updated_at": "2027-01-02T02:24:35.249361+00:00"
     },
     "ko": {
-      "series_number": 7,
-      "next_part": 5,
+      "series_number": 8,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2027-01-01T21:06:24.163904+00:00"
+      "updated_at": "2027-01-02T02:24:35.290909+00:00"
     },
     "pt": {
-      "series_number": 7,
-      "next_part": 5,
+      "series_number": 8,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2027-01-01T21:06:24.054981+00:00"
+      "updated_at": "2027-01-02T02:24:35.208325+00:00"
     },
     "fr": {
-      "series_number": 7,
-      "next_part": 5,
+      "series_number": 8,
+      "next_part": 1,
       "series_theme": "",
-      "updated_at": "2027-01-01T21:06:24.003542+00:00"
+      "updated_at": "2027-01-02T02:24:35.149626+00:00"
     }
   },
   "published_slots": {},

@@ -49,6 +49,76 @@
       "comment_text": "Pergunta rápida: o que mais te surpreendeu em Geometria do Vazio de Boötes? Siga a página para não perder a continuação!",
       "retry_count": 0,
       "post_id": "122119058379554752"
+    },
+    {
+      "id": "facebook_en_1534881021899028",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "1534881021899028",
+      "publish_at_utc": "2027-01-02T19:00:00Z",
+      "comment_text": "Do you think Geomagnetic Jerk Phenomenon can be explained with today's physics, or are we missing something huge? Follow for part two!",
+      "retry_count": 0,
+      "post_id": "122115234453568246"
+    },
+    {
+      "id": "facebook_es_2808276242903945",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "2808276242903945",
+      "publish_at_utc": "2027-01-02T19:30:00Z",
+      "comment_text": "Pregunta rápida: ¿qué fue lo que más te sorprendió de Fenómeno de sacudida geomagnética? ¡Sigue la página para el próximo misterio!",
+      "retry_count": 0,
+      "post_id": "122121497763551592"
+    },
+    {
+      "id": "facebook_de_2261719124766715",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "2261719124766715",
+      "publish_at_utc": "2027-01-02T13:00:00Z",
+      "comment_text": "Kurze Frage: Was hat dich an Erdkern spielt verrückt: 1.000km Puls entdeckt am meisten überrascht? Folge der Seite für den nächsten Teil!",
+      "retry_count": 0,
+      "post_id": "122122147383554203"
+    },
+    {
+      "id": "facebook_fr_1891904715194422",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "1891904715194422",
+      "publish_at_utc": "2027-01-02T13:30:00Z",
+      "comment_text": "Pensez-vous que la physique actuelle suffit à expliquer Phénomène de saccade géomagnétique ? Donnez votre avis !",
+      "retry_count": 0,
+      "post_id": "122121267861560238"
+    },
+    {
+      "id": "facebook_pt_1185285117654256",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "1185285117654256",
+      "publish_at_utc": "2027-01-02T17:00:00Z",
+      "comment_text": "Você acha que a física atual explica Fenômeno de Solavanco Geomagnético ou ainda falta algo gigante? Qual é o seu palpite?",
+      "retry_count": 0,
+      "post_id": "122119094907554752"
+    },
+    {
+      "id": "facebook_ja_1845600050076494",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1845600050076494",
+      "publish_at_utc": "2027-01-02T04:30:00Z",
+      "comment_text": "地磁気ジャーク現象は今の物理学で説明できると思いますか？それとも未知の現象でしょうか？",
+      "retry_count": 0,
+      "post_id": "122120383551570875"
+    },
+    {
+      "id": "facebook_ko_4550649671865890",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "4550649671865890",
+      "publish_at_utc": "2027-01-02T05:00:00Z",
+      "comment_text": "짧은 질문 하나! 지자기 급변 현상에서 가장 놀라웠던 점은 무엇인가요? 다음 편도 놓치지 않게 팔로우해 주세요!",
+      "retry_count": 0,
+      "post_id": "122116320441570305"
     }
   ]
 }
