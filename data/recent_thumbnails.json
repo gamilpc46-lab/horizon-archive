@@ -440,6 +440,55 @@
       "bg_hash": "3f38f232a63da658",
       "pixabay_id": "",
       "timestamp_utc": "2027-01-01T05:28:06Z"
+    },
+    {
+      "lang": "en",
+      "hook_text_norm": "planet shattered",
+      "bg_hash": "a84a7e321e904837",
+      "pixabay_id": "image",
+      "timestamp_utc": "2027-01-02T04:03:10Z"
+    },
+    {
+      "lang": "es",
+      "hook_text_norm": "corazón cristalizado",
+      "bg_hash": "a84a7e321e904837",
+      "pixabay_id": "",
+      "timestamp_utc": "2027-01-02T04:15:40Z"
+    },
+    {
+      "lang": "de",
+      "hook_text_norm": "kern wird diamant",
+      "bg_hash": "a84a7e321e904837",
+      "pixabay_id": "",
+      "timestamp_utc": "2027-01-02T04:17:56Z"
+    },
+    {
+      "lang": "fr",
+      "hook_text_norm": "cœur de diamant",
+      "bg_hash": "a84a7e321e904837",
+      "pixabay_id": "",
+      "timestamp_utc": "2027-01-02T04:21:07Z"
+    },
+    {
+      "lang": "pt",
+      "hook_text_norm": "planeta em estilhaços",
+      "bg_hash": "a84a7e321e904837",
+      "pixabay_id": "",
+      "timestamp_utc": "2027-01-02T04:24:03Z"
+    },
+    {
+      "lang": "ja",
+      "hook_text_norm": "1万度の核心",
+      "bg_hash": "a84a7e321e904837",
+      "pixabay_id": "",
+      "timestamp_utc": "2027-01-02T04:26:14Z"
+    },
+    {
+      "lang": "ko",
+      "hook_text_norm": "박살 나는 행성",
+      "bg_hash": "a84a7e321e904837",
+      "pixabay_id": "",
+      "timestamp_utc": "2027-01-02T04:29:10Z"
     }
   ]
 }

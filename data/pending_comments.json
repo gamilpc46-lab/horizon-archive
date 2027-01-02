@@ -99,6 +99,69 @@
       "comment_text": "Você acha que a física atual explica Fenômeno de Solavanco Geomagnético ou ainda falta algo gigante? Qual é o seu palpite?",
       "retry_count": 0,
       "post_id": "122119094907554752"
+    },
+    {
+      "id": "facebook_en_1032896969406492",
+      "platform": "facebook",
+      "lang": "en",
+      "video_id": "1032896969406492",
+      "publish_at_utc": "2027-01-03T00:30:00Z",
+      "comment_text": "Do you think Exoplanet Core Crystallization and Orbital Decay can be explained with today's physics, or are we missing something huge? Follow for part two!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_es_1824102968686405",
+      "platform": "facebook",
+      "lang": "es",
+      "video_id": "1824102968686405",
+      "publish_at_utc": "2027-01-03T01:00:00Z",
+      "comment_text": "Pregunta rápida: ¿qué fue lo que más te sorprendió de Cristalización de núcleos planetarios y colapso estructural? ¡Sigue la página para el próximo misterio!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_de_1807783536949314",
+      "platform": "facebook",
+      "lang": "de",
+      "video_id": "1807783536949314",
+      "publish_at_utc": "2027-01-02T18:30:00Z",
+      "comment_text": "Das Verrückteste an Dieser Planet zerbricht: Sein Kern wird zu reinem Diamant ist noch völlig ungelöst — was ist deine Vermutung?",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_fr_1732335161777667",
+      "platform": "facebook",
+      "lang": "fr",
+      "video_id": "1732335161777667",
+      "publish_at_utc": "2027-01-02T19:00:00Z",
+      "comment_text": "Petite question : qu'est-ce qui vous a le plus étonné dans Cristallisation du noyau d'exoplanète et désintégration orbitale ? Abonnez-vous pour la suite de l'enquête !",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_pt_2951338281914292",
+      "platform": "facebook",
+      "lang": "pt",
+      "video_id": "2951338281914292",
+      "publish_at_utc": "2027-01-02T22:30:00Z",
+      "comment_text": "Pergunta rápida: o que mais te surpreendeu em Cristalização de Núcleos Planetários e Colapso Orbital? Siga a página para não perder a continuação!",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ja_1754477073133290",
+      "platform": "facebook",
+      "lang": "ja",
+      "video_id": "1754477073133290",
+      "publish_at_utc": "2027-01-02T10:30:00Z",
+      "comment_text": "ちょっとした質問ですが、系外惑星のコアの結晶化と軌道崩壊で一番驚いたのはどこですか？次回の謎も見逃さないようフォローしてください！",
+      "retry_count": 0
+    },
+    {
+      "id": "facebook_ko_1876578950101923",
+      "platform": "facebook",
+      "lang": "ko",
+      "video_id": "1876578950101923",
+      "publish_at_utc": "2027-01-02T11:00:00Z",
+      "comment_text": "짧은 질문 하나! 외계 행성의 핵 결정화와 궤도 붕괴에서 가장 놀라웠던 점은 무엇인가요? 다음 편도 놓치지 않게 팔로우해 주세요!",
+      "retry_count": 0
     }
   ]
 }
