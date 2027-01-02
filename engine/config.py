@@ -53,7 +53,9 @@ if not FONT_BLACK_PATH.exists():
 
 TRADEMARK_TERMS = [
     "National Geographic", "national geographic", "NatGeo", "Nat Geo", "natgeo",
-    "Discovery Channel", "BBC Earth", "History Channel", "NASA logo"
+    "Discovery Channel", "BBC Earth", "History Channel", "NASA logo",
+    "Horizee", "horizee", "vintage tv", "fire extinguisher", "houseplant",
+    "clock gears", "egyptian statue", "water droplet", "glitch stripe", "glitch stripes",
 ]
 
 def sanitize_flux_prompt(prompt: str) -> str:

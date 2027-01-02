@@ -46,23 +46,33 @@ BANNED_HALAL_TAGS = {
     "musician", "band", "saxophone", "trumpet", "flute",
     "watermark", "logo", "text", "subscribe", "intro", "outro", "greenscreen",
     "mockup", "typography", "banner", "lowerthird", "youtube", "tiktok",
-    # Irrelevant urban/indoor/bulb/matchstick clips that pollute space/ocean queries
+    # Irrelevant urban/indoor/bulb/matchstick/object clips that pollute cosmic/space queries
     "hotel", "elevator", "office", "bedroom", "livingroom", "kitchen", "restaurant",
     "shopping", "mall", "lobby", "apartment", "fashion", "wedding", "party", "bulb",
     "matchstick", "matches", "candle", "lighter", "fireplace", "campfire", "cigarette",
     "lamp", "desk", "paper", "book", "toy", "plastic", "bottle", "cup",
+    "vintage", "tv", "television", "radio", "houseplant", "plant", "flowerpot",
+    "extinguisher", "gears", "clock", "clockwork", "ruins", "egyptian", "statue",
+    "pharaoh", "pyramid", "droplet", "splash", "glitch", "stripe", "stripes",
+    "scanline", "scanlines", "vhs", "horizee",
 }
+
+BANNED_HALAL_PHRASES = (
+    "vintage tv", "fire extinguisher", "clock gears", "egyptian statue",
+    "water droplet", "glitch stripe", "glitch stripes", "horizee",
+    "houseplant", "radio", "ruins",
+)
 
 NO_HUMAN_AI_CLAUSE = (
     "strictly no humans, no people, no faces, no portraits, no women, no men, "
-    "purely inanimate environment, architecture, artifacts, or cosmic scenery"
+    "purely inanimate deep space, cosmic nebula, void, or astronomical observatory scenery"
 )
 
 SAFE_INANIMATE_FALLBACK_QUERIES = [
     "deep space galaxies cosmos nebula",
-    "quantum physics fluid waves",
-    "ancient stone ruins architecture",
-    "antique clockwork gears",
+    "dark cosmic void starfield",
+    "astronomical telescope observatory night sky",
+    "supernova plasma accretion disk",
 ]
 
 AMBIGUOUS_QUERY_MAP = {
@@ -109,10 +119,10 @@ class MediaFetcher:
         used_ids = set(db.get_used_media_ids()) | self._session_used_ids
         clean_keywords = self._clean_keywords(keywords)
 
-        # Use 100% custom Cloudflare Flux AI visuals across ALL formats (Shorts & Long Docs)
-        # so zero stock clips can ever trigger Meta Rights Manager or show off-topic scenes.
-        if self.cf_account and self.cf_token:
-            force_flux = True
+        # Blend real cosmic/space/nebula/void/telescope B-roll with Cloudflare Flux AI visuals
+        # so videos have continuous dark cosmic motion instead of static fallback plates.
+        prefer_broll = (scene_idx % 2 == 1) and bool(self.pexels_key or self.pixabay_key)
+        force_flux = bool(self.cf_account and self.cf_token) and not prefer_broll
 
         # 1. Try Pexels (if key active and not explicitly forced to flux)
         if self.pexels_key and not force_flux:
@@ -177,7 +187,10 @@ class MediaFetcher:
         return cleaned
 
     def _is_halal_tags(self, tag_str: str) -> bool:
-        tokens = set(re.findall(r"[a-z]+", (tag_str or "").lower()))
+        low = (tag_str or "").lower()
+        if any(phrase in low for phrase in BANNED_HALAL_PHRASES):
+            return False
+        tokens = set(re.findall(r"[a-z]+", low))
         return not bool(tokens.intersection(BANNED_HALAL_TAGS))
 
     @staticmethod
@@ -391,29 +404,39 @@ class MediaFetcher:
             print(f"  [✓] Scene {scene_idx}: Reused stunning cosmic visual ({source.name}) to avoid black screen!")
             return out_path
 
-        # 2. Procedural vibrant cosmic nebula (deep space blue, violet, golden dust stars)
-        from PIL import Image, ImageDraw
+        # 2. Procedural blurred deep-space nebula & void starfield (ZERO flat circles/blobs!)
+        from PIL import Image, ImageDraw, ImageFilter
         w, h = (1080, 1920) if is_shorts else (1920, 1080)
-        img = Image.new("RGB", (w, h), color=(15, 12, 35))
+        img = Image.new("RGB", (w, h), color=(4, 6, 16))
+        nebula = Image.new("RGB", (w, h), color=(4, 6, 16))
+        ndraw = ImageDraw.Draw(nebula)
+
+        # Soft multi-layered cosmic gas clouds heavily Gaussian-blurred into smooth dark nebula
+        for _ in range(10):
+            cx = random.randint(w // 6, 5 * w // 6)
+            cy = random.randint(h // 6, 5 * h // 6)
+            rx = random.randint(int(w * 0.22), int(w * 0.55))
+            ry = random.randint(int(h * 0.15), int(h * 0.45))
+            col = random.choice([(38, 16, 72), (12, 34, 78), (58, 28, 18), (18, 12, 48)])
+            ndraw.ellipse([cx - rx, cy - ry, cx + rx, cy + ry], fill=col)
+
+        img = nebula.filter(ImageFilter.GaussianBlur(radius=110))
         draw = ImageDraw.Draw(img)
 
-        # Draw glowing cosmic nebula clouds
-        for _ in range(12):
-            cx = random.randint(w // 4, 3 * w // 4)
-            cy = random.randint(h // 4, 3 * h // 4)
-            rad = random.randint(200, 500)
-            col = random.choice([(85, 35, 140), (25, 65, 150), (140, 80, 40), (50, 20, 90)])
-            draw.ellipse([cx - rad, cy - rad, cx + rad, cy + rad], fill=col)
-
-        # Draw starfield
-        for _ in range(400):
+        # Multi-depth starfield (crisp pinpoint stars + subtle warm/cool tints)
+        for _ in range(520):
             x = random.randint(0, w - 1)
             y = random.randint(0, h - 1)
-            brightness = random.randint(190, 255)
-            draw.point((x, y), fill=(brightness, brightness, brightness))
+            brightness = random.randint(150, 255)
+            tint = random.choice([
+                (brightness, brightness, brightness),
+                (brightness, int(brightness * 0.92), int(brightness * 0.80)),
+                (int(brightness * 0.82), int(brightness * 0.90), brightness),
+            ])
+            draw.point((x, y), fill=tint)
 
         img.save(out_path)
-        print(f"  [✓] Scene {scene_idx}: Generated procedural cinematic nebula plate!")
+        print(f"  [✓] Scene {scene_idx}: Generated smooth blurred deep-space nebula plate!")
         return out_path
 
     def _download_file(self, url: str, target_path: str):

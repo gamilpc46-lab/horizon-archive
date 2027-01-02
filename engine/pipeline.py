@@ -700,17 +700,22 @@ class VideoPipeline:
             long_clip_counter = 0
             for i, scene in enumerate(scenes):
                 dur = scene_durations[i]
-                # Split long scenes > 4.0s into <= 3.5s motion/visual beats (capped at 4 cuts/scene to keep 40m docs fast)
-                num_beats = min(4, max(2, int(math.ceil(dur / 3.5)))) if dur > 4.0 else 1
+                # Split Long-form scenes > 5.5s into 3.5-5.5s dynamic cuts with distinct motion/B-roll
+                num_beats = max(2, int(math.ceil(dur / 4.8))) if dur > 5.5 else 1
                 beat_dur = dur / num_beats
+                base_media_path = None
+                base_media_type = None
                 for b in range(num_beats):
                     long_clip_counter += 1
-                    media_path, media_type, _ = media_fetcher.fetch_scene_visual(
-                        long_clip_counter,
-                        scene.get("visual_keywords", "deep cosmos stars"),
-                        scene.get("flux_prompt", "8k anamorphic film photography cosmos"),
-                        is_shorts=False,
-                    )
+                    # Fetch fresh visual on beat 0 and every 2nd beat; alternate motion on intermediate beats
+                    if b % 2 == 0 or base_media_path is None:
+                        base_media_path, base_media_type, _ = media_fetcher.fetch_scene_visual(
+                            long_clip_counter,
+                            scene.get("visual_keywords", "deep space galaxies cosmos nebula"),
+                            scene.get("flux_prompt", "8k anamorphic film photography cosmos"),
+                            is_shorts=False,
+                        )
+                    media_path, media_type = base_media_path, base_media_type
                     hud_overlay = None
                     if b == 0 and (i == 0 or (i % 6 == 0) or scene.get("visual_stat")):
                         hud_overlay = motion_graphics.render_hud_overlay(
